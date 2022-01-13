@@ -1,7 +1,7 @@
 # **AEON**
 
 ## Tech 1
-![](images/UAB0106_icon.png)
+![](Images/UAB0106_icon.png)
 
 ## Tech 2
 
