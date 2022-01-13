@@ -39,15 +39,17 @@
 
 
 ## Tech 3
-Planetary  
+### Planetary Structures  
 ![](images/UAB0306_icon.png)
 ![](images/UABAOC300_icon.png)
 ![](images/UABAOSC300_icon.png)
 ![](images/UABRT300_icon.png)
 
-Orbital   
+### Orbital Structures
 ![](images/UASOS3000_icon.png) 
 ![](images/UASOS3001_icon.png) 
+
+### Orbital Vehicles
 ![](images/UASP0300_icon.png)
 ![](images/UASP0302_icon.png)
 ![](images/UASP0304_icon.png)
