@@ -9,6 +9,8 @@ Planetary
 
 Orbital  
 ![](images/UASP0100_icon.png)
+![](images/UASF0100_icon.png)
+![](images/UASF0101_icon.png)
 ## Tech 2
 
 
