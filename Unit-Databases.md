@@ -7,7 +7,9 @@ Planetary
 ![](images/UABAOSC100_icon.png)
 ![](images/UABRT100_icon.png)
 
-Orbital  
+Orbital 
+![](images/UASOS1000_icon.png) 
+![](images/UASOS1001_icon.png) 
 ![](images/UASP0100_icon.png)
 ![](images/UAFSF100_icon.png)
 ![](images/UAFSF101_icon.png)
