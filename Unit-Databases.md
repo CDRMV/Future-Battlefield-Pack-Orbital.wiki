@@ -78,8 +78,8 @@ Coming Soon
 
 Note:   
 The current FBP Orbital Github Repository includes few Spaceships and Orbitalstructures for the Cybrans.  
-However I will work on the initial Cybran Orbital Techtree soon.
-That means: New Spaceships, Orbital Structures and Improvements for the Cybrans are coming
+However I will work on the initial Cybran Orbital Techtree soon.  
+That means: New Spaceships, Orbital Structures and Improvements for the Cybrans are coming.  
 Check out the Road Map for more informations: Coming Soon
 
 ## Tech 1
