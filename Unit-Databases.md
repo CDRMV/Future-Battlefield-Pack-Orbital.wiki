@@ -14,6 +14,9 @@ Orbital
 ![](images/UAFSF100_icon.png)
 ![](images/UAFSF101_icon.png)
 ## Tech 2
+![](images/UASOS2000_icon.png) 
+![](images/UASOS2001_icon.png) 
+![](images/UASOS2002_icon.png) 
 
 
 ## Tech 3
