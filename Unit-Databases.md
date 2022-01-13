@@ -76,9 +76,10 @@ Coming Soon
 # **UEF**
 
 Note: 
-The UEF has an Prototyp Orbital Techtree with a few Spaceships and Orbital Structures.
-However the full initial UEF Orbital Techtree will be reworked in the future.
-That means the UEF Unit Database will be updated during the rework. 
+The current FBP Orbital Github Repository includes an Prototyp Orbital Techtree for the UEF.  
+All UEF Spaceships, Orbitalstructures and basically the initial UEF orbital Techtree will be reworked in the future.  
+That means new Designs, new Units, AI Support and other Content for the UEF will be added later.
+Check out the Road Map for more informations: Coming Soon
 
 ## Tech 1
 ### Planetary Structures  
