@@ -14,9 +14,30 @@ Orbital
 ![](images/UAFSF100_icon.png)
 ![](images/UAFSF101_icon.png)
 ## Tech 2
+Planetary  
+![](images/UAB0206_icon.png)
+![](images/UABAOC200_icon.png)
+![](images/UABAOSC200_icon.png)
+![](images/UABRT200_icon.png)
+
+Orbital  
+![](images/UASOS2000_icon.png) 
+![](images/UASOS2001_icon.png) 
+![](images/UASOS2002_icon.png) 
+![](images/UASP0200_icon.png)
 
 
 ## Tech 3
+Planetary  
+![](images/UAB0306_icon.png)
+![](images/UABAOC300_icon.png)
+![](images/UABAOSC300_icon.png)
+![](images/UABRT300_icon.png)
+
+Orbital   
+![](images/UASOS3000_icon.png) 
+![](images/UASOS3001_icon.png) 
+![](images/UASP0300_icon.png)
 
 ## Experimental
 
