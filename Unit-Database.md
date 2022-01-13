@@ -4,6 +4,7 @@
 ![](images/UAB0106_icon.png)
 ![](images/UABAOC100_icon.png)
 ![](images/UABAOSC100_icon.png)
+![](images/UABRT100_icon.png)
 
 ## Tech 2
 
@@ -13,7 +14,7 @@
 ## Experimental
 
 ## Elite
-Coming Soon
+![](images/UAL0300X_icon.png)
 
 ## Titan
 Coming Soon
