@@ -17,7 +17,11 @@ Orbital
 ## Experimental
 
 ## Elite
+Planetary  
 ![](images/UAL0300X_icon.png)
+
+Orbital  
+Coming Soon
 
 ## Titan
 Coming Soon
