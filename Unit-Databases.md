@@ -45,8 +45,11 @@ Orbital
 ![](images/UASOS3000_icon.png) 
 ![](images/UASOS3001_icon.png) 
 ![](images/UASP0300_icon.png)
+![](images/UASP0302_icon.png)
+![](images/UASP0304_icon.png)
 
 ## Experimental
+![](images/UASP0404_icon.png)
 
 ## Elite
 Planetary  
