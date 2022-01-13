@@ -25,7 +25,7 @@ Orbital
 ## Tech 3
 Planetary  
 
-Orbital 
+Orbital   
 ![](images/UASOS3000_icon.png) 
 ![](images/UASOS3001_icon.png) 
 
