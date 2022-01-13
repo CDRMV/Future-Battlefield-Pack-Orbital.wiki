@@ -13,6 +13,8 @@ Orbital
 ![](images/UASP0100_icon.png)
 ![](images/UAFSF100_icon.png)
 ![](images/UAFSF101_icon.png)
+![](images/UASP0101_icon.png)
+![](images/UASP0102_icon.png)
 ## Tech 2
 Planetary  
 ![](images/UAB0206_icon.png)
