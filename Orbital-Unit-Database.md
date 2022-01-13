@@ -2,6 +2,7 @@
 
 ## Tech 1
 ![](images/UAB0106_icon.png)
+![](images/UABAOC100_icon.png)
 
 ## Tech 2
 
