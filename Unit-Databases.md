@@ -1,7 +1,7 @@
 # **AEON**
 
 ## Tech 1
-Planetary  
+### Planetary  
 ![](images/UAB0106_icon.png)
 ![](images/UABAOC100_icon.png)
 ![](images/UABAOSC100_icon.png)
