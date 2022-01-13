@@ -1,7 +1,7 @@
 # **AEON**
 
 ## Tech 1
-
+/images/path/to/image.ext|ALT TEXT]
 
 ## Tech 2
 
