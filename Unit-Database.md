@@ -14,7 +14,7 @@
 ## Experimental
 
 ## Elite
-Coming Soon
+![](images/UAL0300X_icon.png)
 
 ## Titan
 Coming Soon
