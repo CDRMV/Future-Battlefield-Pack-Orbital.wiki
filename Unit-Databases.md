@@ -18,16 +18,18 @@
 ![](images/UASP0101_icon.png)
 ![](images/UASP0102_icon.png)
 ## Tech 2
-Planetary  
+### Planetary Structures  
 ![](images/UAB0206_icon.png)
 ![](images/UABAOC200_icon.png)
 ![](images/UABAOSC200_icon.png)
 ![](images/UABRT200_icon.png)
 
-Orbital  
+### Orbital Structures   
 ![](images/UASOS2000_icon.png) 
 ![](images/UASOS2001_icon.png) 
 ![](images/UASOS2002_icon.png) 
+
+### Orbital Vehicles
 ![](images/UASP0200_icon.png)
 ![](images/UASP0201_icon.png)
 ![](images/UASP0202_icon.png)
