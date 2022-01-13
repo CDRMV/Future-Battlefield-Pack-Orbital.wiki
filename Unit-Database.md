@@ -7,7 +7,7 @@ Planetary
 ![](images/UABAOSC100_icon.png)
 ![](images/UABRT100_icon.png)
 
-Orbital
+Orbital  
 
 ## Tech 2
 
