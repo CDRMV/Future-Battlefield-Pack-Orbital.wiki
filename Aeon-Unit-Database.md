@@ -3,7 +3,7 @@
 ## Tech 1
 ### Planetary Structures  
 
-<div itemscope>
+<div class="tooltip">
 <img src="images/UAB0106_icon.png" alt="" />
 </div>
 
