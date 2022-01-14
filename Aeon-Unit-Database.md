@@ -4,7 +4,8 @@
 
 ## Tech 1
 ### Planetary Structures  
-<div class="PStructs1" align="left">
+<div class="PStructs1" align="left" white-space:nowrap
+    overflow:hidden>
 <div class="UAB0106">
 <span title="Test">
 <img src="images/UAB0106_icon.png" alt="" />
