@@ -5,12 +5,6 @@
 ## Tech 1
 ### Planetary Structures  
 
-<code class="prettyprint">
-  code_line(1);
-  // a code comment
-  class More Code { }
-</code>
-
 <div class="tooltip">
 <span class="tooltipcontent">
 <img src="images/UAB0106_icon.png" alt="" />
