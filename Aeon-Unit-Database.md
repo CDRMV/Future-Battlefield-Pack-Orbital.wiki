@@ -6,7 +6,7 @@
 ### Planetary Structures  
 
 <script>
-function OpenUAB0106Stats()()
+function OpenUAB0106Stats()
 {
 
 }
