@@ -5,9 +5,16 @@
 ## Tech 1
 ### Planetary Structures  
 
+<script>
+function OpenUAB0106Stats()()
+{
+
+}
+</script>
+
 <div class="tooltip">
 <span title="Test">
-<img src="images/UAB0106_icon.png" onmouseover="Test" onmouseout="" alt="" />
+<img src="images/UAB0106_icon.png" onclick="OpenUAB0106Stats()" alt="" />
 </span>
 </div>
 
