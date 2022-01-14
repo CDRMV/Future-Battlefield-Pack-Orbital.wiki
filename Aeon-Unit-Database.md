@@ -4,7 +4,9 @@
 ### Planetary Structures  
 
 <div class="tooltip">
+<span class="tooltipcontent"
 <img src="images/UAB0106_icon.png" alt="" />
+</span>
 </div>
 
 ![](images/UAB0106_icon.png)
