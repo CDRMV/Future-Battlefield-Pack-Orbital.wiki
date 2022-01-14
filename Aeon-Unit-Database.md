@@ -6,7 +6,7 @@
 ### Planetary Structures  
 
 <div class="tooltip">
-<span class="tooltipcontent">
+<span title="I am hovering over the text">
 <img src="images/UAB0106_icon.png" onmouseover="Test" onmouseout="" alt="" />
 </span>
 </div>
