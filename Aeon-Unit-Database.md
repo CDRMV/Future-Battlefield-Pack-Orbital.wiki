@@ -7,7 +7,7 @@
 
 <div class="tooltip">
 <span class="tooltipcontent">
-<img src="images/UAB0106_icon.png" onmouseover="Test" alt="" />
+<img src="images/UAB0106_icon.png" onmouseover="Test" onmouseout="" alt="" />
 </span>
 </div>
 
