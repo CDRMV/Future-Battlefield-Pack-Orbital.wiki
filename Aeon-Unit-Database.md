@@ -4,7 +4,7 @@
 
 ## Tech 1
 ### Planetary Structures  
-
+<div class="PStructs1" align="left">
 <div class="UAB0106">
 <span title="Test">
 <img src="images/UAB0106_icon.png" alt="" />
@@ -24,6 +24,7 @@
 <span title="Test">
 <img src="images/UABRT100_icon.png" alt="" />
 </span>
+</div>
 </div>
 
 ### Orbital Structures   
