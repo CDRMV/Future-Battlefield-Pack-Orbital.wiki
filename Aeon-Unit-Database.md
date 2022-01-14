@@ -6,11 +6,7 @@
 ### Planetary Structures  
 
 <div class="tooltip">
-<span title="| Column 1 Header | Column 2 Header | Column 3 Header |
-| --------------- | --------------- | --------------- |
-| Row 1 Column 1 | Row 1 Column 2 | Row 1 Column 3 |
-| Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 |
-| Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 |">
+<span title="Test">
 <img src="images/UAB0106_icon.png" onmouseover="Test" onmouseout="" alt="" />
 </span>
 </div>
