@@ -4,7 +4,7 @@
 ### Planetary Structures  
 
 <div itemscope>
-![](images/UAB0106_icon.png)> 
+<img src="images/UAB0106_icon.png" alt="" />
 </div>
 
 ![](images/UAB0106_icon.png)
