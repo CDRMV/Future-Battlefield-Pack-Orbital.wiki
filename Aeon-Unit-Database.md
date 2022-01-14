@@ -1,6 +1,6 @@
 
 
-<h2 class="red-text" style="color: red;">AEON</h2>
+<span style="color:red"># AEON</span>
 
 ## Tech 1
 ### Planetary Structures  
