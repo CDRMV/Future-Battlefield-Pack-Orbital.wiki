@@ -7,7 +7,7 @@
 ![](images/UAB0106_icon.png "Spaceship Yard") 
 ![](images/UABAOC100_icon.png "Anti Spaceship Cannon") 
 ![](images/UABAOSC100_icon.png "Anti Spaceship Support Cannon") 
-![](images/UABRT100_icon.png "Ringplatform") 
+![](images/UABRT100_icon.png "Ring Platform") 
 
 ### Orbital Structures   
 ![](images/UASOS1000_icon.png) 
