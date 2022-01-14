@@ -5,21 +5,16 @@
 ## Tech 1
 ### Planetary Structures  
 
-<script>
-function OpenUAB0106Stats()
-{
-
-}
-</script>
-
-<div class="tooltip">
+<div class="UAB0106">
 <span title="Test">
-<img src="images/UAB0106_icon.png" onclick="OpenUAB0106Stats()" alt="" />
+<img src="images/UAB0106_icon.png" alt="" />
 </span>
 </div>
-
-![](images/UAB0106_icon.png)
-![](images/UABAOC100_icon.png)
+<div class="UABAOC100">
+<span title="Test">
+<img src="images/UABAOC100_icon.png" alt="" />
+</span>
+</div>
 ![](images/UABAOSC100_icon.png)
 ![](images/UABRT100_icon.png)
 
