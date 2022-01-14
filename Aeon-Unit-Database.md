@@ -4,23 +4,23 @@
 
 ## Tech 1
 ### Planetary Structures  
-<div class="PStructs1" align="left" width=100%>
-<div class="UAB0106" float: left;>
+<div class="PStructs1" align="left">
+<div class="UAB0106" style="float: left;>
 <span title="Test">
 <img src="images/UAB0106_icon.png" alt="" />
 </span>
 </div>
-<div class="UABAOC100" float: left;>
+<div class="UABAOC100" style="float: left;>
 <span title="Test">
 <img src="images/UABAOC100_icon.png" alt="" />
 </span>
 </div>
-<div class="UABAOSC100"float: left;>
+<div class="UABAOSC100" style="float: left;>
 <span title="Test">
 <img src="images/UABAOSC100_icon.png" alt="" />
 </span>
 </div>
-<div class="UABRT100">
+<div class="UABRT100" style="float: left;>
 <span title="Test">
 <img src="images/UABRT100_icon.png" alt="" />
 </span>
