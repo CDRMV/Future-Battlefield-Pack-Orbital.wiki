@@ -1,5 +1,5 @@
 # Aeon
-## Planetary Orbital Factory (UAB0106)
+## Planetary Orbital Factory
 
 | ![](images/UAB0106_icon.png)  | Planetary Orbital Factory | 
 | --------------- | --------------- | 
