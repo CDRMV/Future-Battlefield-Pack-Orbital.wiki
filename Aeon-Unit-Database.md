@@ -1,3 +1,4 @@
+<style>
 .tooltip {
   position: relative;
   display: inline-block;
@@ -21,6 +22,7 @@
 .tooltip:hover .tooltiptext {
   visibility: visible;
 }
+</style>
 
 # **AEON**
 
