@@ -1,3 +1,10 @@
+
+
+# **AEON**
+
+## Tech 1
+### Planetary Structures  
+
 <style>
 .tooltip {
   position: relative;
@@ -23,11 +30,6 @@
   visibility: visible;
 }
 </style>
-
-# **AEON**
-
-## Tech 1
-### Planetary Structures  
 
 <div class="tooltip">
 <span class="tooltipcontent">
