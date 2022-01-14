@@ -2,9 +2,7 @@
 
 ## Tech 1
 ### Planetary Structures  
-<div class="tooltip">Hover over me
-  <span class="tooltiptext">![](images/UAB0106_icon.png)</span>
-</div>
+
 ![](images/UAB0106_icon.png)
 ![](images/UABAOC100_icon.png)
 ![](images/UABAOSC100_icon.png)
