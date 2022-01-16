@@ -16,11 +16,8 @@
 | --------------- | --------------- |
 
 ### Orbital Vehicles
-![](images/UASP0100_icon.png "Engineer")
-![](images/UAFSF100_icon.png "Basic Starfighter")
-![](images/UAFSF101_icon.png "Basic Starbomber")
-![](images/UASP0101_icon.png "Corvette")
-![](images/UASP0102_icon.png "Frigate")
+|![](images/UASP0100_icon.png "Engineer")|![](images/UAFSF100_icon.png "Basic Starfighter")|![](images/UAFSF101_icon.png "Basic Starbomber")|![](images/UASP0101_icon.png "Corvette")|![](images/UASP0102_icon.png "Frigate")|
+| --------------- | --------------- | --------------- | --------------- | --------------- |
 
 ---------------------------------------------------------------
 <img src="images/aeon_t2_banner_icon.png" width="500">  
