@@ -32,12 +32,7 @@
 | --------------- | --------------- | --------------- |
 
 ### Orbital Vehicles
-![](images/UASP0200_icon.png "Engineer")
-![](images/UASP0201_icon.png "Destroyer")
-![](images/UASP0202_icon.png "Cruiser")
-![](images/UASP0203_icon.png "Interdictor")
-![](images/UASP0204_icon.png "Dropshuttle Carrier")
-![](images/UASP0205_icon.png "Fleet Support")
+|![](images/UASP0200_icon.png "Engineer")|![](images/UASP0201_icon.png "Destroyer")|![](images/UASP0202_icon.png "Cruiser")|![](images/UASP0203_icon.png "Interdictor")|![](images/UASP0204_icon.png "Dropshuttle Carrier")|![](images/UASP0205_icon.png "Fleet Support")|
 | --------------- | --------------- | --------------- | --------------- | --------------- | --------------- |
 
 
