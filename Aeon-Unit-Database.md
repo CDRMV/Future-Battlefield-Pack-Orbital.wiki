@@ -45,27 +45,26 @@
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures
-![](images/UASOS3000_icon.png "Spaceship Yard") 
-![](images/UASOS3001_icon.png "Capital Spaceship Yard") 
+|![](images/UASOS3000_icon.png "Spaceship Yard")|![](images/UASOS3001_icon.png "Capital Spaceship Yard")| 
+| --------------- | --------------- |
 
 ### Orbital Vehicles
-![](images/UASP0300_icon.png "Engineer")
-![](images/UASP0302_icon.png "Battleship")
-![](images/UASP0304_icon.png "Dropshuttle Carrier")
-
+|![](images/UASP0300_icon.png "Engineer")|![](images/UASP0302_icon.png "Battleship")|![](images/UASP0304_icon.png "Dropshuttle Carrier")|
+| --------------- | --------------- | --------------- |
 ---------------------------------------------------------------
 <img src="images/aeon_t4_banner_icon.png" width="500">  
 
 ---------------------------------------------------------------  
 ### Orbital Vehicles
-![](images/UASP0404_icon.png "Experimental Dropshuttle Carrier")
-
+|![](images/UASP0404_icon.png "Experimental Dropshuttle Carrier")|
+| --------------- |
 ---------------------------------------------------------------
 <img src="images/aeon_t35_banner_icon.png" width="500">  
 
 ---------------------------------------------------------------  
 ### Planetary Vehicles 
-![](images/UAL0300X_icon.png "Elite Extermination Bot")
+|![](images/UAL0300X_icon.png "Elite Extermination Bot")|
+| --------------- |
 
 ### Orbital Vehicles
 Coming Soon
