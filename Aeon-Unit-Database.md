@@ -2,7 +2,7 @@
 
 ![](images/aeon_banner_icon.png "Aeon Banner") 
 ---------------------------------------------------------------
-![](images/aeon_t1_banner_icon.png "Aeon Tech 1 Banner")
+<img src="images/aeon_t1_banner_icon.png" width="48">
 ---------------------------------------------------------------
 ### Planetary Structures  
 ![](images/UAB0106_icon.png "Spaceship Yard") 
