@@ -1,6 +1,6 @@
 
 
-# AEON
+![](images/aeon_banner_icon.png "Spaceship Yard") 
 
 ## Tech 1
 ### Planetary Structures  
