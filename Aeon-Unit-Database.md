@@ -28,9 +28,8 @@
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
-![](images/UASOS2000_icon.png "Spaceship Yard") 
-![](images/UASOS2001_icon.png "Capital Spaceship Yard") 
-![](images/UASOS2002_icon.png "Spacestation") 
+|![](images/UASOS2000_icon.png "Spaceship Yard")|![](images/UASOS2001_icon.png "Capital Spaceship Yard")|![](images/UASOS2002_icon.png "Spacestation")| 
+| --------------- | --------------- | --------------- |
 
 ### Orbital Vehicles
 ![](images/UASP0200_icon.png "Engineer")
@@ -39,6 +38,7 @@
 ![](images/UASP0203_icon.png "Interdictor")
 ![](images/UASP0204_icon.png "Dropshuttle Carrier")
 ![](images/UASP0205_icon.png "Fleet Support")
+| --------------- | --------------- | --------------- | --------------- | --------------- | --------------- |
 
 
 ---------------------------------------------------------------
