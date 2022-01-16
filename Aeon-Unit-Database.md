@@ -9,6 +9,7 @@
 ### Planetary Structures
 
 | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics#planetary-orbital-factory" target="_blank">![](images/UAB0106_icon.png "Spaceship Yard")</a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics#planetary-orbital-factory" target="_blank">![](images/UABAOC100_icon.png "Light Anti Spaceship Cannon")</a> | 
+| --------------- | --------------- |
 
 
 ![](images/UABAOSC100_icon.png "Light Anti Spaceship Support Cannon") 
