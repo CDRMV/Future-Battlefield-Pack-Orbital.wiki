@@ -8,7 +8,6 @@
 | Techlevel | 1 |
 
 ## Light Anti Spaceship Cannon
-----------------------------------------------------------------
 | ![](images/UABAOC100_icon.png)  | Light Anti Spaceship Cannon | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC100 | 
