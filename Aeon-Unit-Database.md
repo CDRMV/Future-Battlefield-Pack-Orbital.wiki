@@ -35,7 +35,9 @@
 |![](images/UASP0200_icon.png "Engineer")|![](images/UASP0201_icon.png "Destroyer")|![](images/UASP0202_icon.png "Cruiser")|![](images/UASP0203_icon.png "Interdictor")|![](images/UASP0204_icon.png "Dropshuttle Carrier")|![](images/UASP0205_icon.png "Fleet Support")|
 | --------------- | --------------- | --------------- | --------------- | --------------- | --------------- |
 
-
+### Civilian Orbital Vehicles
+|![](images/UASPT0200_icon.png "Freighter")|
+| --------------- |
 ---------------------------------------------------------------
 <img src="images/aeon_t3_banner_icon.png" width="500">  
 
