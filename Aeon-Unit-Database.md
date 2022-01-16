@@ -41,10 +41,8 @@
 
 ---------------------------------------------------------------  
 ### Planetary Structures  
-![](images/UAB0306_icon.png "Spaceship Yard")
-![](images/UABAOC300_icon.png "Heavy Anti Spaceship Cannon")
-![](images/UABAOSC300_icon.png "Heavy Anti Spaceship Support Cannon")
-![](images/UABRT300_icon.png "Ring Platform")
+|![](images/UAB0306_icon.png "Spaceship Yard")|![](images/UABAOC300_icon.png "Heavy Anti Spaceship Cannon")|![](images/UABAOSC300_icon.png "Heavy Anti Spaceship Support Cannon")|![](images/UABRT300_icon.png "Ring Platform")|
+| --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures
 ![](images/UASOS3000_icon.png "Spaceship Yard") 
