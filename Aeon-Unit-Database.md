@@ -2,7 +2,7 @@
 
 ![](images/aeon_banner_icon.png "Aeon Banner") 
 ---------------------------------------------------------------
-<img src="images/aeon_t1_banner_icon.png" width="600">  
+<img src="images/aeon_t1_banner_icon.png" width="500">  
 
 ---------------------------------------------------------------  
 ### Planetary Structures  
@@ -22,8 +22,9 @@
 ![](images/UASP0101_icon.png "Corvette")
 ![](images/UASP0102_icon.png "Frigate")
 ---------------------------------------------------------------
-![](images/aeon_t2_banner_icon.png "Aeon Tech 2 Banner") 
--------------------------------------------------------------------
+<img src="images/aeon_t2_banner_icon.png" width="500">  
+
+---------------------------------------------------------------  
 ### Planetary Structures  
 ![](images/UAB0206_icon.png "Spaceship Yard")
 ![](images/UABAOC200_icon.png "Anti Spaceship Cannon")
@@ -45,8 +46,9 @@
 
 
 ---------------------------------------------------------------
-![](images/aeon_t3_banner_icon.png "Aeon Tech 3 Banner") 
--------------------------------------------------------------------
+<img src="images/aeon_t3_banner_icon.png" width="500">  
+
+---------------------------------------------------------------  
 ### Planetary Structures  
 ![](images/UAB0306_icon.png "Spaceship Yard")
 ![](images/UABAOC300_icon.png "Heavy Anti Spaceship Cannon")
