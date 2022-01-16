@@ -12,8 +12,8 @@
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
-![](images/UASOS1000_icon.png "Spaceship Yard") 
-![](images/UASOS1001_icon.png "Capital Spaceship Yard") 
+| ![](images/UASOS1000_icon.png "Spaceship Yard") | ![](images/UASOS1001_icon.png "Capital Spaceship Yard") |
+| --------------- | --------------- |
 
 ### Orbital Vehicles
 ![](images/UASP0100_icon.png "Engineer")
