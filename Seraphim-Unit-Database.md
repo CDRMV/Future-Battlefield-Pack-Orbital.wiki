@@ -1,4 +1,4 @@
-# **Seraphim**
+![](images/seraphim_banner_icon.png "Sera Banner") 
 
 Note:   
 The current FBP Orbital Github Repository includes few Spaceships and Orbitalstructures for the Seraphim.  
