@@ -66,21 +66,33 @@
 ![](images/UASP0302_icon.png "Battleship")
 ![](images/UASP0304_icon.png "Dropshuttle Carrier")
 
-## Experimental
+---------------------------------------------------------------
+<img src="images/aeon_t4_banner_icon.png" width="500">  
+
+---------------------------------------------------------------  
 ### Orbital Vehicles
 ![](images/UASP0404_icon.png "Experimental Dropshuttle Carrier")
 
-## Elite
+---------------------------------------------------------------
+<img src="images/aeon_t35_banner_icon.png" width="500">  
+
+---------------------------------------------------------------  
 ### Planetary Vehicles 
 ![](images/UAL0300X_icon.png "Elite Extermination Bot")
 
 ### Orbital Vehicles
 Coming Soon
 
-## Titan
+---------------------------------------------------------------
+<img src="images/aeon_t5_banner_icon.png" width="500">  
+
+---------------------------------------------------------------  
 ### Orbital Vehicles
 Coming Soon
 
-## Hero
+---------------------------------------------------------------
+<img src="images/aeon_t6_banner_icon.png" width="500">  
+
+---------------------------------------------------------------  
 ### Orbital Vehicles
 Coming Soon
