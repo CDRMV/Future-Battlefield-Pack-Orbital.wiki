@@ -6,16 +6,10 @@
 <img src="images/aeon_t1_banner_icon.png" width="500">  
 
 ---------------------------------------------------------------  
-### Planetary Structures  
-<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics#planetary-orbital-factory" target="_blank">
+### Planetary Structures
 
-![](images/UAB0106_icon.png "Spaceship Yard")
+| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics#planetary-orbital-factory" target="_blank">![](images/UAB0106_icon.png "Spaceship Yard")</a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics#planetary-orbital-factory" target="_blank">![](images/UABAOC100_icon.png "Light Anti Spaceship Cannon")</a> | 
 
-</a><a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics#planetary-orbital-factory" target="_blank">
-
-![](images/UABAOC100_icon.png "Light Anti Spaceship Cannon") 
-
-</a>
 
 ![](images/UABAOSC100_icon.png "Light Anti Spaceship Support Cannon") 
 ![](images/UABRT100_icon.png "Ring Platform") 
