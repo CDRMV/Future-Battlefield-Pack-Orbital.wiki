@@ -19,7 +19,9 @@
 ![](images/UAFSF101_icon.png "Basic Starbomber")
 ![](images/UASP0101_icon.png "Corvette")
 ![](images/UASP0102_icon.png "Frigate")
-## Tech 2
+---------------------------------------------------------------
+![](images/aeon_t2_banner_icon.png "Aeon Tech 2 Banner") 
+-------------------------------------------------------------------
 ### Planetary Structures  
 ![](images/UAB0206_icon.png "Spaceship Yard")
 ![](images/UABAOC200_icon.png "Anti Spaceship Cannon")
@@ -40,7 +42,9 @@
 ![](images/UASP0205_icon.png "Fleet Support")
 
 
-## Tech 3
+---------------------------------------------------------------
+![](images/aeon_t3_banner_icon.png "Aeon Tech 3 Banner") 
+-------------------------------------------------------------------
 ### Planetary Structures  
 ![](images/UAB0306_icon.png "Spaceship Yard")
 ![](images/UABAOC300_icon.png "Heavy Anti Spaceship Cannon")
