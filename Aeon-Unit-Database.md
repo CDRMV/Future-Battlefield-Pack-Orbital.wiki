@@ -3,7 +3,7 @@
 ![](images/aeon_banner_icon.png) 
 
 ---------------------------------------------------------------
-<img src="images/aeon_t1_banner_icon.png" width="500">  
+<h2><img src="images/aeon_t1_banner_icon.png" width="500"></h2>  
 
 ---------------------------------------------------------------  
 ### Planetary Structures
