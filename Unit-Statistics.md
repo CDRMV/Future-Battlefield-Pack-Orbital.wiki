@@ -57,8 +57,8 @@
 | Techlevel | 2 |
 | Special Feature | Enhancement Upgrades |
 
-## Orbital Engineer
-| <img src="images/UASP0100_icon.png" width="100">  | Orbital Engineer | 
+## Orbital Engineers
+| <img src="images/UASP0100_icon.png" width="100">  | Tech 1 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0100 | 
 | Faction | Aeon | 
@@ -66,7 +66,7 @@
 | Can be built by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
 | Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
-| <img src="images/UASP0200_icon.png" width="100"> | Orbital Engineer | 
+| <img src="images/UASP0200_icon.png" width="100"> | Tech 2 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0200 | 
 | Faction | Aeon | 
@@ -74,7 +74,7 @@
 | Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
-| <img src="images/UASP0300_icon.png" width="100"> | Orbital Engineer | 
+| <img src="images/UASP0300_icon.png" width="100"> | Tech 3 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0300 | 
 | Faction | Aeon | 
