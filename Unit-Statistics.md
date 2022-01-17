@@ -9,21 +9,21 @@
 | Upgradeable | Yes |
 
 ## Light Anti Spaceship Cannon
-| ![](images/UABAOC100_icon.png)  | Light Anti Spaceship Cannon | 
+| <img src="images/UABAOC100_icon.png" width="100"> | Light Anti Spaceship Cannon | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
 
 ## Light Anti Spaceship Support Cannon
-| ![](images/UABAOSC100_icon.png)  | Light Anti Spaceship Support Cannon | 
+| <img src="images/UABAOSC100_icon.png" width="100"> | Light Anti Spaceship Support Cannon | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
 
 ## Ring Platform
-| ![](images/UABRT100_icon.png)  | Ring Platform | 
+| <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
 | --------------- | --------------- | 
 | Unit ID's: | UABRT100, UABRT200, UABRT300 | 
 | Faction | Aeon | 
@@ -32,7 +32,7 @@
 | Special Feature | Dropable and Buildable |
 
 ## Orbital Spaceship Yard
-| ![](images/UASOS1000_icon.png)  | Orbital Spaceship Yard | 
+| <img src="images/UASOS1000_icon.png" width="100"> | Orbital Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1000, UASOS2000, UASOS3000 | 
 | Faction | Aeon | 
@@ -41,7 +41,7 @@
 | Special Feature | Additonal Defenses |
 
 ## Orbital Capital Spaceship Yard
-| ![](images/UASOS1001_icon.png)  | Orbital Capital Spaceship Yard | 
+| <img src="images/UASOS1001_icon.png" width="100">  | Orbital Capital Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1001, UASOS2001, UASOS3001 | 
 | Faction | Aeon | 
@@ -50,7 +50,7 @@
 | Special Feature | Additonal Defenses |
 
 ## Spacestation
-| ![](images/UASOS2002_icon.png)  | Spacestation | 
+| <img src="images/UASOS2002_icon.png" width="100">  | Spacestation | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2002 | 
 | Faction | Aeon | 
@@ -58,7 +58,7 @@
 | Special Feature | Enhancement Upgrades |
 
 ## Orbital Engineer
-| ![](images/UASP0100_icon.png)  | Orbital Engineer | 
+| <img src="images/UASP0100_icon.png" width="100">  | Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0100 | 
 | Faction | Aeon | 
@@ -67,7 +67,7 @@
 | Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
 ## Corvette (Spaceship)
-| ![](images/UASP0101_icon.png)  | Corvette (Spaceship) | 
+| <img src="images/UASP0101_icon.png" width="100"> | Corvette (Spaceship) | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0101 | 
 | Faction | Aeon | 
@@ -82,7 +82,7 @@
 | Description | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
 
 ## Frigate (Spaceship)
-| ![](images/UASP0102_icon.png)  | Frigate (Spaceship) | 
+| <img src="images/UASP0102_icon.png" width="100"> | Frigate (Spaceship) | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0102 | 
 | Faction | Aeon | 
@@ -98,7 +98,7 @@
 | Description | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
 
 ## Orbital Engineer
-| ![](images/UASP0200_icon.png)  | Orbital Engineer | 
+| <img src="images/UASP0200_icon.png" width="100"> | Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0200 | 
 | Faction | Aeon | 
@@ -107,7 +107,7 @@
 | Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
 ## Destroyer (Spaceship)
-| ![](images/UASP0201_icon.png)  | Destroyer (Spaceship) | 
+| <img src="images/UASP0201_icon.png" width="100"> | Destroyer (Spaceship) | 
 | --------------- | --------------- |
 | Unit ID: | UASP0201 | 
 | Faction | Aeon | 
@@ -123,7 +123,7 @@
 | Description | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
 
 ## Cruiser (Spaceship)
-| ![](images/UASP0202_icon.png)  | Cruiser (Spaceship) | 
+| <img src="images/UASP0202_icon.png" width="100"> | Cruiser (Spaceship) | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0202 | 
 | Faction | Aeon | 
@@ -139,7 +139,7 @@
 | Description | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
 
 ## Orbital Engineer
-| ![](images/UASP0300_icon.png)  | Orbital Engineer | 
+| <img src="images/UASP0300_icon.png" width="100"> | Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0300 | 
 | Faction | Aeon | 
