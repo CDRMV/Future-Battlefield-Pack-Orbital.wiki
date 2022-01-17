@@ -63,6 +63,7 @@
 | Unit ID: | UASP0100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
+| Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
 ## Corvette (Spaceship)
 | ![](images/UASP0101_icon.png)  | Corvette (Spaceship) | 
@@ -97,6 +98,7 @@
 | Unit ID: | UASP0200 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
+| Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
 ## Destroyer (Spaceship)
 | ![](images/UASP0201_icon.png)  | Destroyer (Spaceship) | 
@@ -132,6 +134,7 @@
 | Unit ID: | UASP0300 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
+| Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
 # Cybran
 
