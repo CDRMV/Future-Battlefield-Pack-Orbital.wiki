@@ -3,7 +3,7 @@
 ![](images/aeon_banner_icon.png) 
 
 ---------------------------------------------------------------
-<h2><img src="images/aeon_t1_banner_icon.png" width="500">Tech 1</h2>  
+<h2><img src="images/aeon_t1_banner_icon.png" width="500"></h2>  
 
 ---------------------------------------------------------------  
 ### Planetary Structures
@@ -20,7 +20,7 @@
 | --------------- | --------------- | --------------- | --------------- | --------------- |
 
 ---------------------------------------------------------------
-<img src="images/aeon_t2_banner_icon.png" width="500">  
+<h2><img src="images/aeon_t2_banner_icon.png" width="500"></h2>  
 
 ---------------------------------------------------------------  
 ### Planetary Structures  
@@ -39,7 +39,7 @@
 |![](images/UASPT0200_icon.png "Freighter")|
 | --------------- |
 ---------------------------------------------------------------
-<img src="images/aeon_t3_banner_icon.png" width="500">  
+<h2><img src="images/aeon_t3_banner_icon.png" width="500"></h2>  
 
 ---------------------------------------------------------------  
 ### Planetary Structures  
@@ -54,14 +54,14 @@
 |![](images/UASP0300_icon.png "Engineer")|![](images/UASP0302_icon.png "Battleship")|![](images/UASP0304_icon.png "Dropshuttle Carrier")|
 | --------------- | --------------- | --------------- |
 ---------------------------------------------------------------
-<img src="images/aeon_t4_banner_icon.png" width="500">  
+<h2><img src="images/aeon_t4_banner_icon.png" width="500"></h2>  
 
 ---------------------------------------------------------------  
 ### Orbital Vehicles
 |![](images/UASP0404_icon.png "Experimental Dropshuttle Carrier")|
 | --------------- |
 ---------------------------------------------------------------
-<img src="images/aeon_t35_banner_icon.png" width="500">  
+<h2><img src="images/aeon_t35_banner_icon.png" width="500"></h2>  
 
 ---------------------------------------------------------------  
 ### Planetary Vehicles 
@@ -72,14 +72,14 @@
 Coming Soon
 
 ---------------------------------------------------------------
-<img src="images/aeon_t5_banner_icon.png" width="500">  
+<h2><img src="images/aeon_t5_banner_icon.png" width="500"></h2>  
 
 ---------------------------------------------------------------  
 ### Orbital Vehicles
 Coming Soon
 
 ---------------------------------------------------------------
-<img src="images/aeon_t6_banner_icon.png" width="500">  
+<h2><img src="images/aeon_t6_banner_icon.png" width="500"></h2>  
 
 ---------------------------------------------------------------  
 ### Orbital Vehicles
