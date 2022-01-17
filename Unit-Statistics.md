@@ -29,7 +29,7 @@
 | Faction | Aeon | 
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
-| Special Feature | Dropable or Buildable |
+| Special Feature | Dropable and Buildable |
 
 ## Orbital Spaceship Yard
 | ![](images/UASOS1000_icon.png)  | Orbital Spaceship Yard | 
