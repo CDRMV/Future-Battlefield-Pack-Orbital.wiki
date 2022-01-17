@@ -87,14 +87,14 @@
 | Unit ID: | UASP0102 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Can be built by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
+| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Name | | 
 | Class | Frigate | 
 | Role | Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
 | Abilities | * Hangar <br></br> * Sensors (Radar) <br></br>* Planetary Bombardment <br></br>* Hyperspace Jump (Teleport) | 
-| Building Options | Starfighters and Starbombers |
+| Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
 
 ## Orbital Engineer
@@ -103,7 +103,7 @@
 | Unit ID: | UASP0200 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
+| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
 ## Destroyer (Spaceship)
@@ -112,14 +112,14 @@
 | Unit ID: | UASP0201 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
+| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Name | | 
 | Class | Destroyer | 
-| Role | Escort and Assault | 
+| Role | * Escort <br></br>  * Assault | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
 | Abilities | * Hangar <br></br> * Sensors (Radar) <br></br> * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | Starfighters and Starbombers |
+| Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
 
 ## Cruiser (Spaceship)
@@ -128,14 +128,14 @@
 | Unit ID: | UASP0202 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
+| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Name | | 
 | Class | Cruiser | 
-| Role | Escort, Assault, Long Distance Support | 
+| Role | * Escort <br></br> * Assault <br></br> * Long Distance Fire Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
 | Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | Starfighters and Starbombers |
+| Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
 
 ## Orbital Engineer
@@ -144,8 +144,24 @@
 | Unit ID: | UASP0300 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Can be built by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
+| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
+
+## Cruiser (Spaceship)
+| <img src="images/UASP0302_icon.png" width="100"> | Battleship (Spaceship) | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0302 | 
+| Faction | Aeon | 
+| Techlevel | 3 |
+| Can be built by | Orbital Capital Spaceship Yard | 
+| Name | | 
+| Class | Battleship | 
+| Role |  * Assault <br></br> * Long Distance Fire Support <br></br> * Planetary Bombardment| 
+| Defense Systems | Personal Shield | 
+| Weapons | | 
+| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Building Options | * Starfighters <br></br>  * Starbombers |
+| Description | An heavy Space Battleship. <br></br>It has access to an Hangar to produce and storage small Space Vessels like Starfighters. <br></br>It is armed with powerful Anti Spaceship, Anti Starfighter and medium Planetary Bombardment Weapons. |
 
 # Cybran
 
