@@ -75,6 +75,7 @@
 | Role | Scout | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
+| Abilities | Sensors (Radar) | 
 
 ## Frigate (Spaceship)
 | ![](images/UASP0101_icon.png)  | Frigate (Spaceship) | 
@@ -87,8 +88,22 @@
 | Role | Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | 2X Hangar, Sensors (Radar and Sonar) | 
+| Abilities | 2x Hangars, Sensors (Radar) | 
 | Available Building Options | Starfighters and Starbombers |
+
+## Orbital Engineer
+| ![](images/UASP0200_icon.png)  | Orbital Engineer | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0200 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+
+## Orbital Engineer
+| ![](images/UASP0300_icon.png)  | Orbital Engineer | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0300 | 
+| Faction | Aeon | 
+| Techlevel | 3 |
 
 # Cybran
 
