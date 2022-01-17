@@ -138,6 +138,37 @@
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
 
+## Interdictor (Spaceship)
+| <img src="images/UASP0203_icon.png" width="100"> | Interdictor (Spaceship) | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0203 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Name | | 
+| Class | Interdictor | 
+| Role | * Escort <br></br> * Support <br></br> * Ambush | 
+| Defense Systems | Personal Shield | 
+| Weapons | | 
+| Abilities | * Gravity Generator * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Description | An special Spaceship.<br></br>It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. <br></br>It is armed with powerful Anti Spaceship Weapons and an improved Shield. |
+
+## Dropshuttle Carrier (Spaceship)
+| <img src="images/UASP0204_icon.png" width="100"> | Dropshuttle Carrier (Spaceship) | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0204 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Name | | 
+| Class | Dropshuttle Carrier | 
+| Role | * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
+| Defense Systems | Personal Shield | 
+| Weapons | | 
+| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Building Options | * Dropshuttles |
+| Description | An medium Transport Spaceship.<br></br>It has an large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
+
 ## Orbital Engineer
 | <img src="images/UASP0300_icon.png" width="100"> | Orbital Engineer | 
 | --------------- | --------------- | 
@@ -147,7 +178,7 @@
 | Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
-## Cruiser (Spaceship)
+## Battleship (Spaceship)
 | <img src="images/UASP0302_icon.png" width="100"> | Battleship (Spaceship) | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0302 | 
@@ -162,6 +193,22 @@
 | Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An heavy Space Battleship. <br></br>It has access to an Hangar to produce and storage small Space Vessels like Starfighters. <br></br>It is armed with powerful Anti Spaceship, Anti Starfighter and medium Planetary Bombardment Weapons. |
+
+## Dropshuttle Carrier (Spaceship)
+| <img src="images/UASP0304_icon.png" width="100"> | Dropshuttle Carrier (Spaceship) | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0204 | 
+| Faction | Aeon | 
+| Techlevel | 3 |
+| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Name | | 
+| Class | Dropshuttle Carrier | 
+| Role | * Assault <br></br> * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
+| Defense Systems | Personal Shield | 
+| Weapons | | 
+| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Building Options | * Dropshuttles |
+| Description | An heavy Transport Spaceship.<br></br>It has an larger Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
 
 # Cybran
 
