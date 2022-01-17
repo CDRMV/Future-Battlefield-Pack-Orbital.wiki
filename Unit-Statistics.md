@@ -108,7 +108,7 @@
 
 ## Destroyer (Spaceship)
 | ![](images/UASP0201_icon.png)  | Destroyer (Spaceship) | 
-| --------------- | --------------- |  --------------- | 
+| --------------- | --------------- |
 | Unit ID: | UASP0201 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
