@@ -76,7 +76,7 @@
 | Role | Scout | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | Sensors (Radar), Planetary Bombardment, Hyperspace Jump (Teleport)  | 
+| Abilities | Sensors (Radar),\ Planetary Bombardment,\ Hyperspace Jump (Teleport)  | 
 | Description | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
 
 ## Frigate (Spaceship)
