@@ -88,7 +88,10 @@
 | Role | Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | 2x Hangars,   Sensors (Radar),   Planetary Bombardment, Hyperspace Jump (Teleport) | 
+| Abilities | 2x Hangars, 
+Sensors (Radar), 
+Planetary Bombardment, 
+Hyperspace Jump (Teleport) | 
 | Available Building Options | Starfighters and Starbombers |
 
 ## Orbital Engineer
