@@ -57,6 +57,36 @@
 | Techlevel | 2 |
 | Special Feature | Enhancement Upgrades |
 
+## Orbital Engineer
+| ![](images/UASP0100_icon.png)  | Orbital Engineer | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0100 | 
+| Faction | Aeon | 
+| Techlevel | 1 |
+
+## Corvette (Spaceship)
+| ![](images/UASP0101_icon.png)  | Corvette (Spaceship) | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0101 | 
+| Faction | Aeon | 
+| Techlevel | 1 |
+| Name | | 
+| Class | Corvette | 
+| Role | Scout | 
+| Weapons | | 
+
+## Frigate (Spaceship)
+| ![](images/UASP0101_icon.png)  | Frigate (Spaceship) | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0101 | 
+| Faction | Aeon | 
+| Techlevel | 1 |
+| Name | | 
+| Class | Frigate | 
+| Role | Support | 
+| Weapons | | 
+| Abilities | |H
+
 # Cybran
 
 # Seraphim
