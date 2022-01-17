@@ -87,7 +87,8 @@
 | Role | Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | Hangar |H
+| Abilities | 2X Hangar, Sensors (Radar and Sonar) | 
+| Available Building Options | Starfighters and Starbombers |
 
 # Cybran
 
