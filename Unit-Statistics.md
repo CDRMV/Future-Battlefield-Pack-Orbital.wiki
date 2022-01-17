@@ -90,9 +90,9 @@
 | Role | Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | 2x Hangars, Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
+| Abilities | 2x Hangars, <br></br> Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
 | Available Building Options | Starfighters and Starbombers |
-| Description | An basic Spaceship, which comes with an integrated Hangar and a huge amount of Light Anti Spaceship Turrets. |
+| Description | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
 
 ## Orbital Engineer
 | ![](images/UASP0200_icon.png)  | Orbital Engineer | 
