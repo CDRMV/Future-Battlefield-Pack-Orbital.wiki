@@ -46,6 +46,14 @@
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
 
+## Spacestation
+| ![](images/UASOS2002_icon.png)  | Spacestation | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS2002 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+| Special Feature | Enhancement Upgrades |
+
 # Cybran
 
 # Seraphim
