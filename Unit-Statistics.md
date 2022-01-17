@@ -66,6 +66,22 @@
 | Can be built by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
 | Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
+| <img src="images/UASP0200_icon.png" width="100"> | Orbital Engineer | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0200 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
+
+| <img src="images/UASP0300_icon.png" width="100"> | Orbital Engineer | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0300 | 
+| Faction | Aeon | 
+| Techlevel | 3 |
+| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
+
 ## Corvette (Spaceship)
 | <img src="images/UASP0101_icon.png" width="100"> | Corvette (Spaceship) | 
 | --------------- | --------------- | 
@@ -96,15 +112,6 @@
 | Abilities | * Hangar <br></br> * Sensors (Radar) <br></br>* Planetary Bombardment <br></br>* Hyperspace Jump (Teleport) | 
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
-
-## Orbital Engineer
-| <img src="images/UASP0200_icon.png" width="100"> | Orbital Engineer | 
-| --------------- | --------------- | 
-| Unit ID: | UASP0200 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
-| Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
 ## Destroyer (Spaceship)
 | <img src="images/UASP0201_icon.png" width="100"> | Destroyer (Spaceship) | 
@@ -168,15 +175,6 @@
 | Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Building Options | * Dropshuttles |
 | Description | An medium Transport Spaceship.<br></br>It has an large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
-
-## Orbital Engineer
-| <img src="images/UASP0300_icon.png" width="100"> | Orbital Engineer | 
-| --------------- | --------------- | 
-| Unit ID: | UASP0300 | 
-| Faction | Aeon | 
-| Techlevel | 3 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
-| Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
 ## Battleship (Spaceship)
 | <img src="images/UASP0302_icon.png" width="100"> | Battleship (Spaceship) | 
