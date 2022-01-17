@@ -77,11 +77,12 @@
 | Defense Systems | Personal Shield | 
 | Weapons | | 
 | Abilities | Sensors (Radar), Planetary Bombardment, Hyperspace Jump (Teleport)  | 
+| Description | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
 
 ## Frigate (Spaceship)
-| ![](images/UASP0101_icon.png)  | Frigate (Spaceship) | 
+| ![](images/UASP0102_icon.png)  | Frigate (Spaceship) | 
 | --------------- | --------------- | 
-| Unit ID: | UASP0101 | 
+| Unit ID: | UASP0102 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
 | Name | | 
@@ -91,6 +92,7 @@
 | Weapons | | 
 | Abilities | 2x Hangars, Sensors (Radar), Planetary Bombardment, Hyperspace Jump (Teleport) | 
 | Available Building Options | Starfighters and Starbombers |
+| Description | An basic Spaceship, which comes with an integrated Hangar and a huge amount of Light Anti Spaceship Turrets. |
 
 ## Orbital Engineer
 | ![](images/UASP0200_icon.png)  | Orbital Engineer | 
