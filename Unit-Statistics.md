@@ -1,7 +1,7 @@
 # Aeon
-## Planetary Orbital Factory
+## Planetary Spaceship Yard
 
-| ![](images/UAB0106_icon.png)  | Planetary Orbital Factory | 
+| ![](images/UAB0106_icon.png)  | Planetary Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
 | Faction | Aeon | 
