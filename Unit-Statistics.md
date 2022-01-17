@@ -90,8 +90,8 @@
 | Role | Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | 2x Hangars, <br></br> Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
-| Available Building Options | Starfighters and Starbombers |
+| Abilities | Hangar, <br></br> Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
+| Building Options | Starfighters and Starbombers |
 | Description | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
 
 ## Orbital Engineer
@@ -113,8 +113,9 @@
 | Role | Escort and Assault | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | 2x Hangars, <br></br> Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
-| Available Building Options | Starfighters and Starbombers |
+| Abilities | Hangar, <br></br> Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
+| Building Options | Starfighters and Starbombers |
+| Description | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
 
 ## Cruiser (Spaceship)
 | ![](images/UASP0202_icon.png)  | Cruiser (Spaceship) | 
@@ -127,8 +128,9 @@
 | Role | Escort, Assault, Long Distance Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | 2x Hangars, <br></br> Sensors (Radar),<br></br>  Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
+| Abilities | Hangar, <br></br> Sensors (Radar),<br></br>  Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
 | Available Building Options | Starfighters and Starbombers |
+| Description | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
 
 ## Orbital Engineer
 | ![](images/UASP0300_icon.png)  | Orbital Engineer | 
