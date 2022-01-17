@@ -78,7 +78,7 @@
 | Role | Scout | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
+| Abilities | * Sensors (Radar), <br></br>*  Planetary Bombardment, <br></br> * Hyperspace Jump (Teleport) | 
 | Description | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
 
 ## Frigate (Spaceship)
@@ -93,7 +93,7 @@
 | Role | Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | Hangar, <br></br> Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
+| Abilities | * Hangar, <br></br> * Sensors (Radar), <br></br>* Planetary Bombardment, <br></br>* Hyperspace Jump (Teleport) | 
 | Building Options | Starfighters and Starbombers |
 | Description | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
 
@@ -108,7 +108,7 @@
 
 ## Destroyer (Spaceship)
 | ![](images/UASP0201_icon.png)  | Destroyer (Spaceship) | 
-| --------------- | --------------- | 
+| --------------- | --------------- |  --------------- | 
 | Unit ID: | UASP0201 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
@@ -118,7 +118,7 @@
 | Role | Escort and Assault | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | Hangar, <br></br> Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
+| Abilities | * Hangar, <br></br> * Sensors (Radar), <br></br> * Planetary Bombardment, <br></br> * Hyperspace Jump (Teleport) | 
 | Building Options | Starfighters and Starbombers |
 | Description | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
 
@@ -134,7 +134,7 @@
 | Role | Escort, Assault, Long Distance Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | Hangar, <br></br> Sensors (Radar),<br></br>  Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
+| Abilities | * Hangar, <br></br> * Sensors (Radar),<br></br>  * Planetary Bombardment, <br></br> * Hyperspace Jump (Teleport) | 
 | Building Options | Starfighters and Starbombers |
 | Description | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
 
