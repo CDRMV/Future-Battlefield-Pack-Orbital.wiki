@@ -76,7 +76,7 @@
 | Role | Scout | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | Sensors (Radar), <br> Planetary Bombardment, Hyperspace Jump (Teleport)  | 
+| Abilities | Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
 | Description | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
 
 ## Frigate (Spaceship)
@@ -90,7 +90,7 @@
 | Role | Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | 2x Hangars, Sensors (Radar), Planetary Bombardment, Hyperspace Jump (Teleport) | 
+| Abilities | 2x Hangars, Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
 | Available Building Options | Starfighters and Starbombers |
 | Description | An basic Spaceship, which comes with an integrated Hangar and a huge amount of Light Anti Spaceship Turrets. |
 
@@ -113,7 +113,7 @@
 | Role | Escort and Assault | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | 2x Hangars, Sensors (Radar), Planetary Bombardment, Hyperspace Jump (Teleport) | 
+| Abilities | 2x Hangars, <br></br> Sensors (Radar), <br></br> Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
 | Available Building Options | Starfighters and Starbombers |
 
 ## Cruiser (Spaceship)
@@ -127,7 +127,7 @@
 | Role | Escort, Assault, Long Distance Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | 2x Hangars, Sensors (Radar), Planetary Bombardment, Hyperspace Jump (Teleport) | 
+| Abilities | 2x Hangars, <br></br> Sensors (Radar),<br></br>  Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
 | Available Building Options | Starfighters and Starbombers |
 
 ## Orbital Engineer
