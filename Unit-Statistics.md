@@ -29,6 +29,7 @@
 | Faction | Aeon | 
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
+| Special Feature | Dropable or Buildable |
 
 ## Orbital Spaceship Yard
 | ![](images/UASOS1000_icon.png)  | Orbital Spaceship Yard | 
@@ -37,6 +38,7 @@
 | Faction | Aeon | 
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
+| Special Feature | Additonal Defenses |
 
 ## Orbital Capital Spaceship Yard
 | ![](images/UASOS1001_icon.png)  | Orbital Capital Spaceship Yard | 
@@ -45,6 +47,7 @@
 | Faction | Aeon | 
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
+| Special Feature | Additonal Defenses |
 
 ## Spacestation
 | ![](images/UASOS2002_icon.png)  | Spacestation | 
