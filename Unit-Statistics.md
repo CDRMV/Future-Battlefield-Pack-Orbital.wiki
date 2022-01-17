@@ -73,6 +73,7 @@
 | Name | | 
 | Class | Corvette | 
 | Role | Scout | 
+| Defense Systems | Personal Shield | 
 | Weapons | | 
 
 ## Frigate (Spaceship)
@@ -84,8 +85,9 @@
 | Name | | 
 | Class | Frigate | 
 | Role | Support | 
+| Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | |H
+| Abilities | Hangar |H
 
 # Cybran
 
