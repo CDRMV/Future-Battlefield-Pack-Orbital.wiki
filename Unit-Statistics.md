@@ -75,7 +75,7 @@
 | Role | Scout | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | Sensors (Radar) | 
+| Abilities | Sensors (Radar), Planetary Bombardment, Hyperspace Jump (Teleport)  | 
 
 ## Frigate (Spaceship)
 | ![](images/UASP0101_icon.png)  | Frigate (Spaceship) | 
@@ -88,7 +88,7 @@
 | Role | Support | 
 | Defense Systems | Personal Shield | 
 | Weapons | | 
-| Abilities | 2x Hangars, Sensors (Radar) | 
+| Abilities | 2x Hangars, Sensors (Radar), Planetary Bombardment, Hyperspace Jump (Teleport) | 
 | Available Building Options | Starfighters and Starbombers |
 
 ## Orbital Engineer
@@ -97,6 +97,34 @@
 | Unit ID: | UASP0200 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
+
+## Destroyer (Spaceship)
+| ![](images/UASP0201_icon.png)  | Destroyer (Spaceship) | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0201 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+| Name | | 
+| Class | Destroyer | 
+| Role | Escort and Assault | 
+| Defense Systems | Personal Shield | 
+| Weapons | | 
+| Abilities | 2x Hangars, Sensors (Radar), Planetary Bombardment, Hyperspace Jump (Teleport) | 
+| Available Building Options | Starfighters and Starbombers |
+
+## Cruiser (Spaceship)
+| ![](images/UASP0202_icon.png)  | Cruiser (Spaceship) | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0202 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+| Name | | 
+| Class | Cruiser | 
+| Role | Escort, Assault, Long Distance Support | 
+| Defense Systems | Personal Shield | 
+| Weapons | | 
+| Abilities | 2x Hangars, Sensors (Radar), Planetary Bombardment, Hyperspace Jump (Teleport) | 
+| Available Building Options | Starfighters and Starbombers |
 
 ## Orbital Engineer
 | ![](images/UASP0300_icon.png)  | Orbital Engineer | 
