@@ -200,7 +200,7 @@
 | Unit ID: | UASP0304 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Can be built by | Orbital Capital Spaceship Yard | 
 | Name | | 
 | Class | Dropshuttle Carrier | 
 | Role | * Assault <br></br> * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
