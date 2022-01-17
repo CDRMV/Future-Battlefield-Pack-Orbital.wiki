@@ -129,7 +129,7 @@
 | Defense Systems | Personal Shield | 
 | Weapons | | 
 | Abilities | Hangar, <br></br> Sensors (Radar),<br></br>  Planetary Bombardment, <br></br> Hyperspace Jump (Teleport) | 
-| Available Building Options | Starfighters and Starbombers |
+| Building Options | Starfighters and Starbombers |
 | Description | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
 
 ## Orbital Engineer
