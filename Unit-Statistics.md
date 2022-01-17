@@ -3,9 +3,9 @@
 
 | ![](images/UAB0106_icon.png)  | Planetary Orbital Factory | 
 | --------------- | --------------- | 
-| Unit ID: | UAB0106 | 
+| Unit ID: | UAB0106, UAB0206, UAB0306 | 
 | Faction | Aeon | 
-| Techlevel | 1 |
+| Techlevel | 1 - 3 |
 
 ## Light Anti Spaceship Cannon
 | ![](images/UABAOC100_icon.png)  | Light Anti Spaceship Cannon | 
@@ -24,9 +24,23 @@
 ## Ring Platform
 | ![](images/UABRT100_icon.png)  | Ring Platform | 
 | --------------- | --------------- | 
-| Unit ID: | UABRT100 | 
+| Unit ID: | UABRT100, UABRT200, UABRT300 | 
 | Faction | Aeon | 
-| Techlevel | 1 |
+| Techlevel | 1 - 3 |
+
+## Orbital Spaceship Yard
+| ![](images/UASOS1000_icon.png)  | Orbital Spaceship Yard | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS1000, UASOS2000, UASOS3000 | 
+| Faction | Aeon | 
+| Techlevel | 1 - 3 |
+
+## Orbital Capital Spaceship Yard
+| ![](images/UASOS1001_icon.png)  | Orbital Capital Spaceship Yard | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS1001, UASOS2001, UASOS3001 | 
+| Faction | Aeon | 
+| Techlevel | 1 - 3 |
 
 # Cybran
 
