@@ -208,6 +208,22 @@
 | Building Options | * Dropshuttles |
 | Description | An heavy Transport Spaceship.<br></br>It has an larger Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
 
+## Experimental Dropshuttle Carrier (Spaceship)
+| <img src="images/UASP0404_icon.png" width="100"> | Experimental Dropshuttle Carrier (Spaceship) | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0404 | 
+| Faction | Aeon | 
+| Techlevel | Experimental |
+| Can be built by | Orbital Capital Spaceship Yard | 
+| Name | | 
+| Class | Experimental Dropshuttle Carrier | 
+| Role | * Assault <br></br> * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
+| Defense Systems | Personal Shield | 
+| Weapons | | 
+| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Building Options | * Starfighters<br></br> * Starbombers<br></br> * Dropshuttles |
+| Description | An very large Transport Spaceship.<br></br>It has a large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br>Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots.<br></br>It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. <br></br>However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment |
+
 # Cybran
 
 # Seraphim
