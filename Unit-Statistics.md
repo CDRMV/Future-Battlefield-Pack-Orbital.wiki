@@ -111,7 +111,6 @@
 | Attached Prebuild Units | Random Tech 1 Land Unit | 
 | Description | An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br>It is armed with some Anti Starfighter and Ground Attack Weapons.|
 
-## Dropshuttles
 | <img src="images/UAFSF204_icon.png" width="100">  | Tech 2 Ring Platform Dropshuttle | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF204 | 
