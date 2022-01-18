@@ -82,6 +82,26 @@
 | Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
+## Starfighters
+| <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 Basic Starfighter | 
+| --------------- | --------------- | 
+| Unit ID: | UAFSF100 | 
+| Faction | Aeon | 
+| Techlevel | 1 |
+| Can be built by | Hangar | 
+| Description | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
+
+## Starbombers
+| <img src="images/UAFSF101_icon.png" width="100">  | Tech 1 Basic Starbomber | 
+| --------------- | --------------- | 
+| Unit ID: | UAFSF101 | 
+| Faction | Aeon | 
+| Techlevel | 1 |
+| Can be built by | Hangar | 
+| Description | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers and an additional Defense Turret agianst enemy Starfighters.|
+
+## Dropshuttles
+
 ## Corvette (Spaceship)
 | <img src="images/UASP0101_icon.png" width="100"> | Corvette (Spaceship) | 
 | --------------- | --------------- | 
