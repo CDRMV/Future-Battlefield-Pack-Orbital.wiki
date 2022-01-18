@@ -98,7 +98,7 @@
 | Faction | Aeon | 
 | Techlevel | 1 |
 | Can be built by | Hangar | 
-| Description | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers and an additional Defense Turret agianst enemy Starfighters.|
+| Description | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.|
 
 ## Dropshuttles
 
