@@ -1,5 +1,6 @@
 # Aeon
-## Planetary Spaceship Yard
+## Planetary Structures
+### Planetary Spaceship Yard
 
 | <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard | 
 | --------------- | --------------- | 
@@ -8,22 +9,22 @@
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
 
-## Anti Spaceship Cannon's
-### Tech 1 Light Anti Spaceship Cannon
+### Anti Spaceship Cannon's
+#### Tech 1 Light Anti Spaceship Cannon
 | <img src="images/UABAOC100_icon.png" width="100"> | Light Anti Spaceship Cannon (L.A.S.C) | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
 
-### Tech 2 Anti Spaceship Cannon
+#### Tech 2 Anti Spaceship Cannon
 | <img src="images/UABAOC200_icon.png" width="100"> | Anti Spaceship Cannon (A.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC200 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
 
-### Tech 3 Heavy Anti Spaceship Cannon
+#### Tech 3 Heavy Anti Spaceship Cannon
 | <img src="images/UABAOC300_icon.png" width="100"> | Heavy Anti Spaceship Cannon (H.A.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC300 | 
