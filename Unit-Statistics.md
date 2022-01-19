@@ -108,7 +108,7 @@
 | Techlevel | 2 |
 | Can be built by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
 | Abilities | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
-| Attached Prebuild Units | Random Tech 1 Land Unit | 
+| Prebuild Unit | Random Tech 1 Land Unit | 
 | Description | An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br>It is armed with some Anti Starfighter and Ground Attack Weapons.|
 
 | <img src="images/UAFSF204_icon.png" width="100">  | Tech 2 Ring Platform Dropshuttle | 
@@ -119,6 +119,16 @@
 | Can be built by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar)| 
 | Abilities | * Transport <br></br> * Drop a Ring Platform | 
 | Description | An modified Mysteria Dropshuttle.<br></br>This Unit is able to Drop an Ring Platform to the Planets Surface.|
+
+| <img src="images/UAFSF303_icon.png" width="100">  | Tech 2 Dropshuttle | 
+| --------------- | --------------- | 
+| Unit ID: | UAFSF303 | 
+| Faction | Aeon | 
+| Techlevel | 3 |
+| Can be built by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
+| Abilities | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
+| Prebuild Unit | Random Tech 2 Land Unit | 
+| Description | An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.|
 
 ## Corvette (Spaceship)
 | <img src="images/UASP0101_icon.png" width="100"> | Corvette (Spaceship) | 
