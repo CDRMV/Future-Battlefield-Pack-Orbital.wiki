@@ -8,15 +8,15 @@
 ---------------------------------------------------------------  
 ### Planetary Structures
 
-| <a href="#planetary-spaceship-yard" target="_blank">![](images/UAB0106_icon.png "Spaceship Yard")</a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics-(Aeon)#tech-1-lasc" target="_blank">![](images/UABAOC100_icon.png "Light Anti Spaceship Cannon")</a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics-(Aeon)#tech-1-lassc" target="_blank">![](images/UABAOSC100_icon.png "Light Anti Spaceship Support Cannon")</a> |<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics-(Aeon)#ring-platform" target="_blank">![](images/UABRT100_icon.png "Ring Platform")</a> | 
+| <a href="#planetary-spaceship-yard" target="_blank">![](images/UAB0106_icon.png "Spaceship Yard")</a> | <a href="#tech-1-lasc" target="_blank">![](images/UABAOC100_icon.png "Light Anti Spaceship Cannon")</a> | <a href="#tech-1-lassc" target="_blank">![](images/UABAOSC100_icon.png "Light Anti Spaceship Support Cannon")</a> |<a href="#ring-platform" target="_blank">![](images/UABRT100_icon.png "Ring Platform")</a> | 
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
-|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics-(Aeon)#orbital-spaceship-yard" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics-(Aeon)#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |
+|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |
 | --------------- | --------------- |
 
 ### Orbital Vehicles
-|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics-(Aeon)#tech-1-orbital-engineer" target="_blank">![](images/UASP0100_icon.png "Engineer")</a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics-(Aeon)#tech-1-basic-starfighter" target="_blank">![](images/UAFSF100_icon.png "Basic Starfighter")</a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics-(Aeon)#tech-1-basic-starbomber" target="_blank">![](images/UAFSF101_icon.png "Basic Starbomber")</a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics-(Aeon)#tech-1-corvette" target="_blank">![](images/UASP0101_icon.png "Corvette")</a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Statistics-(Aeon)#tech-1-frigate" target="_blank">![](images/UASP0102_icon.png "Frigate")</a>|
+|<a href="#tech-1-orbital-engineer" target="_blank">![](images/UASP0100_icon.png "Engineer")</a>|<a href="#tech-1-basic-starfighter" target="_blank">![](images/UAFSF100_icon.png "Basic Starfighter")</a>|<a href="#tech-1-basic-starbomber" target="_blank">![](images/UAFSF101_icon.png "Basic Starbomber")</a>|<a href="#tech-1-corvette" target="_blank">![](images/UASP0101_icon.png "Corvette")</a>|<a href="#tech-1-frigate" target="_blank">![](images/UASP0102_icon.png "Frigate")</a>|
 | --------------- | --------------- | --------------- | --------------- | --------------- |
 
 ---------------------------------------------------------------
