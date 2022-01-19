@@ -8,19 +8,38 @@
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
 
-## Light Anti Spaceship Cannon
+## Anti Spaceship Cannon's
 | <img src="images/UABAOC100_icon.png" width="100"> | Light Anti Spaceship Cannon | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
 
-## Light Anti Spaceship Support Cannon
-| <img src="images/UABAOSC100_icon.png" width="100"> | Light Anti Spaceship Support Cannon | 
+| <img src="images/UABAOC100_icon.png" width="100"> | Anti Spaceship Cannon | 
 | --------------- | --------------- | 
-| Unit ID: | UABAOSC100 | 
+| Unit ID: | UABAOC200 | 
 | Faction | Aeon | 
-| Techlevel | 1 |
+| Techlevel | 2 |
+
+## Anti Spaceship Support Cannon's
+| <img src="images/UABAOSC100_icon.png" width="100"> | Anti Spaceship Support Cannon | 
+| --------------- | --------------- | 
+| Unit ID: | UABAOSC200 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+
+| <img src="images/UABAOC300_icon.png" width="100"> | Heavy Anti Spaceship Cannon | 
+| --------------- | --------------- | 
+| Unit ID: | UABAOC300 | 
+| Faction | Aeon | 
+| Techlevel | 3 |
+
+## Anti Spaceship Support Cannon's
+| <img src="images/UABAOSC300_icon.png" width="100"> | Heavy Anti Spaceship Support Cannon | 
+| --------------- | --------------- | 
+| Unit ID: | UABAOSC300 | 
+| Faction | Aeon | 
+| Techlevel | 3 |
 
 ## Ring Platform
 | <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
