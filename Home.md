@@ -32,8 +32,8 @@ A full Road Map and other Informations about the Mod Development can be found he
 https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/2.-Mod-Development
 
 
-## How can I get or install this Mod?     
-Here you can find the Install Instructions for this Mod:  
+## How can I install this Mod as Early Access?     
+Just follow the Install Instructions here:  
 https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/3.-Installation
 
 ## There are new Techlevels in this Mod?   
