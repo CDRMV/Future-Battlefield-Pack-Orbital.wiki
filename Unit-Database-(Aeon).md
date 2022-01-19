@@ -89,6 +89,7 @@ Coming Soon
 ---------------------------------------------------------------
 # Unit Statistics
 ---------------------------------------------------------------
+# Planetary Yards
 ## Planetary Spaceship Yard
 
 | <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard | 
@@ -98,6 +99,7 @@ Coming Soon
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
 
+# Planetary Defenses
 ## Anti Spaceship Cannon's
 ### Tech 1 L.A.S.C
 | <img src="images/UABAOC100_icon.png" width="100"> | Light Anti Spaceship Cannon (L.A.S.C) | 
@@ -142,6 +144,7 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 3 |
 
+# Planetary Structures
 ## Ring Platform
 | <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
 | --------------- | --------------- | 
@@ -151,7 +154,7 @@ Coming Soon
 | Upgradeable | Yes |
 | Special Feature | Dropable and Buildable |
 
-# Orbital Structures
+# Orbital Yards
 ## Orbital Spaceship Yard
 | <img src="images/UASOS1000_icon.png" width="100"> | Orbital Spaceship Yard | 
 | --------------- | --------------- | 
@@ -170,6 +173,7 @@ Coming Soon
 | Upgradeable | Yes |
 | Special Feature | Additonal Defenses |
 
+# Stations
 ## Spacestation
 | <img src="images/UASOS2002_icon.png" width="100">  | Spacestation | 
 | --------------- | --------------- | 
