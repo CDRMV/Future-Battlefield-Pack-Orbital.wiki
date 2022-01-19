@@ -32,8 +32,8 @@
 | --------------- | --------------- | --------------- |
 
 ### Orbital Vehicles
-|![](images/UASP0200_icon.png "Engineer")|![](images/UASP0201_icon.png "Destroyer")|![](images/UASP0202_icon.png "Cruiser")|![](images/UASP0203_icon.png "Interdictor")|![](images/UASP0204_icon.png "Dropshuttle Carrier")|![](images/UASP0205_icon.png "Fleet Support")|
-| --------------- | --------------- | --------------- | --------------- | --------------- | --------------- |
+|![](images/UASP0200_icon.png "Engineer")|![](images/UAFSF203_icon.png "Dropshuttle")|![](images/UAFSF203_icon.png "Ring Platform Dropshuttle")|![](images/UASP0201_icon.png "Destroyer")|![](images/UASP0202_icon.png "Cruiser")|![](images/UASP0203_icon.png "Interdictor")|![](images/UASP0204_icon.png "Dropshuttle Carrier")|![](images/UASP0205_icon.png "Fleet Support")|
+| --------------- | --------------- | --------------- | --------------- | --------------- | --------------- |--------------- |--------------- |
 
 ### Civilian Orbital Vehicles
 |![](images/UASPT0200_icon.png "Freighter")|
@@ -51,7 +51,7 @@
 | --------------- | --------------- |
 
 ### Orbital Vehicles
-|![](images/UASP0300_icon.png "Engineer")|![](images/UASP0302_icon.png "Battleship")|![](images/UASP0304_icon.png "Dropshuttle Carrier")|
+|![](images/UASP0300_icon.png "Engineer")|![](images/UAFSF303_icon.png "Dropshuttle")|![](images/UASP0302_icon.png "Battleship")|![](images/UASP0304_icon.png "Dropshuttle Carrier")|
 | --------------- | --------------- | --------------- |
 ---------------------------------------------------------------
 <h2><img src="images/aeon_t4_banner_icon.png" width="500"></h2>  
