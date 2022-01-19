@@ -154,8 +154,19 @@
 | Prebuild Unit | Random Tech 2 Land Unit | 
 | Description | An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.|
 
-## Corvette (Spaceship)
-| <img src="images/UASP0101_icon.png" width="100"> | Corvette (Spaceship) | 
+## Civilian Spaceships
+| <img src="images/UASPT0200_icon.png" width="100">  | Freighter | 
+| --------------- | --------------- | 
+| Unit ID: | UASPT0200 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+| Can be built by | * Tradeport | 
+| Abilities | * Mobile Energy and Mass Storage | 
+| Description | Coming Soon|
+
+## Spaceships
+## Corvette 
+| <img src="images/UASP0101_icon.png" width="100"> | Corvette | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0101 | 
 | Faction | Aeon | 
@@ -169,7 +180,7 @@
 | Abilities | * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Description | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
 
-## Frigate (Spaceship)
+## Frigate 
 | <img src="images/UASP0102_icon.png" width="100"> | Frigate (Spaceship) | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0102 | 
@@ -185,8 +196,8 @@
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
 
-## Destroyer (Spaceship)
-| <img src="images/UASP0201_icon.png" width="100"> | Destroyer (Spaceship) | 
+## Destroyer
+| <img src="images/UASP0201_icon.png" width="100"> | Destroyer | 
 | --------------- | --------------- |
 | Unit ID: | UASP0201 | 
 | Faction | Aeon | 
@@ -201,8 +212,8 @@
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
 
-## Cruiser (Spaceship)
-| <img src="images/UASP0202_icon.png" width="100"> | Cruiser (Spaceship) | 
+## Cruiser 
+| <img src="images/UASP0202_icon.png" width="100"> | Cruiser | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0202 | 
 | Faction | Aeon | 
@@ -217,8 +228,8 @@
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
 
-## Interdictor (Spaceship)
-| <img src="images/UASP0203_icon.png" width="100"> | Interdictor (Spaceship) | 
+## Interdictor 
+| <img src="images/UASP0203_icon.png" width="100"> | Interdictor | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0203 | 
 | Faction | Aeon | 
@@ -232,8 +243,8 @@
 | Abilities | * Gravity Generator * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Description | An special Spaceship.<br></br>It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. <br></br>It is armed with powerful Anti Spaceship Weapons and an improved Shield. |
 
-## Dropshuttle Carrier (Spaceship)
-| <img src="images/UASP0204_icon.png" width="100"> | Dropshuttle Carrier (Spaceship) | 
+## Dropshuttle Carrier 
+| <img src="images/UASP0204_icon.png" width="100"> | Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0204 | 
 | Faction | Aeon | 
@@ -248,8 +259,23 @@
 | Building Options | * Dropshuttles |
 | Description | An medium Transport Spaceship.<br></br>It has an large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
 
-## Battleship (Spaceship)
-| <img src="images/UASP0302_icon.png" width="100"> | Battleship (Spaceship) | 
+## Fleet Support
+| <img src="images/UASP0205_icon.png" width="100"> | Fleet Support | 
+| --------------- | --------------- |
+| Unit ID: | UASP0205 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Name | | 
+| Class | Military Freighter | 
+| Role | * Escort <br></br>  * Support | 
+| Defense Systems | Personal Shield | 
+| Weapons | | 
+| Abilities | * Sensors (Radar) <br></br> * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) <br></br> *Buff | 
+| Description | An medium Fleet Support Spaceship.<br></br>It is able to give some Boosts to nearby Spaceships, which can be effective in several Situations. |
+
+## Battleship
+| <img src="images/UASP0302_icon.png" width="100"> | Battleship | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0302 | 
 | Faction | Aeon | 
@@ -264,8 +290,8 @@
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An heavy Space Battleship. <br></br>It has access to an Hangar to produce and storage small Space Vessels like Starfighters. <br></br>It is armed with powerful Anti Spaceship, Anti Starfighter and medium Planetary Bombardment Weapons. |
 
-## Dropshuttle Carrier (Spaceship)
-| <img src="images/UASP0304_icon.png" width="100"> | Dropshuttle Carrier (Spaceship) | 
+## Dropshuttle Carrier 
+| <img src="images/UASP0304_icon.png" width="100"> | Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0304 | 
 | Faction | Aeon | 
@@ -280,8 +306,8 @@
 | Building Options | * Dropshuttles |
 | Description | An heavy Transport Spaceship.<br></br>It has an larger Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
 
-## Experimental Dropshuttle Carrier (Spaceship)
-| <img src="images/UASP0404_icon.png" width="100"> | Experimental Dropshuttle Carrier (Spaceship) | 
+## Experimental Dropshuttle Carrier 
+| <img src="images/UASP0404_icon.png" width="100"> | Experimental Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0404 | 
 | Faction | Aeon | 
