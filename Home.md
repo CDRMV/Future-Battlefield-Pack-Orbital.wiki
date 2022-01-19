@@ -1,6 +1,16 @@
 # Welcome to the FBP Orbital Wiki
 ![FBPO Logo](images/FBPO_icon.png)
+------------------------------------------------------------------------------------------------------------------------------
+# Unit Databases
+Note:  
+The Link will be removed and replaced by the Faction Logo soon.  
+| Aeon | Cybrans | Seraphim | UEF | Nomads |
+| --------------- | --------------- | --------------- | --------------- | --------------- |
+| * https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Aeon) | Image Placeholder | Image Placeholder | Image Placeholder | Image Placeholder |
+| In Progress| Coming Soon | Coming Soon | Coming Soon | Coming Soon |
 
+----------------------------------------------------------------------------------------------------------------------------
+# FAQ's
 ## What is FBP Orbital?
 Future Battlefield Pack Orbital (short: FBP Orbital) is an Modification for Supreme Commander Forged Alliance.
 
@@ -16,15 +26,16 @@ Future Battlefield Pack Orbital (short: FBP Orbital) is an Modification for Supr
 * And more
 
 ## What is the current Status of this Mod?
-The Mod itself is still in Development in general.  
+The Mod itself is still in Development in general.   
 The main development priority at the moment is to finish the Aeon Orbital Tech Tree.   
 A full Road Map and other Informations about the Mod Development can be found here:   
 https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/2.-Mod-Development
 
 
-## How can I get or install this Mod?   
-For any Information about the Early Access or Offical Release Version of this Mod.   
-Please visit:  
+## How can I install this Mod?     
+Since this mod is still in development, there is no official release version yet.  
+However you can check out the current Development Stage of this Mod as Early Access.  
+Just follow the Install Instructions to get the Early Access Version:  
 https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/3.-Installation
 
 ## There are new Techlevels in this Mod?   
@@ -35,17 +46,6 @@ Yes this Mod adds 3 new Techlevels into the Game:
   
 A full Overview about these new Techlevels can be found here:     
 Coming soon  
-
-## Are there any Unit Databases for this Mod available?  
-Yes of course you can find them here:  
-https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Aeon-Unit-Database  
-https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Cybran-Unit-Database  
-https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Seraphim-Unit-Database  
-https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/UEF-Unit-Database  
-
-Note:
-These Unit Databases are still in Development. 
-
 
 ## Who is the Creator of this Mod?  
 CDRMV (Marvin Viedt)
