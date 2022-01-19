@@ -40,7 +40,6 @@
 | Faction | Aeon | 
 | Techlevel | 2 |
 
-## Anti Spaceship Support Cannon's
 | <img src="images/UABAOSC300_icon.png" width="100"> | Heavy Anti Spaceship Support Cannon | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC300 | 
