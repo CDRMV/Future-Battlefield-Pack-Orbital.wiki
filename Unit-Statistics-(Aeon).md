@@ -323,7 +323,7 @@
 
 # Experimental
 ## Spaceships
-### Experimental Dropshuttle Carrier 
+### Dropshuttle Carrier 
 | <img src="images/UASP0404_icon.png" width="100"> | Experimental Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0404 | 
