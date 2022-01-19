@@ -177,7 +177,7 @@
 | Description | Coming Soon|
 
 ## Spaceships
-## Corvette 
+### Tech 1 Corvette 
 | <img src="images/UASP0101_icon.png" width="100"> | Corvette | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0101 | 
@@ -192,7 +192,7 @@
 | Abilities | * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Description | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
 
-## Frigate 
+### Tech 1 Frigate 
 | <img src="images/UASP0102_icon.png" width="100"> | Frigate (Spaceship) | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0102 | 
@@ -208,7 +208,7 @@
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
 
-## Destroyer
+### Tech 2 Destroyer
 | <img src="images/UASP0201_icon.png" width="100"> | Destroyer | 
 | --------------- | --------------- |
 | Unit ID: | UASP0201 | 
@@ -224,7 +224,7 @@
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
 
-## Cruiser 
+### Tech 2 Cruiser 
 | <img src="images/UASP0202_icon.png" width="100"> | Cruiser | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0202 | 
@@ -240,7 +240,7 @@
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
 
-## Interdictor 
+### Tech 2 Interdictor 
 | <img src="images/UASP0203_icon.png" width="100"> | Interdictor | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0203 | 
@@ -255,7 +255,7 @@
 | Abilities | * Gravity Generator * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Description | An special Spaceship.<br></br>It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. <br></br>It is armed with powerful Anti Spaceship Weapons and an improved Shield. |
 
-## Dropshuttle Carrier 
+### Tech 2 Dropshuttle Carrier 
 | <img src="images/UASP0204_icon.png" width="100"> | Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0204 | 
@@ -271,7 +271,7 @@
 | Building Options | * Dropshuttles |
 | Description | An medium Transport Spaceship.<br></br>It has an large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
 
-## Fleet Support
+### Tech 2 Fleet Support
 | <img src="images/UASP0205_icon.png" width="100"> | Fleet Support | 
 | --------------- | --------------- |
 | Unit ID: | UASP0205 | 
@@ -286,7 +286,7 @@
 | Abilities | * Sensors (Radar) <br></br> * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) <br></br> *Buff | 
 | Description | An medium Fleet Support Spaceship.<br></br>It is able to give some Boosts to nearby Spaceships, which can be effective in several Situations. |
 
-## Battleship
+### Tech 3 Battleship
 | <img src="images/UASP0302_icon.png" width="100"> | Battleship | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0302 | 
@@ -302,7 +302,7 @@
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An heavy Space Battleship. <br></br>It has access to an Hangar to produce and storage small Space Vessels like Starfighters. <br></br>It is armed with powerful Anti Spaceship, Anti Starfighter and medium Planetary Bombardment Weapons. |
 
-## Dropshuttle Carrier 
+### Tech 3 Dropshuttle Carrier 
 | <img src="images/UASP0304_icon.png" width="100"> | Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0304 | 
