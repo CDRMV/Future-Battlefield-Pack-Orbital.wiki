@@ -53,7 +53,7 @@
 | Faction | Aeon | 
 | Techlevel | 3 |
 
-## Ring Platform
+### Ring Platform
 | <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
 | --------------- | --------------- | 
 | Unit ID's: | UABRT100, UABRT200, UABRT300 | 
