@@ -1,4 +1,4 @@
-# UNIT Statistics: Aeon
+# Unit Statistics: Aeon
 ## Planetary Structures
 ### Planetary Spaceship Yard
 
