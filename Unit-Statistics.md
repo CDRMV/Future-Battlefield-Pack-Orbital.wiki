@@ -10,21 +10,21 @@
 | Upgradeable | Yes |
 
 ### Anti Spaceship Cannon's
-#### Tech 1 L. Anti Spaceship Cannon
+#### Tech 1 L.A.S.C
 | <img src="images/UABAOC100_icon.png" width="100"> | Light Anti Spaceship Cannon (L.A.S.C) | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
 
-#### Tech 2 Anti Spaceship Cannon
+#### Tech 2 A.S.C
 | <img src="images/UABAOC200_icon.png" width="100"> | Anti Spaceship Cannon (A.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC200 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
 
-#### Tech 3 H. Anti Spaceship Cannon
+#### Tech 3 H.A.S.C
 | <img src="images/UABAOC300_icon.png" width="100"> | Heavy Anti Spaceship Cannon (H.A.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC300 | 
