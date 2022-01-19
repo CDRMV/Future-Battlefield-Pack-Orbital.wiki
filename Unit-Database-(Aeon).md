@@ -3,7 +3,7 @@
 ![](images/aeon_banner_icon.png) 
 
 ---------------------------------------------------------------
-<h2><img src="images/aeon_t1_banner_icon.png" width="500"></h2>  
+<img src="images/aeon_t1_banner_icon.png" width="500"> 
 
 ---------------------------------------------------------------  
 ### Planetary Structures
@@ -20,7 +20,7 @@
 | --------------- | --------------- | --------------- | --------------- | --------------- |
 
 ---------------------------------------------------------------
-<h2><img src="images/aeon_t2_banner_icon.png" width="500"></h2>  
+<img src="images/aeon_t2_banner_icon.png" width="500"> 
 
 ---------------------------------------------------------------  
 ### Planetary Structures  
@@ -39,7 +39,7 @@
 |![](images/UASPT0200_icon.png "Freighter")|
 | --------------- |
 ---------------------------------------------------------------
-<h2><img src="images/aeon_t3_banner_icon.png" width="500"></h2>  
+<img src="images/aeon_t3_banner_icon.png" width="500">
 
 ---------------------------------------------------------------  
 ### Planetary Structures  
@@ -54,14 +54,14 @@
 |<a href="#tech-3-orbital-engineer" target="_blank">![](images/UASP0300_icon.png "Engineer")</a>|<a href="#tech-3-dropshuttle" target="_blank">![](images/UAFSF303_icon.png "Dropshuttle")</a>|<a href="#tech-3-battleship" target="_blank">![](images/UASP0302_icon.png "Battleship")</a>|<a href="#tech-3-dropshuttle-carrier" target="_blank">![](images/UASP0304_icon.png "Dropshuttle Carrier")</a>|
 | --------------- | --------------- | --------------- | --------------- |
 ---------------------------------------------------------------
-<h2><img src="images/aeon_t4_banner_icon.png" width="500"></h2>  
+<img src="images/aeon_t4_banner_icon.png" width="500"> 
 
 ---------------------------------------------------------------  
 ### Orbital Vehicles
 |<a href="#dropshuttle-carrier" target="_blank">![](images/UASP0404_icon.png "Experimental Dropshuttle Carrier")</a>|
 | --------------- |
 ---------------------------------------------------------------
-<h2><img src="images/aeon_t35_banner_icon.png" width="500"></h2>  
+<img src="images/aeon_t35_banner_icon.png" width="500">
 
 ---------------------------------------------------------------  
 ### Planetary Vehicles 
@@ -72,14 +72,14 @@
 Coming Soon
 
 ---------------------------------------------------------------
-<h2><img src="images/aeon_t5_banner_icon.png" width="500"></h2>  
+<img src="images/aeon_t5_banner_icon.png" width="500"> 
 
 ---------------------------------------------------------------  
 ### Orbital Vehicles
 Coming Soon
 
 ---------------------------------------------------------------
-<h2><img src="images/aeon_t6_banner_icon.png" width="500"></h2>  
+<img src="images/aeon_t6_banner_icon.png" width="500"> 
 
 ---------------------------------------------------------------  
 ### Orbital Vehicles
