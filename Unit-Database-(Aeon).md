@@ -144,7 +144,7 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 3 |
 
-# Planetary Structures
+# Dropable Structures
 ## Ring Platform
 | <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
 | --------------- | --------------- | 
