@@ -4,10 +4,10 @@
 ## Unit Databases
 Note:  
 The Link will be removed and replaced by the Faction Logos soon.  
-| --------------- | --------------- | --------------- | --------------- |--------------- |
+| Aeon | Cybrans | Seraphim | UEF | Nomads |
 | * https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Aeon) | Image Placeholder | Image Placeholder | Image Placeholder | Image Placeholder |
 | In Progress| Coming Soon | Coming Soon | Coming Soon | Coming Soon |
-| --------------- | --------------- | --------------- | --------------- |--------------- |
+
 
 
 ## What is FBP Orbital?
