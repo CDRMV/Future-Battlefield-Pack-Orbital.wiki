@@ -1,10 +1,9 @@
 # Welcome to the FBP Orbital Wiki
 ![FBPO Logo](images/FBPO_icon.png)
-
-Unit Databases   
+ 
 Note:  
-The Links will be removed and replaced by the Faction Logos soon.  
-
+The Link will be removed and replaced by the Faction Logos soon.  
+|||Unit Databases |||
 | * https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Aeon) | Image Placeholder | Image Placeholder | Image Placeholder | Image Placeholder |
 | --------------- | --------------- | --------------- | --------------- |--------------- |
 
