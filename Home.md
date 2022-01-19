@@ -1,7 +1,7 @@
 # Welcome to the FBP Orbital Wiki
 ![FBPO Logo](images/FBPO_icon.png)
 ------------------------------------------------------------------------------------------------------------------------------
-## Unit Databases
+# Unit Databases
 Note:  
 The Link will be removed and replaced by the Faction Logos soon.  
 | Aeon | Cybrans | Seraphim | UEF | Nomads |
