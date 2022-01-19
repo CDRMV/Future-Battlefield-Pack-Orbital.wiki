@@ -1,7 +1,7 @@
 Note:   
-A Orbital Techtree for the Nomads is planned for the Future
-However it will appear after the other Factions are finished.
-Check out the Roadmap for more Informations: Coming Soon. 
+A Orbital Techtree for the Nomads is planned for the Future.  
+However it will appear after the other Factions are finished.  
+Check out the Roadmap for more Informations: Coming Soon.   
 
 ## Tech 1
 ### Planetary Structures  
