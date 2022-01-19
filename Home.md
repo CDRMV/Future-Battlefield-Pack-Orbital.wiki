@@ -1,6 +1,6 @@
 # Welcome to the FBP Orbital Wiki
 ![FBPO Logo](images/FBPO_icon.png)
-
+------------------------------------------------------------------------------------------------------------------------------
 ## Unit Databases
 Note:  
 The Link will be removed and replaced by the Faction Logos soon.  
@@ -9,8 +9,8 @@ The Link will be removed and replaced by the Faction Logos soon.
 | * https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Aeon) | Image Placeholder | Image Placeholder | Image Placeholder | Image Placeholder |
 | In Progress| Coming Soon | Coming Soon | Coming Soon | Coming Soon |
 
-
-
+----------------------------------------------------------------------------------------------------------------------------
+# FAQ's
 ## What is FBP Orbital?
 Future Battlefield Pack Orbital (short: FBP Orbital) is an Modification for Supreme Commander Forged Alliance.
 
