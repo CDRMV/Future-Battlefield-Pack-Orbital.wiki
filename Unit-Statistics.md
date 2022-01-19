@@ -32,21 +32,21 @@
 | Techlevel | 3 |
 
 ### Anti Spaceship Support Cannon's
-#### L.A.S.S.C
+#### Tech 1 L.A.S.S.C
 | <img src="images/UABAOSC100_icon.png" width="100"> | Light Anti Spaceship Support Cannon (L.A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
 
-#### A.S.S.C
+#### Tech 2 A.S.S.C
 | <img src="images/UABAOSC200_icon.png" width="100"> | Anti Spaceship Support Cannon (A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC200 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
 
-#### H.A.S.S.C
+#### Tech 3 H.A.S.S.C
 | <img src="images/UABAOSC300_icon.png" width="100"> | Heavy Anti Spaceship Support Cannon (H.A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC300 | 
