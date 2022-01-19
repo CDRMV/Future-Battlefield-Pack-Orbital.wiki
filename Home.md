@@ -6,7 +6,7 @@ Note:
 The Link will be removed and replaced by the Faction Logo soon.  
 | Aeon | Cybrans | Seraphim | UEF | Nomads |
 | --------------- | --------------- | --------------- | --------------- | --------------- |
-| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Aeon)" target="_blank">![](images/aeon_logo.png "Aeon")</a> | | Image Placeholder | Image Placeholder | Image Placeholder | Image Placeholder |
+| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Aeon)" target="_blank"><img src="images/aeon_logo.png" width="500"> "Aeon")</a> | | Image Placeholder | Image Placeholder | Image Placeholder | Image Placeholder |
 | In Progress| Coming Soon | Coming Soon | Coming Soon | Coming Soon |
 
 ----------------------------------------------------------------------------------------------------------------------------
