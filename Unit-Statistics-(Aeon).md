@@ -1,5 +1,5 @@
 # Planetary Structures
-## Planetary Structures: Planetary Spaceship Yard
+## Planetary Spaceship Yard
 
 | <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard | 
 | --------------- | --------------- | 
