@@ -116,6 +116,7 @@
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
 ## Starfighters
+### Tech 1 Basic Starfighter
 | <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 Basic Starfighter | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF100 | 
@@ -125,6 +126,7 @@
 | Description | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
 
 ## Starbombers
+### Tech 1 Basic Starbomber
 | <img src="images/UAFSF101_icon.png" width="100">  | Tech 1 Basic Starbomber | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF101 | 
