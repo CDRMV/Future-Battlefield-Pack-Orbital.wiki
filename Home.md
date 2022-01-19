@@ -43,17 +43,6 @@ Yes this Mod adds 3 new Techlevels into the Game:
 A full Overview about these new Techlevels can be found here:     
 Coming soon  
 
-## Are there any Unit Databases for this Mod available?  
-Yes of course you can find them here:  
-https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Aeon-Unit-Database  
-https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Cybran-Unit-Database  
-https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Seraphim-Unit-Database  
-https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/UEF-Unit-Database  
-
-Note:
-These Unit Databases are still in Development. 
-
-
 ## Who is the Creator of this Mod?  
 CDRMV (Marvin Viedt)
 
