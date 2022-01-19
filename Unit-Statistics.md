@@ -120,7 +120,7 @@
 | Abilities | * Transport <br></br> * Drop a Ring Platform | 
 | Description | An modified Mysteria Dropshuttle.<br></br>This Unit is able to Drop an Ring Platform to the Planets Surface.|
 
-| <img src="images/UAFSF303_icon.png" width="100">  | Tech 2 Dropshuttle | 
+| <img src="images/UAFSF303_icon.png" width="100">  | Tech 3 Dropshuttle | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF303 | 
 | Faction | Aeon | 
