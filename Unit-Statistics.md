@@ -62,7 +62,8 @@
 | Upgradeable | Yes |
 | Special Feature | Dropable and Buildable |
 
-## Orbital Spaceship Yard
+## Orbital Structures
+### Orbital Spaceship Yard
 | <img src="images/UASOS1000_icon.png" width="100"> | Orbital Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1000, UASOS2000, UASOS3000 | 
@@ -71,7 +72,7 @@
 | Upgradeable | Yes |
 | Special Feature | Additonal Defenses |
 
-## Orbital Capital Spaceship Yard
+### Orbital Capital Spaceship Yard
 | <img src="images/UASOS1001_icon.png" width="100">  | Orbital Capital Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1001, UASOS2001, UASOS3001 | 
