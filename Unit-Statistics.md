@@ -15,14 +15,14 @@
 | Faction | Aeon | 
 | Techlevel | 1 |
 
-| <img src="images/UABAOC100_icon.png" width="100"> | Anti Spaceship Cannon | 
+| <img src="images/UABAOC200_icon.png" width="100"> | Anti Spaceship Cannon | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC200 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
 
 ## Anti Spaceship Support Cannon's
-| <img src="images/UABAOSC100_icon.png" width="100"> | Anti Spaceship Support Cannon | 
+| <img src="images/UABAOSC200_icon.png" width="100"> | Anti Spaceship Support Cannon | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC200 | 
 | Faction | Aeon | 
