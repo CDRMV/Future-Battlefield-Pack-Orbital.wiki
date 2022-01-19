@@ -26,7 +26,7 @@ Future Battlefield Pack Orbital (short: FBP Orbital) is an Modification for Supr
 * And more
 
 ## What is the current Status of this Mod?
-The Mod itself is still in Development in general. 
+The Mod itself is still in Development in general.   
 The main development priority at the moment is to finish the Aeon Orbital Tech Tree.   
 A full Road Map and other Informations about the Mod Development can be found here:   
 https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/2.-Mod-Development
