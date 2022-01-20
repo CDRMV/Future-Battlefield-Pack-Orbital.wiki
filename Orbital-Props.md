@@ -1,0 +1,34 @@
+This Wiki Side is focused on the FBP Orbital Props Submod.  
+The main goals of this Mod are:  
+Add some new Space related Props to the Game and its Map Editor (Hopefully)  
+Development of Space Maps for FBP Orbital and for the Game.   
+Or eventually for a new Game Mode in FAF (who knows...)  
+
+It will include these following Props:
+* Stars
+* Planets
+* Asteroid Fields
+* Asteroids
+* Comets
+* Nebula Fields
+* Black Holes
+* Space Junk Fields
+* Anomalies
+And more
+
+All of these Props will work like the regular Civilian Units from the Game.  
+However Asteroids and Comets will be moveable and destroyable.   
+Stars and Planets could be destroyable too  
+
+
+Concept for a possible future Space Map:
+If you have ever played Star Wars Empire at War in the past you will know the Game has several Space Maps.  
+With some Props like Planets, Asteroid Fields, Nebula Fields and more.  
+however, imagine similar maps in Supcom where you can play with the Spaceships from FBP Orbital direcly in Space.  
+Instead in a Athmosphere of a Planet in the current Game.  
+
+Unfortunately, I have no experience with creating new maps for the game, so this would be an interesting idea for many mappers in the community in the future.   I don't know if the map editior already supports new props but if that works it would be possible to create such maps in the future.  
+
+
+
+
