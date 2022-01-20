@@ -14,6 +14,15 @@
 ||Hangar|Mass: <br></br> Energy: <br></br> Rate: <br></br> Time:|Adds an Tech 1 HangarBay to the Spacestation. Perfect to produce and storage Starfighters, -bombers and other types of small Space Vessels.|
 ||Hangar|Mass: <br></br> Energy: <br></br> Rate: <br></br> Time:|Adds an additional HangarBay to the Spacestation. Makes it possible to produce and storage Tech 2 Starfighters, -bombers and other types of small Space Vessels. The full amount of available Unit Storage will be increased with this Upgrade.|
 ||Anti Starfighter|Mass: <br></br> Energy: <br></br> Rate: <br></br> Time:|Adds an Anti StarFighter Defense Ring to protect the Spacestation against enemy Starfighters, -bombers and other types of small Space Vessels.|
+||Sensor|Mass: <br></br> Energy: <br></br> Rate: <br></br> Time:|Adds Sensor Arrays to the Spacestation to increase the Range of the Radar- and Communicationsystems.|
+||ACU Drop |Mass: <br></br> Energy: <br></br> Rate: <br></br> Time:|Adds an ACU Drop Facility to the Spacestation, which makes it able to drop an additional ACU to the Planet Surface.|
+||Star Generator |Mass: <br></br> Energy: <br></br> Rate: <br></br> Time:|Produce an Star in the Center of the Spacestation. Additional Solar Energy Collectors absove the Mass of the Star to produce Energy. The Energy will be used to improve the Defensesystem of the Spacestation.|
+||Dyson |Mass: <br></br> Energy: <br></br> Rate: <br></br> Time:|Adds an amored Dyson Hull to the Spacestation. The Dyson Hull will be builded around the generated Star. The Energyproduction and the Defense Abilities of the Spacestation will be improved.|
+||Tradeport|Mass: <br></br> Energy: <br></br> Rate: <br></br> Time:|Adds an Tradeport to the Spacestation. This Upgrade makes it possible to produce civilian Merchant Spaceships. Additional Mass and Energystorages will be added to the Spacestation as well.|
+||Mass Fabricator|Mass: <br></br> Energy: <br></br> Rate: <br></br> Time:|Adds an additional Mass Fabrication Facility to the Spacestation to convert Energy to Mass.|
+||Defense Ring 1|Mass: <br></br> Energy: <br></br> Rate: <br></br> Time:|Adds a ring of Anti Spaceship Turrets to the Spacestation.|
+||Defense Ring 2|Mass: <br></br> Energy: <br></br> Rate: <br></br> Time:|Adds a ring of additonal Anti Spaceship Turrets to the Spacestation.|
+
 ### Build Options (If Upgraded):
 #### Orbital Spaceship Yard:
 * Corvettes
@@ -22,6 +31,9 @@
 #### Hangar:
 * Starfighters
 * Starbombers
+
+#### Tradeport:
+* Freighter
 
 ## Aeon Elite Extermination Bot
 
