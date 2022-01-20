@@ -18,7 +18,7 @@ Sorted for each Faction, Type and with additional Statistics.
 |-----|------|--------|
 ||* Anti Spaceship <br></br> * Anti Starfighter <br></br> * Long Distance <br></br>* Planetary Bombarment (Planned)  |A powerful Energy based Drone, which works similar like a Tracking Missile. It is able to cause alot of Damage to an Space Vessel if it comes in Mass. Depending on it's Size the Damage output and the Speed can be different. This Weapon is mostly a Secondary Weapon on Spaceships or Spacestations|
 
-More are coming
+More are coming...
 
 # Cybran
 |Picture|Purpose|Description|
