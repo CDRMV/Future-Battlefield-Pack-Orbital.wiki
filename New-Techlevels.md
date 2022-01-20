@@ -9,10 +9,10 @@ Here you can find several Details about the three new Techlevels, which are incl
 # Titan
 |Icon|Description|
 |-----|-----|
-|Coming Soon|The Techlevel Titan is the successor of the previous Techlevel Experimental. Titan Units are basically the Tip of the Faction's  Design and Weapon Technology. Some of them will have access to an powerful Superweapon, which is able to destroy an initial Base, a single Spaceship or an "Light Experimental Unit". However the disadvantage of the Superweapon is the long Reload or Buildtime, which is actually depending on the type of the Weapon itself. Next to of the SuperWeapon Titan will have several other primary Weapons too, which makes them to large Mobile Fortresses on the Battlefield.|
+|Coming Soon|The Techlevel Titan is the successor of the previous Techlevel Experimental. Titan Units are basically the Tip of the Faction's  Design and Weapon Technology. Some of them will have access to an powerful Superweapon, which is able to destroy an initial Base, a single Spaceship or an "Light Experimental Unit". However the disadvantage of the Superweapon is the long Reload or Buildtime, which is actually depending on the type of the Weapon itself. Next to of the SuperWeapon a Titan will have several other primary Weapons too, which makes it to a large Mobile Fortress on the Battlefield.|
 
 
 # Hero
 |Icon|Description|
 |-----|-----|
-|Coming Soon|The Techlevel Hero is mostly a Special Techlevel compared to the regular ones from the Game or the two previous ones. It gives you the opportunity to call some well known Heros of the SupCom Universe into the Battlefield|
+|Coming Soon|The Techlevel Hero is mostly a Special Techlevel compared to the regular ones from the Game or the two previous ones. It gives you the opportunity to call some well known Heros of the SupCom Universe into the Battlefield. Each one will have its own designed Flagship (Spaceship), whihc gives your Starfleet several additional Abilities and an Improvement in its Combat Strength. |
