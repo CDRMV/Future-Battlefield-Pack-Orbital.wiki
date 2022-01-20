@@ -15,4 +15,4 @@ Here you can find several Details about the three new Techlevels, which are incl
 # Hero
 |Icon|Description|
 |-----|-----|
-|Coming Soon|The Techlevel Hero is mostly a Special Techlevel compared to the regular ones from the Game or the two previous ones. It gives you the opportunity to call some well known Heros of the SupCom Universe into the Battlefield. Each one will have its own designed Flagship (Spaceship), which gives your Starfleet several additional Abilities and an Improvement in it's Combat Strength. |
+|Coming Soon|The Techlevel Hero is mostly a Special Techlevel compared to the regular ones from the Game or the two previous ones. It gives you the opportunity to call some well known Heros of the SupCom Universe into the Battlefield. Each one will have its own designed Flagship (Spaceship), which gives your Starfleet several additional Abilities and an Improvement in it's Combat Strength.    These following Herors will be available:    List is Coming Soon  |
