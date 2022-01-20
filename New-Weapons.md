@@ -4,38 +4,38 @@ Sorted for each Faction, Type and with additional Statistics.
 # Aeon
 
 ### Oreloris Blaster Cannon
-|Picture|Description|
-|-----|--------|
-|||
+|Picture|Purpose|Description|
+|-----|--------|--------|
+||||
 
 ### Ayon Energy Blaster
-|Picture|Description|
-|-----|--------|
-|||
+|Picture|Purpose|Description|
+|-----|--------|--------|
+||||
 
 ### Hyana Energy Drone
-|Picture|Description|
-|-----|--------|
-|||
+|Picture|Purpose|Description|
+|-----|--------|--------|
+||||
 
 
 # Cybran
-|Picture|Description|
-|-----|--------|
-|||
+|Picture|Purpose|Description|
+|-----|--------|--------|
+||||
 
 
 # UEF
-|Picture|Description|
-|-----|--------|
-|||
+|Picture|Purpose|Description|
+|-----|--------|--------|
+||||
 
 # Seraphim
-|Picture|Description|
-|-----|--------|
-|||
+|Picture|Purpose|Description|
+|-----|--------|--------|
+||||
 
 # Nomads
-|Picture|Description|
-|-----|--------|
-|||
+|Picture|Purpose|Description|
+|-----|--------|--------|
+||||
