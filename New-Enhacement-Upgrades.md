@@ -8,12 +8,12 @@
 # Aeon Enhancement Upgrades
 ## Aeon Tech 2 Spacestation
 
-|Icon|Name|ID|Description|Build Cost| Build Rate | Build Options|
+|Icon|Name|ID|Build Options|Build Cost| Build Rate | Description|
 |-------------|------------|------------|--------------|------------|------------|------------|
 ||Orbital Yard|orbyard1|||||
 
 ## Aeon Elite Extermination Bot
 
-|Icon|Name|ID|Description|Build Cost| Build Rate | Build Options|
-|-------------|------------|------------|--------------|------------|------------|------------|
+|Icon|Name|ID|Build Cost| Build Rate | Description|
+|-------------|------------|------------|--------------|------------|------------|
 ||||||||
