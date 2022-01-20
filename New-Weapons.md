@@ -2,7 +2,6 @@ This Database is a Collection for the new Weapons, which are included in FBP Orb
 Sorted for each Faction, Type and with additional Statistics:
 
 # Aeon
-## Anti Spaceship Weapons
 
 ### Oreloris Blaster Cannon
 |Picture|Description|
@@ -19,51 +18,24 @@ Sorted for each Faction, Type and with additional Statistics:
 |-----|--------|
 |||
 
-## Anti Starfighter Weapons
-|Picture|Description|
-|-----|--------|
-|||
 
 # Cybran
-## Anti Spaceship Weapons
 |Picture|Description|
 |-----|--------|
 |||
 
-## Anti Starfighter Weapons
-|Picture|Description|
-|-----|--------|
-|||
 
 # UEF
-## Anti Spaceship Weapons
-|Picture|Description|
-|-----|--------|
-|||
-
-## Anti Starfighter Weapons
 |Picture|Description|
 |-----|--------|
 |||
 
 # Seraphim
-## Anti Spaceship Weapons
-|Picture|Description|
-|-----|--------|
-|||
-
-## Anti Starfighter Weapons
 |Picture|Description|
 |-----|--------|
 |||
 
 # Nomads
-## Anti Spaceship Weapons
-|Picture|Description|
-|-----|--------|
-|||
-
-## Anti Starfighter Weapons
 |Picture|Description|
 |-----|--------|
 |||
