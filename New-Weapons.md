@@ -3,35 +3,55 @@ Sorted for each Faction, Type and with additional Statistics:
 
 # Aeon
 ## Anti Spaceship Weapons
-Coming Soon
+|Picture|Description|
+|-----|--------|
+|||
 
 ## Anti Starfighter Weapons
-Coming Soon
+|Picture|Description|
+|-----|--------|
+|||
 
 # Cybran
 ## Anti Spaceship Weapons
-Coming Soon
+|Picture|Description|
+|-----|--------|
+|||
 
 ## Anti Starfighter Weapons
-Coming Soon
+|Picture|Description|
+|-----|--------|
+|||
 
 # UEF
 ## Anti Spaceship Weapons
-Coming Soon
+|Picture|Description|
+|-----|--------|
+|||
 
 ## Anti Starfighter Weapons
-Coming Soon
+|Picture|Description|
+|-----|--------|
+|||
 
 # Seraphim
 ## Anti Spaceship Weapons
-Coming Soon
+|Picture|Description|
+|-----|--------|
+|||
 
 ## Anti Starfighter Weapons
-Coming Soon
+|Picture|Description|
+|-----|--------|
+|||
 
 # Nomads
 ## Anti Spaceship Weapons
-Coming Soon
+|Picture|Description|
+|-----|--------|
+|||
 
 ## Anti Starfighter Weapons
-Coming Soon
+|Picture|Description|
+|-----|--------|
+|||
