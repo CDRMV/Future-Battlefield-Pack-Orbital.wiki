@@ -1,7 +1,7 @@
 ### Header
 
 <style>
-.special-class {
+.1 {
     color: green;
 }
 </style>
