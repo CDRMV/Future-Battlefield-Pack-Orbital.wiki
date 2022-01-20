@@ -3,6 +3,18 @@ Sorted for each Faction, Type and with additional Statistics:
 
 # Aeon
 ## Anti Spaceship Weapons
+
+### Oreloris Blaster Cannon
+|Picture|Description|
+|-----|--------|
+|||
+
+### Ayon Energy Blaster
+|Picture|Description|
+|-----|--------|
+|||
+
+### Hyana Energy Drone
 |Picture|Description|
 |-----|--------|
 |||
