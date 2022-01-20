@@ -11,7 +11,7 @@
 |Icon|Name|ID|Build Cost| Build Rate | Description|
 |-------------|------------|------------|--------------|------------|------------|
 ||Orbital Spaceship Yard|orbyard1|||Adds an basic Orbital Spaceship Yard to the Spacestation. Perfect to produce some additional light Spaceships like Covettes, Frigates and more.|
-||Hangar 1|hangar1|||Adds an Tech 1 HangarBay to the Spacestation. Perfect to produce and storage Starfighters, -bombers and other types of small Space Vessels.|
+||Hangar|hangar1|||Adds an Tech 1 HangarBay to the Spacestation. Perfect to produce and storage Starfighters, -bombers and other types of small Space Vessels.|
 ### Build Options (If Upgraded):
 #### Orbital Spaceship Yard:
 * Corvettes
