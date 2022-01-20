@@ -16,7 +16,7 @@ Sorted for each Faction, Type and with additional Statistics.
 ### Hyana Energy Drone
 |Picture|Purpose|Description|
 |-----|------|--------|
-||* Anti Spaceship <br></br> * Anti Starfighter||
+||* Anti Spaceship <br></br> * Anti Starfighter <br></br> * Planetary Bombarment (Planned)||
 
 
 # Cybran
