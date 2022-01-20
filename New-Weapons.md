@@ -6,16 +6,16 @@ Sorted for each Faction, Type and with additional Statistics.
 ### Oreloris Blaster Cannon
 |Picture|Purpose|Description|
 |-----|--------|--------|
-||||
+||* Anti Spaceship <br></br> * Planetary Bombarment||
 
 ### Ayon Energy Blaster
 |Picture|Purpose|Description|
-|-----|--------|--------|
+|-----|* Anti Spaceship <br></br> * Planetary Bombarment|--------|
 ||||
 
 ### Hyana Energy Drone
 |Picture|Purpose|Description|
-|-----|--------|--------|
+|-----|* Anti Spaceship <br></br> * Anti Starfighter|--------|
 ||||
 
 
