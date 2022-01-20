@@ -16,7 +16,7 @@ Sorted for each Faction, Type and with additional Statistics.
 ### Hyana Energy Drone
 |Picture|Purpose|Description|
 |-----|------|--------|
-||* Anti Spaceship <br></br> * Anti Starfighter <br></br> * Planetary Bombarment (Planned)  |A powerful Energy based Drone, which is similar to an Tracking Missile. It is able to cause alot of Damage to an Space Vessel if it comes in Mass. Depending on it's Size the Damage output and the Speed are different.|
+||* Anti Spaceship <br></br> * Anti Starfighter <br></br> * Planetary Bombarment (Planned)  |A powerful Energy based Drone, which is similar to an Tracking Missile.<br></br> It is able to cause alot of Damage to an Space Vessel if it comes in Mass. Depending on it's Size the Damage output and the Speed are different.|
 
 
 # Cybran
