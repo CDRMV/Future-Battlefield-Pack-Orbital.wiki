@@ -1,5 +1,5 @@
 This Wiki Side is focused on the FBP Orbital Props Submod.  
-The main goals of this Mod are:  
+The main goals of this Sub Mod are:  
 Add some new Space related Props to the Game and its Map Editor (Hopefully)  
 Development of Space Maps for FBP Orbital and for the Game.   
 Or eventually for a new Game Mode in FAF (who knows...)  
