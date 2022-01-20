@@ -1,6 +1,6 @@
-This Wiki Side is focused on the FBP Orbital Props Submod. 
-The Mod itself is currently in Development (Priority Secondary)
-You can find it here:
+This Wiki Side is focused on the FBP Orbital Props Submod.   
+The Mod itself is currently in Development (Priority Secondary)  
+You can find it here:  
 https://github.com/CDRMV/Future-Battlefield-Pack-Orbital-Props
  
 The main goals of this Sub Mod are:  
