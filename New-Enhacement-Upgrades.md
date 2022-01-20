@@ -5,6 +5,23 @@ These following Units have several "New" Enhancement Upgrades.
 |<a href="#aeon-tech-2-spacestation" target="_blank">![](images/UASOS2002_icon.png "Tech 2 Spacestation")</a>| <a href="#aeon-elite-extermination-bot" target="_blank">![](images/UAL0300X_icon.png "Elite Extermination Bot")</a>|
 |-------------------------|-------------------------|
 
+## Cybran
+|Coming Soon|
+|-------------------------|
+
+## UEF
+|Coming Soon|
+|-------------------------|
+
+## Seraphim
+|Coming Soon|
+|-------------------------|
+
+## Nomads
+|Coming Soon|
+|-------------------------|
+
+----------------------------------------------------------------------------------------------------------------------------
 
 # Aeon Enhancement Upgrades
 ## Aeon Tech 2 Spacestation
