@@ -13,6 +13,7 @@ It will include these following Props:
 * Planets
 * Asteroid Fields
 * Asteroids
+* Asteroids with Minerals (Mass Extraction)
 * Comets
 * Nebula Fields
 * Black Holes
