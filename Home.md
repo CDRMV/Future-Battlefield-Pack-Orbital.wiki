@@ -10,8 +10,8 @@
 # Content Databases
 | Weapons | Techlevels | Enhancement Upgrades | Props | Abilities |
 | --------------- | --------------- | --------------- | --------------- | --------------- |
-| Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon |
 | |  | |  |  |
+| Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon |
 
 ----------------------------------------------------------------------------------------------------------------------------
 # FAQ's
