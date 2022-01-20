@@ -1,11 +1,3 @@
-<style>
-.main {
-    background: grey;
-}
-</style>
-
-
-<div class="main">
 # Welcome to the FBP Orbital Wiki
 ![FBPO Logo](images/FBPO_icon.png)
 ------------------------------------------------------------------------------------------------------------------------------
@@ -79,4 +71,3 @@ Please join the offical Discord Server:
 https://discord.gg/q74KQyh  
 or write them in the Comments Section on Moddb:  
 https://www.moddb.com/mods/fbp-orbital
-</div>
