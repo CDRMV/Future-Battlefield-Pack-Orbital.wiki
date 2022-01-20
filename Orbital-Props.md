@@ -14,7 +14,7 @@ It will include these following Props:
 * Black Holes
 * Space Junk Fields
 * Anomalies  
-And more
+* And more
 
 All of these Props will work like the regular Civilian Units from the Game.    
 However single Asteroids and Comets will be moveable and destroyable.     
