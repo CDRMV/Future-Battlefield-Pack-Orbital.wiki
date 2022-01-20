@@ -10,13 +10,13 @@ Sorted for each Faction, Type and with additional Statistics.
 
 ### Ayon Energy Blaster
 |Picture|Purpose|Description|
-|-----|* Anti Spaceship <br></br> * Planetary Bombarment|--------|
-||||
+|-----|-------|--------|
+||* Anti Spaceship <br></br> * Planetary Bombarment||
 
 ### Hyana Energy Drone
 |Picture|Purpose|Description|
-|-----|* Anti Spaceship <br></br> * Anti Starfighter|--------|
-||||
+|-----|------|--------|
+||* Anti Spaceship <br></br> * Anti Starfighter||
 
 
 # Cybran
