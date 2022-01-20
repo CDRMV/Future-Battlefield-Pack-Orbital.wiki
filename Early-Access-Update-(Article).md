@@ -1,1 +1,1 @@
-# Coming Soon
+# A new Article is Coming Soon
