@@ -7,6 +7,11 @@
 | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Aeon)" target="_blank"><img src="images/aeon_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Cybran)" target="_blank"><img src="images/cybran_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(UEF)" target="_blank"><img src="images/uef_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Seraphim)" target="_blank"><img src="images/seraphim_logo.png" width="150"></a>| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Nomads)" target="_blank"><img src="images/nomads_logo.png" width="150"></a> | 
 | In Progress | Coming Soon | Coming Soon | Coming Soon | Coming Soon |
 
+# Content Databases
+| Weapons | Techlevels | Enhancement Upgrades | Props | Abilities |
+| --------------- | --------------- | --------------- | --------------- | --------------- |
+| |  | |  |  |
+
 ----------------------------------------------------------------------------------------------------------------------------
 # FAQ's
 ## What is FBP Orbital?
