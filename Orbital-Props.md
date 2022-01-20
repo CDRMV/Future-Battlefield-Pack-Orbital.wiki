@@ -31,7 +31,7 @@ Imagine similar maps in Supcom where you can play with the Spaceships from FBP O
 Instead in a Athmosphere of a Planet in the current Game.  
 i think this would be really cool to have Maps like this in the Future.   
 
-Unfortunately, I have no experience with creating new maps for the game, so this would be an interesting idea for many mappers in the community in the future.   I don't know if the map editior already supports new props but if that works it would be possible to create such maps in the future.  
+Unfortunately, I have no experience with creating new maps for the game, so this would be an interesting idea for many mappers in the community in the future.   I don't know if the map editior already supports new props but if that works it would be possible to create such maps with those props.  
 
 
 
