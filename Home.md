@@ -8,10 +8,18 @@
 | In Progress | Coming Soon | Coming Soon | Coming Soon | Coming Soon |
 ----------------------------------------------------------------------------------------------------------------------------
 # Content Databases
-| New Weapons | New Techlevels | New Enhancement Upgrades | New Abilities  | Orbital Props |
-| --------------- | --------------- | --------------- | --------------- | --------------- |
+| New Weapons | New Techlevels | New Enhancement Upgrades | New Abilities  |
+| --------------- | --------------- | --------------- | --------------- |
 | |  | |  |  |
-| Coming Soon | Coming Soon | Coming Soon | Coming Soon | Coming Soon |
+| Coming Soon | Coming Soon | Coming Soon | Coming Soon |
+
+----------------------------------------------------------------------------------------------------------------------------
+
+# Addon
+| Orbital Props |
+| --------------- |
+| |  | |  |  |
+| Coming Soon |
 
 ----------------------------------------------------------------------------------------------------------------------------
 # FAQ's
