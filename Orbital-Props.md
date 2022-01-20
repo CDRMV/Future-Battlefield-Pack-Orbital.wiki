@@ -17,7 +17,7 @@ It will include these following Props:
 And more
 
 All of these Props will work like the regular Civilian Units from the Game.  
-However Asteroids and Comets will be moveable and destroyable.   
+However single Asteroids and Comets will be moveable and destroyable.   
 Stars and Planets could be destroyable.
 Nebula Fields could cause several Effects to a Spaceship if it is direcly in the Field.
 Like Jamming thier Communication Systems, Sensors (Radar), Engines and more.
