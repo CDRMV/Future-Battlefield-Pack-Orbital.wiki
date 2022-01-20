@@ -10,7 +10,7 @@
 
 |Icon|Name|Build Properties| Description|
 |-------------|------------|------------|--------------|
-||Orbital Spaceship Yard|Mass = <br></br> Energy = <br></br> Rate = <br></br> Time = |Adds an basic Orbital Spaceship Yard to the Spacestation. Perfect to produce some additional light Spaceships like Covettes, Frigates and more.|
+||Orbital Spaceship Yard|Mass: <br></br> Energy: <br></br> Rate: <br></br> Time: |Adds an basic Orbital Spaceship Yard to the Spacestation. Perfect to produce some additional light Spaceships like Covettes, Frigates and more.|
 ||Hangar||Adds an Tech 1 HangarBay to the Spacestation. Perfect to produce and storage Starfighters, -bombers and other types of small Space Vessels.|
 ||Hangar||Adds an additional HangarBay to the Spacestation. Makes it possible to produce and storage Tech 2 Starfighters, -bombers and other types of small Space Vessels. The full amount of available Unit Storage will be increased with this Upgrade.|
 ||Anti Starfighter||Adds an Anti StarFighter Defense Ring to protect the Spacestation against enemy Starfighters, -bombers and other types of small Space Vessels.|
