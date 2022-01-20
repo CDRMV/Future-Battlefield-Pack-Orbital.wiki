@@ -1,11 +1,11 @@
 <style>
-.Main {
+.main {
     background: grey;
 }
 </style>
 
 
-<div class="Main">
+<div class="main">
 # Welcome to the FBP Orbital Wiki
 ![FBPO Logo](images/FBPO_icon.png)
 ------------------------------------------------------------------------------------------------------------------------------
