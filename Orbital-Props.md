@@ -21,13 +21,13 @@ It will include these following Props:
 * Anomalies  
 * And more
 
-All of these Props will work like the regular Civilian Units from the Game.        
-So they could have a Description, HP and more.  
+All of these Props will work like a Unit.        
+So they will have a Description, HP and more.  
 However single Asteroids and Comets will be moveable and destroyable.     
-Stars and Planets could be destroyable.  
-Nebula Fields could cause several Effects to a Spaceship if it is direcly in the Field.  
+Stars and Planets could be stationary and possible destroyable.  
+Stationary Nebula Fields could cause several Effects to a Spaceship if it is direcly in the Field.  
 Like Jamming thier Communication Systems, Sensors (Radar), Engines and more.  
-Asteroid Fields could damage a Spaceship over time.   
+Stationary Asteroid Fields could damage a Spaceship over time.   
 
 
 # Concept for a Space Map:  
