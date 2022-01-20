@@ -13,7 +13,7 @@ It will include these following Props:
 * Nebula Fields
 * Black Holes
 * Space Junk Fields
-* Anomalies
+* Anomalies  
 And more
 
 All of these Props will work like the regular Civilian Units from the Game.    
