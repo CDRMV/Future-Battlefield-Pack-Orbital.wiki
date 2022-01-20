@@ -10,8 +10,7 @@
 
 |Icon|Name|ID|Build Cost| Build Rate | Description|
 |-------------|------------|------------|--------------|------------|------------|
-||Orbital Spaceship Yard|orbyard1||||Adds an basic Orbital Spaceship Yard to the Spacestation. <br></br>Perfect to produce some additional light Spaceships like Covettes, Frigates and more.|
-
+||Orbital Spaceship Yard|orbyard1|||Adds an basic Orbital Spaceship Yard to the Spacestation. <br></br>Perfect to produce some additional light Spaceships like Covettes, Frigates and more.|
 ### Build Options (If Upgraded):
 #### Orbital Spaceship Yard:
 * Corvettes
