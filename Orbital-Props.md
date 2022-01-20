@@ -21,7 +21,7 @@ However Asteroids and Comets will be moveable and destroyable.
 Stars and Planets could be destroyable too  
 
 
-# Concept for a possible future Space Map:  
+# Concept for a Space Map:  
 If you have ever played Star Wars Empire at War in the past you will know the Game has several Space Maps.  
 With some Props like Planets, Asteroid Fields, Nebula Fields and more.  
 Imagine similar maps in Supcom where you can play with the Spaceships from FBP Orbital direcly in Space.  
