@@ -8,9 +8,14 @@
 # Aeon Enhancement Upgrades
 ## Aeon Tech 2 Spacestation
 
-|Icon|Name|ID|Build Options|Build Cost| Build Rate | Description|
-|-------------|------------|------------|--------------|------------|------------|------------|
+|Icon|Name|ID|Build Cost| Build Rate | Description|
+|-------------|------------|------------|--------------|------------|------------|
 ||Orbital Yard|orbyard1||||Adds an basic Orbital Spaceship Yard to the Spacestation. <br></br>Perfect to produce some additional light Spaceships like Covettes, Frigates and more.|
+
+Build Options (If Upgraded):
+# Orbital Spaceship Yard:
+* Corvettes
+* Frigates
 
 ## Aeon Elite Extermination Bot
 
