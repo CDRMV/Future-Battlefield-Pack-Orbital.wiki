@@ -2,12 +2,24 @@
 ![FBPO Logo](images/FBPO_icon.png)
 ------------------------------------------------------------------------------------------------------------------------------
 # Unit Databases
-Note:  
-The Link will be removed and replaced by the Faction Logo soon.  
-| Aeon | Cybrans | Seraphim | UEF | Nomads |
+| Aeon | Cybrans | UEF | Seraphim | Nomads |
 | --------------- | --------------- | --------------- | --------------- | --------------- |
-| * https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Aeon) | Image Placeholder | Image Placeholder | Image Placeholder | Image Placeholder |
-| In Progress| Coming Soon | Coming Soon | Coming Soon | Coming Soon |
+| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Aeon)" target="_blank"><img src="images/aeon_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Cybran)" target="_blank"><img src="images/cybran_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(UEF)" target="_blank"><img src="images/uef_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Seraphim)" target="_blank"><img src="images/seraphim_logo.png" width="150"></a>| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Nomads)" target="_blank"><img src="images/nomads_logo.png" width="150"></a> | 
+| In Progress | Coming Soon | Coming Soon | Coming Soon | Coming Soon |
+----------------------------------------------------------------------------------------------------------------------------
+# Other Databases
+| New Weapons | New Techlevels | New Enhancement Upgrades | New Abilities  |
+| --------------- | --------------- | --------------- | --------------- |
+| |  | |  |  |
+| Coming Soon | Coming Soon | Coming Soon | Coming Soon |
+
+----------------------------------------------------------------------------------------------------------------------------
+
+# Addon
+| Orbital Props |
+| --------------- |
+| |  | |  |  |
+| Coming Soon |
 
 ----------------------------------------------------------------------------------------------------------------------------
 # FAQ's
