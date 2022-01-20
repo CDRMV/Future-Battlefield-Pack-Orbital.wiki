@@ -8,7 +8,7 @@
 # Aeon Enhancement Upgrades
 ## Aeon Tech 2 Spacestation
 
-|Icon|Name|ID|Build Cost| Build Rate | Description|
+|Icon|Name|Build Cost| Build Rate | Description|
 |-------------|------------|------------|--------------|--------------|
 ||Orbital Spaceship Yard|||Adds an basic Orbital Spaceship Yard to the Spacestation. Perfect to produce some additional light Spaceships like Covettes, Frigates and more.|
 ||Hangar|||Adds an Tech 1 HangarBay to the Spacestation. Perfect to produce and storage Starfighters, -bombers and other types of small Space Vessels.|
