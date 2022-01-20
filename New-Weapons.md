@@ -1,4 +1,4 @@
-This Database is a Collection for the new Weapons, which are included in FBP Orbital.
+This Database is a Collection for the new Weapons, which are included in FBP Orbital.  
 Sorted for each Faction, Type and with additional Statistics:
 
 # Aeon
