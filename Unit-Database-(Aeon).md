@@ -12,7 +12,7 @@
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
-|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |
+|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1002_icon.png "")</a> |
 | --------------- | --------------- |
 
 ### Orbital Vehicles
