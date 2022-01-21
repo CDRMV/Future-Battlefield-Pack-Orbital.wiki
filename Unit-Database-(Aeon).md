@@ -28,7 +28,7 @@
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
-|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS2000_icon.png "Spaceship Yard")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS2001_icon.png "Capital Spaceship Yard")</a>|<a href="#spacestation" target="_blank">![](images/UASOS2002_icon.png "Spacestation")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS2003_icon.png "Defense Platform")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS2004_icon.png "Anti Starfighter Defense Platform")</a>| 
+|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS2000_icon.png "Spaceship Yard")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS2001_icon.png "Capital Spaceship Yard")</a>|<a href="#spacestation" target="_blank">![](images/UASOS2002_icon.png "Spacestation")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS2003_icon.png "Defense Platform")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS2004_icon.png "Anti Starfighter Defense Platform")</a>| <a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS2005_icon.png "Anti Starfighter Defense Platform")</a>|
 | --------------- | --------------- | --------------- |--------------- |--------------- |
 
 ### Orbital Vehicles
