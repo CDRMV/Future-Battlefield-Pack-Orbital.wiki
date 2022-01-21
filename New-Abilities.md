@@ -1,4 +1,4 @@
-This is a Collection of the new or modified Abilities, which are included in FBP Orbital.
+This is a Collection of the new and modified Abilities, which are included in FBP Orbital.
 Note:
 The existing Icons are still available in the Game. 
 However some Abilites have get a new Icon instead of using the stock one.
