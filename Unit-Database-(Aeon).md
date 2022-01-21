@@ -1,6 +1,6 @@
 
 
-![](images/aeon_banner_icon.png) 
+<h1><img src="images/aeon_banner_icon.png"></h1> 
 
 ---------------------------------------------------------------
 <img src="images/aeon_t1_banner_icon.png" width="500"> 
