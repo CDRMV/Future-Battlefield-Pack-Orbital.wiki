@@ -28,7 +28,7 @@ These following Units have several New Enhancement Upgrades.
 
 |Icon|Name|Build Properties| Description|
 |-------------|------------|------------|--------------|
-|<img src="images/orbyard1_icon.png" width="300">|Orbital Spaceship Yard|<img src="images/mass_icon.png" width="10"> <br></br> <img src="images/energy_icon.png" width="10"> <br></br> <img src="images/clock.png" width="10"> |Adds an basic Orbital Spaceship Yard to the Spacestation. Perfect to produce some additional light Spaceships like Covettes, Frigates and more.|
+|<img src="images/orbyard1_icon.png" width="300">|Orbital Spaceship Yard|<img src="images/mass_icon.png" width="50"> <br></br> <img src="images/energy_icon.png" width="50"> <br></br> <img src="images/clock.png" width="50"> |Adds an basic Orbital Spaceship Yard to the Spacestation. Perfect to produce some additional light Spaceships like Covettes, Frigates and more.|
 |<img src="images/hangar1_icon.png" width="300">|Hangar|Mass: <br></br> Energy: <br></br> Time:|Adds an Tech 1 HangarBay to the Spacestation. Perfect to produce and storage Starfighters, -bombers and other types of small Space Vessels.|
 |<img src="images/hangar2_icon.png" width="300">|Hangar|Mass: <br></br> Energy: <br></br> Time:|Adds an additional HangarBay to the Spacestation. Makes it possible to produce and storage Tech 2 Starfighters, -bombers and other types of small Space Vessels. The full amount of available Unit Storage will be increased with this Upgrade.|
 |<img src="images/asf_icon.png" width="300">|Anti Starfighter|Mass: <br></br> Energy: <br></br> Time:|Adds an Anti StarFighter Defense Ring to protect the Spacestation against enemy Starfighters, -bombers and other types of small Space Vessels.|
