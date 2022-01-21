@@ -12,8 +12,8 @@
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
-|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1002_icon.png "")</a> |
-| --------------- | --------------- |--------------- |
+|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |<a href="" target="_blank">![](images/UASOS1003_icon.png "Defense Platform")</a> |<a href="" target="_blank">![](images/UASOS1004_icon.png "Anti Starfighter Defense Platform")</a> |
+| --------------- | --------------- |--------------- |--------------- |
 
 ### Orbital Vehicles
 |<a href="#tech-1-orbital-engineer" target="_blank">![](images/UASP0100_icon.png "Engineer")</a>|<a href="#tech-1-basic-starfighter" target="_blank">![](images/UAFSF100_icon.png "Basic Starfighter")</a>|<a href="#tech-1-basic-starbomber" target="_blank">![](images/UAFSF101_icon.png "Basic Starbomber")</a>|<a href="#tech-1-corvette" target="_blank">![](images/UASP0101_icon.png "Corvette")</a>|<a href="#tech-1-frigate" target="_blank">![](images/UASP0102_icon.png "Frigate")</a>|
