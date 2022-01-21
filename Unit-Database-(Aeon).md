@@ -182,6 +182,50 @@ Coming Soon
 | Techlevel | 2 |
 | Special Feature | Enhancement Upgrades |
 
+# Orbital Defenses
+## Platforms
+### Tech 1 Defense Platform
+| <img src="images/UASOS1003_icon.dds" width="100"> | Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS1003 | 
+| Faction | Aeon | 
+| Techlevel | 1 |
+
+### Tech 1 Anti Starfighter Defense Platform
+| <img src="images/UASOS1004_icon.dds" width="100"> | Anti Starfighter Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS1004 | 
+| Faction | Aeon | 
+| Techlevel | 1 |
+
+### Tech 2 Long Range Defense Platform
+| <img src="images/UASOS2003_icon.png" width="100"> | Long Range Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS2003 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+
+### Tech 2 Anti Starfighter Defense Platform
+| <img src="images/UASOS2004_icon.png" width="100"> | Anti Starfighter Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS2004 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+
+### Tech 2 Defense Platform
+| <img src="images/UASOS2005_icon.png" width="100"> | Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS2005 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+
+### Tech 3 Multi Defense Platform
+| <img src="images/UASOS3003_icon.png" width="100"> | Multi Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS3003 | 
+| Faction | Aeon | 
+| Techlevel | 3 |
+
 # Orbital Engineers
 ## Tech 1 Orbital Engineer
 | <img src="images/UASP0100_icon.png" width="100">  | Tech 1 Orbital Engineer | 
