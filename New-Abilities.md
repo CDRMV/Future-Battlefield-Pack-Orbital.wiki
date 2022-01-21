@@ -25,7 +25,7 @@ That means the new Icon replace the new one.
 ## Planetary Bombardment
 |Icon| Description|
 |-------------|------------|
-|Coming Soon|This is basically the Weapon Switch Ability from the Game itself. Not all Spaceship Weapons will be able to fire at planetary targets automatically. Therefore, they must switch to the respective weapon mode. |
+|Coming Soon|This is basically the Weapon Switch Ability from the Game itself. Not all Spaceship Weapons will be able to fire at planetary targets automatically. Therefore, they must switch to the respective weapon mode. Additionally the Weapon Switch Icon has been replaced with a new one.|
 
 ## Launch Squadrons
 |Icon| Description|
@@ -35,12 +35,12 @@ That means the new Icon replace the new one.
 ## Produce a Deroy
 |Icon| Description|
 |-------------|------------|
-|Coming Soon|This is basically the Silo Build Ability from the Game itself. However instead to call it Production on the Experimental Dropshuttle Carrier (Spaceship) it has been renamed in Produce a Deroy. Instead of an Missile it will produce an Deroy Capsule Projectile.|
+|Coming Soon|This is basically the Silo Build Ability from the Game itself. However instead to call it Production on the Experimental Dropshuttle Carrier (Spaceship) it has been renamed in Produce a Deroy. Instead of an Missile it will produce an Deroy Capsule Projectile. Additionally the Silo Build Icon has been replaced with a new one.|
 
 ## Drop a Deroy
 |Icon| Description|
 |-------------|------------|
-|Coming Soon|This is basically the Manual Tactical Launch (Tactical) Ability from the Game itself. However instead to call it Tactical on the Experimental Dropshuttle Carrier (Spaceship) it has been renamed in Drop a Deroy. This Ability gives the Player the option to set a Landing Point for the Deroy Drop Capsule Projectile on the Map. If a Landing Point has been set the Projectile will be launched and moves to the target Location.|
+|Coming Soon|This is basically the Manual Tactical Launch (Tactical) Ability from the Game itself. However instead to call it Tactical on the Experimental Dropshuttle Carrier (Spaceship) it has been renamed in Drop a Deroy. This Ability gives the Player the option to set a Landing Point for the Deroy Drop Capsule Projectile on the Map. If a Landing Point has been set the Projectile will be launched and moves to the target Location. Additionally the Tactical Icon has been replaced with a new one.|
 
 ## Gravity Generator
 |Icon| Description|
