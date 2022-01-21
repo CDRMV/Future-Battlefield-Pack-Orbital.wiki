@@ -26,7 +26,7 @@ These following Units have several New Enhancement Upgrades.
 # Aeon Enhancement Upgrades
 ## Aeon Tech 2 Spacestation
 
-|Icon|Name|Build Properties| Description|
+|Icon|Name|Build| Description|
 |-------------|------------|------------|--------------|
 |<img src="images/orbyard1_icon.png" width="300">|Orbital Spaceship Yard|<img src="images/mass_icon.png" width="30"> <br></br> <img src="images/energy_icon.png" width="30"> <br></br> <img src="images/clock.png" width="30"> |Adds an basic Orbital Spaceship Yard to the Spacestation. Perfect to produce some additional light Spaceships like Covettes, Frigates and more.|
 |<img src="images/hangar1_icon.png" width="300">|Hangar|<img src="images/mass_icon.png" width="30"> <br></br> <img src="images/energy_icon.png" width="30"> <br></br> <img src="images/clock.png" width="30">|Adds an Tech 1 HangarBay to the Spacestation. Perfect to produce and storage Starfighters, -bombers and other types of small Space Vessels.|
