@@ -11,7 +11,7 @@
 | New Weapons | New Techlevels | New Upgrades | New Abilities  |
 | --------------- | --------------- | --------------- | --------------- |
 | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Weapons" target="_blank"><img src="images/weapon_icon.png" width="100"></a>| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Techlevels" target="_blank"><img src="images/techlevels.png" width="100"></a> |<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Upgrades" target="_blank"><img src="images/DefRing1_icon.png" width="100"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="100"></a> |  
-| In Progress | Finished | In Progress | In Progress | 
+| In Progress | In Progress | In Progress | In Progress | 
 
 ----------------------------------------------------------------------------------------------------------------------------
 
