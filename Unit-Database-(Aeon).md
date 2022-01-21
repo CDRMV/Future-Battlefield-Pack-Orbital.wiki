@@ -99,6 +99,8 @@ Coming Soon
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
 
+---------------------------------------------------------------
+
 # Planetary Defenses
 ## Anti Spaceship Cannon's
 ### Tech 1 L.A.S.C
@@ -144,6 +146,8 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 3 |
 
+---------------------------------------------------------------
+
 # Dropable Structures
 ## Ring Platform
 | <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
@@ -153,6 +157,8 @@ Coming Soon
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
 | Special Feature | Dropable and Buildable |
+
+---------------------------------------------------------------
 
 # Orbital Yards
 ## Orbital Spaceship Yard
@@ -173,6 +179,8 @@ Coming Soon
 | Upgradeable | Yes |
 | Special Feature | Additonal Defenses |
 
+---------------------------------------------------------------
+
 # Stations
 ## Spacestation
 | <img src="images/UASOS2002_icon.png" width="100">  | Spacestation | 
@@ -181,6 +189,8 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 2 |
 | Special Feature | Enhancement Upgrades |
+
+---------------------------------------------------------------
 
 # Orbital Defenses
 ## Platforms
@@ -226,6 +236,8 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 3 |
 
+---------------------------------------------------------------
+
 # Orbital Engineers
 ## Tech 1 Orbital Engineer
 | <img src="images/UASP0100_icon.png" width="100">  | Tech 1 Orbital Engineer | 
@@ -254,6 +266,8 @@ Coming Soon
 | Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
+---------------------------------------------------------------
+
 # Starfighters
 ## Tech 1 Basic Starfighter
 | <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 Basic Starfighter | 
@@ -264,6 +278,8 @@ Coming Soon
 | Can be built by | Hangar | 
 | Description | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
 
+---------------------------------------------------------------
+
 # Starbombers
 ## Tech 1 Basic Starbomber
 | <img src="images/UAFSF101_icon.png" width="100">  | Tech 1 Basic Starbomber | 
@@ -273,6 +289,8 @@ Coming Soon
 | Techlevel | 1 |
 | Can be built by | Hangar | 
 | Description | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.|
+
+---------------------------------------------------------------
 
 # Dropshuttles
 ## Tech 2 Dropshuttle
@@ -307,6 +325,8 @@ Coming Soon
 | Prebuild Unit | Random Tech 2 Land Unit | 
 | Description | An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.|
 
+---------------------------------------------------------------
+
 # Civilian Spaceships
 | <img src="images/UASPT0200_icon.png" width="100">  | Freighter | 
 | --------------- | --------------- | 
@@ -316,6 +336,8 @@ Coming Soon
 | Can be built by | * Tradeport | 
 | Abilities | * Mobile Energy and Mass Storage | 
 | Description | Coming Soon|
+
+---------------------------------------------------------------
 
 # Spaceships
 ## Tech 1 Corvette 
@@ -459,6 +481,8 @@ Coming Soon
 | Building Options | * Dropshuttles |
 | Description | An heavy Transport Spaceship.<br></br>It has an larger Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
 
+---------------------------------------------------------------
+
 # Experimental
 ## Spaceships
 ### Dropshuttle Carrier 
@@ -477,9 +501,13 @@ Coming Soon
 | Building Options | * Starfighters<br></br> * Starbombers<br></br> * Dropshuttles<br></br> * Deroy's (Drop Capsule) |
 | Description | An very large Transport Spaceship.<br></br>It has a large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br>Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots.<br></br>It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. <br></br>However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment |
 
+---------------------------------------------------------------
+
 # Titan
 ## Spaceships
 Coming Soon
+
+---------------------------------------------------------------
 
 # Hero
 ## Spaceships
