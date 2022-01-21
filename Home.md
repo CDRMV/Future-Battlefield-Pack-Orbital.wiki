@@ -10,7 +10,7 @@
 # Other Databases
 | New Weapons | New Techlevels | New Enhancement Upgrades | New Abilities  |
 | --------------- | --------------- | --------------- | --------------- |
-| |  | |  |  |
+| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Weapons" target="_blank"><img src="images/weapon_icon.png" width="150"></a>|  | |  |  |
 | Coming Soon | Coming Soon | Coming Soon | Coming Soon |
 
 ----------------------------------------------------------------------------------------------------------------------------
