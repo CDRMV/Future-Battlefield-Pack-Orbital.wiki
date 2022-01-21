@@ -1,4 +1,8 @@
 This is a Collection of the new or modified Abilities, which are included in FBP Orbital.
+Note:
+The existing Icons are still available in the Game. 
+However some Abilites have get a new Icon instead of using the stock one.
+That means the new Icon replace the new one. 
 
 # Overview
 |<a href="#aeon-tech-2-spacestation" target="_blank"><img src="images/abil_icon.png" width="80" title="Hyperspace Drive"></a>| |
@@ -10,5 +14,5 @@ This is a Collection of the new or modified Abilities, which are included in FBP
 
 |Icon|Name| Description|
 |-------------|------------|--------------|
-|<img src="images/abil_icon.png" width="200">|Hyperspace Drive|This is basically the Teleportation Ability from the Game itself. However instead to call it Teleportation on Spaceships it has been renamed in Hyperspace Drive. The regular Teleportation Effects has been replaced with a Hyperspace Wormhole Effect.|
-|Coming Soon|Deflector Shield|This is basically the Shield Ability from the Game itself. However instead to call it Personal Shield on Spaceships it has been renamed in Deflector Shield.|
+|<img src="images/abil_icon.png" width="200">|Hyperspace Drive|This is basically the Teleportation Ability from the Game itself. However instead to call it Teleportation on Spaceships it has been renamed in Hyperspace Drive. The regular Teleportation Effects has been replaced with a Hyperspace Wormhole Effect. Additionally the Teleport Icon has been replaced with a new one.|
+|Coming Soon|Deflector Shield|This is basically the Shield Ability from the Game itself. However instead to call it Personal Shield on Spaceships it has been renamed in Deflector Shield. Additionally the  Personal Shield Icon has been replaced with a new one.|
