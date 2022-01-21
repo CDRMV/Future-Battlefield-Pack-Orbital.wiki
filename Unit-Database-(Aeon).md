@@ -12,7 +12,7 @@
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
-|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1003_icon.png "Defense Platform")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1004_icon.png "Anti Starfighter Defense Platform")</a> |
+|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1003_icon.png "Long Range Defense Platform")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1004_icon.png "Anti Starfighter Defense Platform")</a> |
 | --------------- | --------------- |--------------- |--------------- |
 
 ### Orbital Vehicles
