@@ -3,7 +3,7 @@ Here you can find several Details about the three new Techlevels, which are incl
 # Elite
 |Icon|Description|
 |-----|--------|
-|<img src="images/elite_icon.png" width="300">|The Techlevel Elite is located between Tech 3 and Experimental. It is basically Tech 3.5 and introduce several special Units with an unique Main Feature. All Units in this Techlevel have access to Enhancement Upgrades. However compared to the ACU these Units will have access to Combat and Defense focused Enhancement Upgrades only. That means any Build Enhancement Upgrades will be not available on these Units. Elite Units are a little bit larger as Tech 3 Units and stronger. There are still weaker as Experimental Units if there are alone. However in mass and fully Upgraded there perfect killing Machines on the Battlefield. |
+|<img src="images/Elite_icon.png" width="300">|The Techlevel Elite is located between Tech 3 and Experimental. It is basically Tech 3.5 and introduce several special Units with an unique Main Feature. All Units in this Techlevel have access to Enhancement Upgrades. However compared to the ACU these Units will have access to Combat and Defense focused Enhancement Upgrades only. That means any Build Enhancement Upgrades will be not available on these Units. Elite Units are a little bit larger as Tech 3 Units and stronger. There are still weaker as Experimental Units if there are alone. However in mass and fully Upgraded there perfect killing Machines on the Battlefield. |
 
 
 # Titan
