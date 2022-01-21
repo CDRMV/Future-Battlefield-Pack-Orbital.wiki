@@ -10,8 +10,7 @@
 # Other Databases
 | New Weapons | New Techlevels | New Upgrades | New Abilities  |
 | --------------- | --------------- | --------------- | --------------- |
-| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Weapons" target="_blank"><img src="images/weapon_icon.png" width="100"></a>| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Techlevels" target="_blank"><img src="images/techlevels.png" width="100"></a> |<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Enhacement-Upgrades" target="_blank"><img src="images/DefRing1_icon.png" width="100"></a> |  |  |
-| Coming Soon | Coming Soon | Coming Soon | Coming Soon |
+| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Weapons" target="_blank"><img src="images/weapon_icon.png" width="100"></a>| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Techlevels" target="_blank"><img src="images/techlevels.png" width="100"></a> |<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Enhacement-Upgrades" target="_blank"><img src="images/DefRing1_icon.png" width="100"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/hyperspace_icon.png" width="100"></a> |  
 
 ----------------------------------------------------------------------------------------------------------------------------
 
