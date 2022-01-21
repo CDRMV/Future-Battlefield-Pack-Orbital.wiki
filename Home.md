@@ -49,15 +49,6 @@ However you can check out the current Development Stage of this Mod as Early Acc
 Just follow the Install Instructions to get the Early Access Version:  
 https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/3.-Installation
 
-## There are new Techlevels in this Mod?   
-Yes this Mod adds 3 new Techlevels into the Game:
-* Elite
-* Titan
-* Hero
-  
-A full Overview about these new Techlevels can be found here:     
-Coming soon  
-
 ## Who is the Creator of this Mod?  
 CDRMV (Marvin Viedt)
 
