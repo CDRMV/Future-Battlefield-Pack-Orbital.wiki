@@ -47,8 +47,8 @@
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures
-|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS3000_icon.png "Spaceship Yard")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS3001_icon.png "Capital Spaceship Yard")</a>| 
-| --------------- | --------------- |
+|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS3000_icon.png "Spaceship Yard")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS3001_icon.png "Capital Spaceship Yard")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS3003_icon.png "Multi Defense Platform")</a> | 
+| --------------- | --------------- | --------------- |
 
 ### Orbital Vehicles
 |<a href="#tech-3-orbital-engineer" target="_blank">![](images/UASP0300_icon.png "Engineer")</a>|<a href="#tech-3-dropshuttle" target="_blank">![](images/UAFSF303_icon.png "Dropshuttle")</a>|<a href="#tech-3-battleship" target="_blank">![](images/UASP0302_icon.png "Battleship")</a>|<a href="#tech-3-dropshuttle-carrier" target="_blank">![](images/UASP0304_icon.png "Dropshuttle Carrier")</a>|
