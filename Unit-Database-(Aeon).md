@@ -1,6 +1,6 @@
 
 
-![](images/aeon_banner_icon.png) 
+<h1><img src="images/aeon_banner_icon.png"></h1> 
 
 ---------------------------------------------------------------
 <img src="images/aeon_t1_banner_icon.png" width="500"> 
@@ -12,8 +12,8 @@
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
-|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |
-| --------------- | --------------- |
+|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |<a href="#tech-1-defense-platform" target="_blank">![](images/UASOS1003_icon.dds "Defense Platform")</a> |<a href="#tech-1-anti-starfighter-defense-platform" target="_blank">![](images/UASOS1004_icon.dds "Anti Starfighter Defense Platform")</a> |
+| --------------- | --------------- |--------------- |--------------- |
 
 ### Orbital Vehicles
 |<a href="#tech-1-orbital-engineer" target="_blank">![](images/UASP0100_icon.png "Engineer")</a>|<a href="#tech-1-basic-starfighter" target="_blank">![](images/UAFSF100_icon.png "Basic Starfighter")</a>|<a href="#tech-1-basic-starbomber" target="_blank">![](images/UAFSF101_icon.png "Basic Starbomber")</a>|<a href="#tech-1-corvette" target="_blank">![](images/UASP0101_icon.png "Corvette")</a>|<a href="#tech-1-frigate" target="_blank">![](images/UASP0102_icon.png "Frigate")</a>|
@@ -28,8 +28,8 @@
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
-|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS2000_icon.png "Spaceship Yard")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS2001_icon.png "Capital Spaceship Yard")</a>|<a href="#spacestation" target="_blank">![](images/UASOS2002_icon.png "Spacestation")</a>| 
-| --------------- | --------------- | --------------- |
+|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS2000_icon.png "Spaceship Yard")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS2001_icon.png "Capital Spaceship Yard")</a>|<a href="#spacestation" target="_blank">![](images/UASOS2002_icon.png "Spacestation")</a>|<a href="#tech-2-long-range-defense-platform" target="_blank">![](images/UASOS2003_icon.png "Long Range Defense Platform")</a> |<a href="#tech-2-anti-starfighter-defense-platform" target="_blank">![](images/UASOS2004_icon.png "Anti Starfighter Defense Platform")</a>| <a href="#tech-2-defense-platform" target="_blank">![](images/UASOS2005_icon.png "Defense Platform")</a>|
+| --------------- | --------------- | --------------- |--------------- |--------------- |--------------- |
 
 ### Orbital Vehicles
 |<a href="#tech-2-orbital-engineer" target="_blank">![](images/UASP0200_icon.png "Engineer")</a>|<a href="#tech-2-dropshuttle" target="_blank">![](images/UAFSF203_icon.png "Dropshuttle")</a>|<a href="#tech-2-ring-platform-dropshuttle" target="_blank">![](images/UAFSF204_icon.png "Ring Platform Dropshuttle")</a>|<a href="#tech-2-destroyer" target="_blank">![](images/UASP0201_icon.png "Destroyer")</a>|<a href="#tech-2-cruiser" target="_blank">![](images/UASP0202_icon.png "Cruiser")</a>|<a href="#tech-2-interdictor" target="_blank">![](images/UASP0203_icon.png "Interdictor")</a>|<a href="#tech-2-dropshuttle-carrier" target="_blank">![](images/UASP0204_icon.png "Dropshuttle Carrier")|<a href="#tech-2-fleet-support" target="_blank">![](images/UASP0205_icon.png "Fleet Support")</a>|
@@ -47,8 +47,8 @@
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures
-|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS3000_icon.png "Spaceship Yard")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS3001_icon.png "Capital Spaceship Yard")</a>| 
-| --------------- | --------------- |
+|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS3000_icon.png "Spaceship Yard")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS3001_icon.png "Capital Spaceship Yard")</a>|<a href="#tech-3-multi-defense-platform" target="_blank">![](images/UASOS3003_icon.png "Multi Defense Platform")</a> | 
+| --------------- | --------------- | --------------- |
 
 ### Orbital Vehicles
 |<a href="#tech-3-orbital-engineer" target="_blank">![](images/UASP0300_icon.png "Engineer")</a>|<a href="#tech-3-dropshuttle" target="_blank">![](images/UAFSF303_icon.png "Dropshuttle")</a>|<a href="#tech-3-battleship" target="_blank">![](images/UASP0302_icon.png "Battleship")</a>|<a href="#tech-3-dropshuttle-carrier" target="_blank">![](images/UASP0304_icon.png "Dropshuttle Carrier")</a>|
@@ -99,6 +99,8 @@ Coming Soon
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
 
+---------------------------------------------------------------
+
 # Planetary Defenses
 ## Anti Spaceship Cannon's
 ### Tech 1 L.A.S.C
@@ -144,6 +146,8 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 3 |
 
+---------------------------------------------------------------
+
 # Dropable Structures
 ## Ring Platform
 | <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
@@ -153,6 +157,8 @@ Coming Soon
 | Techlevel | 1 - 3 |
 | Upgradeable | Yes |
 | Special Feature | Dropable and Buildable |
+
+---------------------------------------------------------------
 
 # Orbital Yards
 ## Orbital Spaceship Yard
@@ -173,6 +179,8 @@ Coming Soon
 | Upgradeable | Yes |
 | Special Feature | Additonal Defenses |
 
+---------------------------------------------------------------
+
 # Stations
 ## Spacestation
 | <img src="images/UASOS2002_icon.png" width="100">  | Spacestation | 
@@ -181,6 +189,54 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 2 |
 | Special Feature | Enhancement Upgrades |
+
+---------------------------------------------------------------
+
+# Orbital Defenses
+## Platforms
+### Tech 1 Defense Platform
+| <img src="images/UASOS1003_icon.dds" width="100"> | Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS1003 | 
+| Faction | Aeon | 
+| Techlevel | 1 |
+
+### Tech 1 Anti Starfighter Defense Platform
+| <img src="images/UASOS1004_icon.dds" width="100"> | Anti Starfighter Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS1004 | 
+| Faction | Aeon | 
+| Techlevel | 1 |
+
+### Tech 2 Long Range Defense Platform
+| <img src="images/UASOS2003_icon.png" width="100"> | Long Range Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS2003 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+
+### Tech 2 Anti Starfighter Defense Platform
+| <img src="images/UASOS2004_icon.png" width="100"> | Anti Starfighter Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS2004 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+
+### Tech 2 Defense Platform
+| <img src="images/UASOS2005_icon.png" width="100"> | Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS2005 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+
+### Tech 3 Multi Defense Platform
+| <img src="images/UASOS3003_icon.png" width="100"> | Multi Defense Platform | 
+| --------------- | --------------- | 
+| Unit ID: | UASOS3003 | 
+| Faction | Aeon | 
+| Techlevel | 3 |
+
+---------------------------------------------------------------
 
 # Orbital Engineers
 ## Tech 1 Orbital Engineer
@@ -210,6 +266,8 @@ Coming Soon
 | Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 
+---------------------------------------------------------------
+
 # Starfighters
 ## Tech 1 Basic Starfighter
 | <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 Basic Starfighter | 
@@ -220,6 +278,8 @@ Coming Soon
 | Can be built by | Hangar | 
 | Description | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
 
+---------------------------------------------------------------
+
 # Starbombers
 ## Tech 1 Basic Starbomber
 | <img src="images/UAFSF101_icon.png" width="100">  | Tech 1 Basic Starbomber | 
@@ -229,6 +289,8 @@ Coming Soon
 | Techlevel | 1 |
 | Can be built by | Hangar | 
 | Description | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.|
+
+---------------------------------------------------------------
 
 # Dropshuttles
 ## Tech 2 Dropshuttle
@@ -263,6 +325,8 @@ Coming Soon
 | Prebuild Unit | Random Tech 2 Land Unit | 
 | Description | An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.|
 
+---------------------------------------------------------------
+
 # Civilian Spaceships
 | <img src="images/UASPT0200_icon.png" width="100">  | Freighter | 
 | --------------- | --------------- | 
@@ -272,6 +336,8 @@ Coming Soon
 | Can be built by | * Tradeport | 
 | Abilities | * Mobile Energy and Mass Storage | 
 | Description | Coming Soon|
+
+---------------------------------------------------------------
 
 # Spaceships
 ## Tech 1 Corvette 
@@ -415,6 +481,8 @@ Coming Soon
 | Building Options | * Dropshuttles |
 | Description | An heavy Transport Spaceship.<br></br>It has an larger Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
 
+---------------------------------------------------------------
+
 # Experimental
 ## Spaceships
 ### Dropshuttle Carrier 
@@ -433,9 +501,13 @@ Coming Soon
 | Building Options | * Starfighters<br></br> * Starbombers<br></br> * Dropshuttles<br></br> * Deroy's (Drop Capsule) |
 | Description | An very large Transport Spaceship.<br></br>It has a large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br>Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots.<br></br>It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. <br></br>However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment |
 
+---------------------------------------------------------------
+
 # Titan
 ## Spaceships
 Coming Soon
+
+---------------------------------------------------------------
 
 # Hero
 ## Spaceships

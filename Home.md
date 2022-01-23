@@ -8,10 +8,10 @@
 | In Progress | Coming Soon | Coming Soon | Coming Soon | Coming Soon |
 ----------------------------------------------------------------------------------------------------------------------------
 # Other Databases
-| New Weapons | New Techlevels | New Enhancement Upgrades | New Abilities  |
+| New Weapons | New Techlevels | New Upgrades | New Abilities  |
 | --------------- | --------------- | --------------- | --------------- |
-| |  | |  |  |
-| Coming Soon | Coming Soon | Coming Soon | Coming Soon |
+| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Weapons" target="_blank"><img src="images/weapon_icon.png" width="100"></a>| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Techlevels" target="_blank"><img src="images/techlevels.png" width="100"></a> |<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Upgrades" target="_blank"><img src="images/DefRing1_icon.png" width="100"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="100"></a> |  
+| In Progress | In Progress | In Progress | In Progress | 
 
 ----------------------------------------------------------------------------------------------------------------------------
 
@@ -49,15 +49,6 @@ Since this mod is still in development, there is no official release version yet
 However you can check out the current Development Stage of this Mod as Early Access.  
 Just follow the Install Instructions to get the Early Access Version:  
 https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/3.-Installation
-
-## There are new Techlevels in this Mod?   
-Yes this Mod adds 3 new Techlevels into the Game:
-* Elite
-* Titan
-* Hero
-  
-A full Overview about these new Techlevels can be found here:     
-Coming soon  
 
 ## Who is the Creator of this Mod?  
 CDRMV (Marvin Viedt)
