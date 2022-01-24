@@ -2100,7 +2100,8 @@ Coming Soon
 
 </details>
 
-## Tech 2 Fleet Support
+<details>
+<summary> Fleet Support </summary>
 
 <table>
   <tr><td>
@@ -2162,6 +2163,11 @@ Coming Soon
 | Screenshots: | |
 
 </td></tr></table>
+
+</details>
+
+<details>
+<summary> Battleship </summary>
 
 ## Tech 3 Battleship
 
@@ -2234,14 +2240,10 @@ Coming Soon
 
 </td></tr></table>
 
-## Tech 3 Dropshuttle Carrier 
+</details>
 
-
----------------------------------------------------------------
-
-# Experimental
-## Spaceships
-### Dropshuttle Carrier 
+<details>
+<summary> Experimentals </summary>
 
 <table>
   <tr><td>
@@ -2316,15 +2318,13 @@ Coming Soon
 | Screenshots: | |
 
 </td></tr></table>
+</details>
 
----------------------------------------------------------------
+<details>
+<summary> Titans </summary>
+</details
 
-# Titan
-## Spaceships
-Coming Soon
+<details>
+<summary> Hero </summary>
+</details>
 
----------------------------------------------------------------
-
-# Hero
-## Spaceships
-Coming Soon
