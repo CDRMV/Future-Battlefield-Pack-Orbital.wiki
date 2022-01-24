@@ -92,6 +92,8 @@ Coming Soon
 # Planetary Yards
 ## Planetary Spaceship Yard
 
+| | | 
+| --------------- | --------------- | 
 | <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
