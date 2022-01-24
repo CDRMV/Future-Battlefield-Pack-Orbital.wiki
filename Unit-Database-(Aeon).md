@@ -92,7 +92,7 @@ Coming Soon
 # Planetary Yards
 ## Planetary Spaceship Yard
 <div markdown="1">
-table id="tblOne" style="width:50%; float:left"
+<table id="tblOne" style="width:50%; float:left">
   <tr>
     <th>Company</th>
     <th>Contact</th>
@@ -109,7 +109,7 @@ table id="tblOne" style="width:50%; float:left"
     <td>Mexico</td>
   </tr>
 </table>
-table id="tbltwo" style="width:50%; float:left"
+<table id="tbltwo" style="width:50%; float:left">
   <tr>
     <th>Company</th>
     <th>Contact</th>
