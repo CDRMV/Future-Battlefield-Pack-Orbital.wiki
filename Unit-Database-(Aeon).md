@@ -16,7 +16,7 @@
 | --------------- | --------------- |--------------- |--------------- |
 
 ### Orbital Vehicles
-|<a href="#tech-1-orbital-engineer" target="_blank">![](images/UASP0100_icon.png "Engineer")</a>|<a href="#tech-1-basic-starfighter" target="_blank">![](images/UAFSF100_icon.png "Basic Starfighter")</a>|<a href="#tech-1-basic-starbomber" target="_blank">![](images/UAFSF101_icon.png "Basic Starbomber")</a>|<a href="#spaceships" target="_blank">![](images/UASP0101_icon.png "Corvette")</a>|<a href="#spaceships" target="_blank">![](images/UASP0102_icon.png "Frigate")</a>|
+|<a href="#orbital-engineers" target="_blank">![](images/UASP0100_icon.png "Engineer")</a>|<a href="#starfighters" target="_blank">![](images/UAFSF100_icon.png "Basic Starfighter")</a>|<a href="#starbombers" target="_blank">![](images/UAFSF101_icon.png "Basic Starbomber")</a>|<a href="#spaceships" target="_blank">![](images/UASP0101_icon.png "Corvette")</a>|<a href="#spaceships" target="_blank">![](images/UASP0102_icon.png "Frigate")</a>|
 | --------------- | --------------- | --------------- | --------------- | --------------- |
 
 ---------------------------------------------------------------
@@ -32,7 +32,7 @@
 | --------------- | --------------- | --------------- |--------------- |--------------- |--------------- |
 
 ### Orbital Vehicles
-|<a href="#tech-2-orbital-engineer" target="_blank">![](images/UASP0200_icon.png "Engineer")</a>|<a href="#tech-2-dropshuttle" target="_blank">![](images/UAFSF203_icon.png "Dropshuttle")</a>|<a href="#tech-2-ring-platform-dropshuttle" target="_blank">![](images/UAFSF204_icon.png "Ring Platform Dropshuttle")</a>|<a href="#spaceships" target="_blank">![](images/UASP0201_icon.png "Destroyer")</a>|<a href="#spaceships" target="_blank">![](images/UASP0202_icon.png "Cruiser")</a>|<a href="#spaceships" target="_blank">![](images/UASP0203_icon.png "Interdictor")</a>|<a href="#spaceships" target="_blank">![](images/UASP0204_icon.png "Dropshuttle Carrier")|<a href="#spaceships" target="_blank">![](images/UASP0205_icon.png "Fleet Support")</a>|
+|<a href="#orbital-engineers" target="_blank">![](images/UASP0200_icon.png "Engineer")</a>|<a href="#dropshuttles" target="_blank">![](images/UAFSF203_icon.png "Dropshuttle")</a>|<a href="#dropshuttles" target="_blank">![](images/UAFSF204_icon.png "Ring Platform Dropshuttle")</a>|<a href="#spaceships" target="_blank">![](images/UASP0201_icon.png "Destroyer")</a>|<a href="#spaceships" target="_blank">![](images/UASP0202_icon.png "Cruiser")</a>|<a href="#spaceships" target="_blank">![](images/UASP0203_icon.png "Interdictor")</a>|<a href="#spaceships" target="_blank">![](images/UASP0204_icon.png "Dropshuttle Carrier")|<a href="#spaceships" target="_blank">![](images/UASP0205_icon.png "Fleet Support")</a>|
 | --------------- | --------------- | --------------- | --------------- | --------------- | --------------- |--------------- |--------------- |
 
 ### Civilian Orbital Vehicles
@@ -51,7 +51,7 @@
 | --------------- | --------------- | --------------- |
 
 ### Orbital Vehicles
-|<a href="#tech-3-orbital-engineer" target="_blank">![](images/UASP0300_icon.png "Engineer")</a>|<a href="#tech-3-dropshuttle" target="_blank">![](images/UAFSF303_icon.png "Dropshuttle")</a>|<a href="#spaceships" target="_blank">![](images/UASP0302_icon.png "Battleship")</a>|<a href="#spaceships" target="_blank">![](images/UASP0304_icon.png "Dropshuttle Carrier")</a>|
+|<a href="#orbital-engineers" target="_blank">![](images/UASP0300_icon.png "Engineer")</a>|<a href="#dropshuttles" target="_blank">![](images/UAFSF303_icon.png "Dropshuttle")</a>|<a href="#spaceships" target="_blank">![](images/UASP0302_icon.png "Battleship")</a>|<a href="#spaceships" target="_blank">![](images/UASP0304_icon.png "Dropshuttle Carrier")</a>|
 | --------------- | --------------- | --------------- | --------------- |
 ---------------------------------------------------------------
 <img src="images/aeon_t4_banner_icon.png" width="500"> 
