@@ -91,46 +91,37 @@ Coming Soon
 ---------------------------------------------------------------
 # Planetary Yards
 ## Planetary Spaceship Yard
-<div markdown="1">
-<div class="t1">
-<table id="tblOne">
+<table>
   <tr>
-    <th></th>
     <th></th>
     <th></th>
   </tr>
   <tr>
     <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
-</div>
-<div class="t2">
-<table id="tbltwo">
-  <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>
+| <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard | 
+| --------------- | --------------- | 
+| Unit ID's: | UAB0106, UAB0206, UAB0306 | 
+| Faction: | Aeon | 
+| Techlevel: | 1 - 3 |
+| Buildable by |* Tech 1 Land Engineer (Only Tech 1)|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: | None |
+| Upgradeable: | Yes |
+| Screenshots: | |
+    </td>
   </tr>
 </table>
-</div>
-</div>
+
 
 
 | <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard | 
