@@ -101,7 +101,7 @@ This Structure is included in FBP Orbital. It is classified as a Planetary Space
 Coming Soon
 
 **Order capabilities**  
-Avaiable Oders for this Unit:
+Avaiable Orders for this Unit are:
 
 ||
 |---|
@@ -155,18 +155,20 @@ This Structure is included in FBP Orbital. It is classified as a Planetary Light
 This Unit uses the Category SIZE4 for adjacency effects from other Units. If necessary, it can be surrounded by 4 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
 
 **Order capabilities**  
-Avaiable Oders for this Unit:
+Avaiable Orders for this Unit are:
 
 ||
 |---|
 
 **Construction**  
-Comming Soon
+Coming Soon
 
-**Engineering**  
-Build Categories:
+**Weapons**
+|||
+|---|---|
 
-* BUILDBYTIER1PLANETARYSPACESHIPYARD
+**Veteran levels**
+Coming Soon
 
 </td>
 <td> 
@@ -197,7 +199,28 @@ Build Categories:
 
 <table>
   <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Anti Spaceship Cannon. The build description for this unit is:
+    
+> Coming Soon
 
+**Adjacency**  
+This Unit uses the Category SIZE12 for adjacency effects from other Units. If necessary, it can be surrounded by 12 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Comming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -226,7 +249,28 @@ Build Categories:
 
 <table>
   <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Heavy Anti Spaceship Cannon. The build description for this unit is:
+    
+> Coming Soon
 
+**Adjacency**  
+This Unit uses the Category SIZE16 for adjacency effects from other Units. If necessary, it can be surrounded by 16 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Comming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -256,6 +300,28 @@ Build Categories:
 
 <table>
   <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Light Anti Spaceship Support Cannon. The build description for this unit is:
+    
+> Comming Soon
+
+**Adjacency**  
+This Unit uses the Category SIZE4 for adjacency effects from other Units. If necessary, it can be surrounded by 4 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 
 </td>
 <td> 
@@ -285,7 +351,28 @@ Build Categories:
 
 <table>
   <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Anti Spaceship Support Cannon. The build description for this unit is:
+    
+> Comming Soon
 
+**Adjacency**  
+This Unit uses the Category SIZE12 for adjacency effects from other Units. If necessary, it can be surrounded by 12 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -314,6 +401,28 @@ Build Categories:
 
 <table>
   <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Heavy Anti Spaceship Support Cannon. The build description for this unit is:
+    
+> Comming Soon
+
+**Adjacency**  
+This Unit uses the Category SIZE16 for adjacency effects from other Units. If necessary, it can be surrounded by 16 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 
 </td>
 <td> 
