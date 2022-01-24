@@ -8,15 +8,15 @@
 ---------------------------------------------------------------  
 ### Planetary Structures
 
-| <a href="#planetary-yards" target="_blank">![](images/UAB0106_icon.png "Spaceship Yard")</a> | <a href="#planetary-defenses" target="_blank">![](images/UABAOC100_icon.png "Light Anti Spaceship Cannon")</a> | <a href="#planetary-defenses" target="_blank">![](images/UABAOSC100_icon.png "Light Anti Spaceship Support Cannon")</a> |<a href="#ring-platform" target="_blank">![](images/UABRT100_icon.png "Ring Platform")</a> | 
+| <a href="#planetary-yards" target="_blank">![](images/UAB0106_icon.png "Spaceship Yard")</a> | <a href="#planetary-defenses" target="_blank">![](images/UABAOC100_icon.png "Light Anti Spaceship Cannon")</a> | <a href="#planetary-defenses" target="_blank">![](images/UABAOSC100_icon.png "Light Anti Spaceship Support Cannon")</a> |<a href="#dropable-structures" target="_blank">![](images/UABRT100_icon.png "Ring Platform")</a> | 
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
-|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |<a href="#tech-1-defense-platform" target="_blank">![](images/UASOS1003_icon.dds "Defense Platform")</a> |<a href="#tech-1-anti-starfighter-defense-platform" target="_blank">![](images/UASOS1004_icon.dds "Anti Starfighter Defense Platform")</a> |
+|<a href="#orbital-yards" target="_blank">![](images/UASOS1000_icon.png "Spaceship Yard")</a> |<a href="#orbital-yards" target="_blank">![](images/UASOS1001_icon.png "Capital Spaceship Yard")</a> |<a href="#orbital-defenses" target="_blank">![](images/UASOS1003_icon.dds "Defense Platform")</a> |<a href="#orbital-defenses" target="_blank">![](images/UASOS1004_icon.dds "Anti Starfighter Defense Platform")</a> |
 | --------------- | --------------- |--------------- |--------------- |
 
 ### Orbital Vehicles
-|<a href="#tech-1-orbital-engineer" target="_blank">![](images/UASP0100_icon.png "Engineer")</a>|<a href="#tech-1-basic-starfighter" target="_blank">![](images/UAFSF100_icon.png "Basic Starfighter")</a>|<a href="#tech-1-basic-starbomber" target="_blank">![](images/UAFSF101_icon.png "Basic Starbomber")</a>|<a href="#tech-1-corvette" target="_blank">![](images/UASP0101_icon.png "Corvette")</a>|<a href="#tech-1-frigate" target="_blank">![](images/UASP0102_icon.png "Frigate")</a>|
+|<a href="#tech-1-orbital-engineer" target="_blank">![](images/UASP0100_icon.png "Engineer")</a>|<a href="#tech-1-basic-starfighter" target="_blank">![](images/UAFSF100_icon.png "Basic Starfighter")</a>|<a href="#tech-1-basic-starbomber" target="_blank">![](images/UAFSF101_icon.png "Basic Starbomber")</a>|<a href="#spaceships" target="_blank">![](images/UASP0101_icon.png "Corvette")</a>|<a href="#spaceships" target="_blank">![](images/UASP0102_icon.png "Frigate")</a>|
 | --------------- | --------------- | --------------- | --------------- | --------------- |
 
 ---------------------------------------------------------------
@@ -24,15 +24,15 @@
 
 ---------------------------------------------------------------  
 ### Planetary Structures  
-|<a href="#planetary-yards" target="_blank">![](images/UAB0206_icon.png "Spaceship Yard")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOC200_icon.png "Anti Spaceship Cannon")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOSC200_icon.png "Anti Spaceship Support Cannon")</a>|<a href="#ring-platform" target="_blank">![](images/UABRT200_icon.png "Ring Platform")</a>|
+|<a href="#planetary-yards" target="_blank">![](images/UAB0206_icon.png "Spaceship Yard")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOC200_icon.png "Anti Spaceship Cannon")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOSC200_icon.png "Anti Spaceship Support Cannon")</a>|<a href="#dropable-structures" target="_blank">![](images/UABRT200_icon.png "Ring Platform")</a>|
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
-|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS2000_icon.png "Spaceship Yard")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS2001_icon.png "Capital Spaceship Yard")</a>|<a href="#spacestation" target="_blank">![](images/UASOS2002_icon.png "Spacestation")</a>|<a href="#tech-2-long-range-defense-platform" target="_blank">![](images/UASOS2003_icon.png "Long Range Defense Platform")</a> |<a href="#tech-2-anti-starfighter-defense-platform" target="_blank">![](images/UASOS2004_icon.png "Anti Starfighter Defense Platform")</a>| <a href="#tech-2-defense-platform" target="_blank">![](images/UASOS2005_icon.png "Defense Platform")</a>|
+|<a href="#orbital-yards" target="_blank">![](images/UASOS2000_icon.png "Spaceship Yard")</a>|<a href="#orbital-yards" target="_blank">![](images/UASOS2001_icon.png "Capital Spaceship Yard")</a>|<a href="#stations" target="_blank">![](images/UASOS2002_icon.png "Spacestation")</a>|<a href="#orbital-defenses" target="_blank">![](images/UASOS2003_icon.png "Long Range Defense Platform")</a> |<a href="#orbital-defenses" target="_blank">![](images/UASOS2004_icon.png "Anti Starfighter Defense Platform")</a>| <a href="#orbital-defenses" target="_blank">![](images/UASOS2005_icon.png "Defense Platform")</a>|
 | --------------- | --------------- | --------------- |--------------- |--------------- |--------------- |
 
 ### Orbital Vehicles
-|<a href="#tech-2-orbital-engineer" target="_blank">![](images/UASP0200_icon.png "Engineer")</a>|<a href="#tech-2-dropshuttle" target="_blank">![](images/UAFSF203_icon.png "Dropshuttle")</a>|<a href="#tech-2-ring-platform-dropshuttle" target="_blank">![](images/UAFSF204_icon.png "Ring Platform Dropshuttle")</a>|<a href="#tech-2-destroyer" target="_blank">![](images/UASP0201_icon.png "Destroyer")</a>|<a href="#tech-2-cruiser" target="_blank">![](images/UASP0202_icon.png "Cruiser")</a>|<a href="#tech-2-interdictor" target="_blank">![](images/UASP0203_icon.png "Interdictor")</a>|<a href="#tech-2-dropshuttle-carrier" target="_blank">![](images/UASP0204_icon.png "Dropshuttle Carrier")|<a href="#tech-2-fleet-support" target="_blank">![](images/UASP0205_icon.png "Fleet Support")</a>|
+|<a href="#tech-2-orbital-engineer" target="_blank">![](images/UASP0200_icon.png "Engineer")</a>|<a href="#tech-2-dropshuttle" target="_blank">![](images/UAFSF203_icon.png "Dropshuttle")</a>|<a href="#tech-2-ring-platform-dropshuttle" target="_blank">![](images/UAFSF204_icon.png "Ring Platform Dropshuttle")</a>|<a href="#spaceships" target="_blank">![](images/UASP0201_icon.png "Destroyer")</a>|<a href="#spaceships" target="_blank">![](images/UASP0202_icon.png "Cruiser")</a>|<a href="#spaceships" target="_blank">![](images/UASP0203_icon.png "Interdictor")</a>|<a href="#spaceships" target="_blank">![](images/UASP0204_icon.png "Dropshuttle Carrier")|<a href="#spaceships" target="_blank">![](images/UASP0205_icon.png "Fleet Support")</a>|
 | --------------- | --------------- | --------------- | --------------- | --------------- | --------------- |--------------- |--------------- |
 
 ### Civilian Orbital Vehicles
@@ -43,15 +43,15 @@
 
 ---------------------------------------------------------------  
 ### Planetary Structures  
-|<a href="#planetary-yards" target="_blank">![](images/UAB0306_icon.png "Spaceship Yard")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOC300_icon.png "Heavy Anti Spaceship Cannon")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOSC300_icon.png "Anti Spaceship Support Cannon")</a>|<a href="#ring-platform" target="_blank">![](images/UABRT300_icon.png "Ring Platform")</a>|
+|<a href="#planetary-yards" target="_blank">![](images/UAB0306_icon.png "Spaceship Yard")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOC300_icon.png "Heavy Anti Spaceship Cannon")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOSC300_icon.png "Anti Spaceship Support Cannon")</a>|<a href="#dropable-structures" target="_blank">![](images/UABRT300_icon.png "Ring Platform")</a>|
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures
-|<a href="#orbital-spaceship-yard" target="_blank">![](images/UASOS3000_icon.png "Spaceship Yard")</a>|<a href="#orbital-capital-spaceship-yard" target="_blank">![](images/UASOS3001_icon.png "Capital Spaceship Yard")</a>|<a href="#tech-3-multi-defense-platform" target="_blank">![](images/UASOS3003_icon.png "Multi Defense Platform")</a> | 
+|<a href="#orbital-yards" target="_blank">![](images/UASOS3000_icon.png "Spaceship Yard")</a>|<a href="#orbital-yards" target="_blank">![](images/UASOS3001_icon.png "Capital Spaceship Yard")</a>|<a href="#orbital-defenses" target="_blank">![](images/UASOS3003_icon.png "Multi Defense Platform")</a> | 
 | --------------- | --------------- | --------------- |
 
 ### Orbital Vehicles
-|<a href="#tech-3-orbital-engineer" target="_blank">![](images/UASP0300_icon.png "Engineer")</a>|<a href="#tech-3-dropshuttle" target="_blank">![](images/UAFSF303_icon.png "Dropshuttle")</a>|<a href="#tech-3-battleship" target="_blank">![](images/UASP0302_icon.png "Battleship")</a>|<a href="#tech-3-dropshuttle-carrier" target="_blank">![](images/UASP0304_icon.png "Dropshuttle Carrier")</a>|
+|<a href="#tech-3-orbital-engineer" target="_blank">![](images/UASP0300_icon.png "Engineer")</a>|<a href="#tech-3-dropshuttle" target="_blank">![](images/UAFSF303_icon.png "Dropshuttle")</a>|<a href="#spaceships" target="_blank">![](images/UASP0302_icon.png "Battleship")</a>|<a href="#spaceships" target="_blank">![](images/UASP0304_icon.png "Dropshuttle Carrier")</a>|
 | --------------- | --------------- | --------------- | --------------- |
 ---------------------------------------------------------------
 <img src="images/aeon_t4_banner_icon.png" width="500"> 
