@@ -20,7 +20,7 @@ That means the new Icon replace the new one.
 ## Deflector Shield
 |Icon| Description|
 |-------------|------------|
-|<img src="images/deflector.png" width="200">|This is basically the Personal Shield Ability from the Game itself. However instead to call it Personal Shield on Spaceships it has been renamed in Deflector Shield. Additionally the Personal Shield Icon has been replaced with a new one.|
+|<img src="images/deflector.png" width="200">|This is a new type of Shield, which generates a Shield Bubble arround the Spaceship. The Impact Effects are the same like the one's from the regular Personal Shield.|
 
 ## Planetary Bombardment
 |Icon| Description|
