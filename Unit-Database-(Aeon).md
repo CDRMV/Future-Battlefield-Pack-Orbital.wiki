@@ -658,7 +658,8 @@ Coming Soon
 ---------------------------------------------------------------
 
 # Stations
-## Spacestation
+<details>
+<summary> Spacestation </summary>
 
 <table>
   <tr><td>
@@ -702,7 +703,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASOS2002_icon.png" width="100">  | Spacestation | 
+| <img src="images/UASOS2002_icon.png" width="100">  | Tech 2 Spacestation | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2002 | 
 | Faction: | Aeon | 
@@ -725,11 +726,14 @@ Coming Soon
 
 </td></tr></table>
 
+</details>
+
 ---------------------------------------------------------------
 
 # Orbital Defenses
-## Platforms
-### Tech 1 Defense Platform
+
+<details>
+<summary> Platforms </summary>
 
 <table>
   <tr><td>
@@ -1030,10 +1034,14 @@ Coming Soon
 
 </td></tr></table>
 
+</details>
+
 ---------------------------------------------------------------
 
 # Orbital Engineers
-## Tech 1 Orbital Engineer
+
+<details>
+<summary> Tech 1 </summary>
 
 <table>
   <tr><td>
@@ -1090,7 +1098,10 @@ Build Categories:
 
 </td></tr></table>
 
-## Tech 2 Orbital Engineer
+</details>
+
+<details>
+<summary> Tech 2 </summary>
 
 <table>
   <tr><td>
@@ -1147,7 +1158,10 @@ Build Categories:
 
 </td></tr></table>
 
-## Tech 3 Orbital Engineer
+</details>
+
+<details>
+<summary> Tech 3 </summary>
 
 <table>
   <tr><td>
@@ -1204,6 +1218,8 @@ Build Categories:
 | Screenshots: | |
 
 </td></tr></table>
+
+</details
 
 ---------------------------------------------------------------
 
