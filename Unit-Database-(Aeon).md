@@ -113,11 +113,12 @@ Avaiable Orders for this Unit are:
 Comming Soon
 
 **Engineering**  
+Some build categories are only available after upgrade.
 Build Categories:
 
 * BUILDBYTIER1PLANETARYSPACESHIPYARD
-* BUILDBYTIER2PLANETARYSPACESHIPYARD (If Upgraded)
-* BUILDBYTIER3PLANETARYSPACESHIPYARD (If Upgraded)
+* BUILDBYTIER2PLANETARYSPACESHIPYARD 
+* BUILDBYTIER3PLANETARYSPACESHIPYARD 
 
 </td>
 <td> 
@@ -480,11 +481,12 @@ Avaiable Orders for this Unit are:
 Coming Soon
 
 **Engineering**  
+Some build categories are only available after upgrade.
 Build Categories:
 
 * BUILDBYTIER1LANDFACTORY
-* BUILDBYTIER2LANDFACTORY (If Upgraded)
-* BUILDBYTIER3LANDFACTORY (If Upgraded)
+* BUILDBYTIER2LANDFACTORY
+* BUILDBYTIER3LANDFACTORY 
 
 </td>
 <td> 
@@ -539,11 +541,19 @@ Avaiable Orders for this Unit are:
 Coming Soon
 
 **Engineering**  
+Some build categories are only available after upgrade.
 Build Categories:
 
 * BUILDBYTIER1ORBITALSPACESHIPYARD
-* BUILDBYTIER2ORBITALSPACESHIPYARD (If Upgraded)
-* BUILDBYTIER3ORBITALSPACESHIPYARD (If Upgraded)
+* BUILDBYTIER2ORBITALSPACESHIPYARD 
+* BUILDBYTIER3ORBITALSPACESHIPYARD 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 
 </td>
 <td> 
@@ -595,11 +605,19 @@ Avaiable Orders for this Unit are:
 Coming Soon
 
 **Engineering**  
+Some build categories are only available after upgrade.
 Build Categories:
 
 * BUILDBYTIER1ORBITALCAPITALSPACESHIPYARD
-* BUILDBYTIER2ORBITALCAPITALSPACESHIPYARD (If Upgraded)
-* BUILDBYTIER3ORBITALCAPITALSPACESHIPYARD (If Upgraded)
+* BUILDBYTIER2ORBITALCAPITALSPACESHIPYARD 
+* BUILDBYTIER3ORBITALCAPITALSPACESHIPYARD 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 
 </td>
 <td> 
@@ -655,12 +673,13 @@ Avaiable Orders for this Unit are:
 Coming Soon
 
 **Engineering**  
+Some build categories are only available after upgrade.
 Build Categories:
 
-* BUILDBYTIER1ORBITALSPACESHIPYARD (If Upgraded)
-* BUILTBYTIER1ORBITALHANGARBAY (If Upgraded)
-* BUILTBYTIER2ORBITALHANGARBAY (If Upgraded)
-* BUILTBYTIER2ORBITALTRADEPORT (If Upgraded)
+* BUILDBYTIER1ORBITALSPACESHIPYARD 
+* BUILTBYTIER1ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALTRADEPORT 
 
 **Weapons**
 Weapons are available after each Enhancement Upgrade 
@@ -1056,7 +1075,6 @@ Build Categories:
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | None |
-| Abilities: | Hyperspace Drive |
 | Weapons: | None |
 | Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
@@ -1115,7 +1133,6 @@ Build Categories:
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | None |
-| Abilities: | Hyperspace Drive |
 | Weapons: | None |
 | Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
@@ -1175,7 +1192,6 @@ Build Categories:
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | None |
-| Abilities: | Hyperspace Drive |
 | Weapons: | None |
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
@@ -1233,7 +1249,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | Light |
-| Abilities: |  |
 | Weapons: |  |
 | Description: | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
 | Screenshots: | |
@@ -1291,7 +1306,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | Light |
-| Abilities: |  |
 | Weapons: |  |
 | Description: | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.|
 | Screenshots: | |
@@ -1352,7 +1366,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | Light |
-| Abilities: | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
 | Weapons: |  |
 | Prebuild Unit| Random Tech 1 Land Unit | 
 | Description: | An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br>It is armed with some Anti Starfighter and Ground Attack Weapons.|
@@ -1412,7 +1425,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | Light |
-| Abilities: | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
 | Weapons: |  |
 | Prebuild Unit| None | 
 | Description | An modified Mysteria Dropshuttle.<br></br>This Unit is able to Drop an Ring Platform to the Planets Surface.|
@@ -1471,7 +1483,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | Light |
-| Abilities: | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
 | Weapons: |  |
 | Prebuild Unit| Random Tech 1 or 2 Land Unit | 
 | Description: | An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.|
@@ -1525,7 +1536,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | Light |
-| Abilities: | * Mobile Energy and Mass storage| 
 | Weapons: |  |
 | Description: | Coming Soon|
 | Screenshots: | |
@@ -1539,7 +1549,31 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Corvette. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Deflector Shield
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1566,7 +1600,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | |
-| Abilities: |* Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Description: | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
@@ -1578,7 +1611,37 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Frigate. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities** 
+* Deflector Shield 
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1605,9 +1668,9 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | |
-| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
+| Building Options: | * Starfighters <br></br>  * Starbombers |
 | Description: | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
 | Screenshots: | |
 
@@ -1617,7 +1680,38 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Destroyer. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1644,7 +1738,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | |
-| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters <br></br>  * Starbombers |
@@ -1657,7 +1750,38 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Cruiser. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1684,7 +1808,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | |
-| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters <br></br>  * Starbombers |
@@ -1697,7 +1820,32 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Interdictor. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Deflector Shield
+* Gravity Generator
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1724,7 +1872,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | |
-| Abilities: | * Gravity generator <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Description: | An special Spaceship.<br></br>It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. <br></br>It is armed with powerful Anti Spaceship Weapons and an improved Shield. |
@@ -1736,7 +1883,38 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle Carrier. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER2ORBITALDROPSHUTTLEHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
  
@@ -1763,7 +1941,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | |
-| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Dropshuttles |
@@ -1776,7 +1953,32 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Fleet Support. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Deflector Shield
+* Support Buffs 
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1803,7 +2005,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | |
-| Abilities: |* Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) * Buffs | 
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Description: | An medium Fleet Support Spaceship.<br></br>It is able to give some Boosts to nearby Spaceships, which can be effective in several Situations. |
@@ -1815,7 +2016,39 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Battleship. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALHANGARBAY 
+* BUILTBYTIER3ORBITALHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1842,7 +2075,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | |
-| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters <br></br>  * Starbombers |
@@ -1855,7 +2087,39 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle Carrier. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER2ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER3ORBITALDROPSHUTTLEHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1882,7 +2146,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | |
-| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Dropshuttles |
@@ -1899,7 +2162,44 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Experimental Dropshuttle Carrier. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Deroy Drop Capsule Facility 
+* Can Drop Deroy's
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALHANGARBAY 
+* BUILTBYTIER3ORBITALHANGARBAY 
+* BUILTBYTIER1ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER2ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER3ORBITALDROPSHUTTLEHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1926,7 +2226,6 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class: | |
-| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) * Deroy drop Capsule Facility | 
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters<br></br> * Starbombers<br></br> * Dropshuttles<br></br> * Deroy's (Drop Capsule) |
