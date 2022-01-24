@@ -91,9 +91,8 @@ Coming Soon
 ---------------------------------------------------------------
 # Planetary Yards
 <details>
-<summary> Avaiable Units </summary>
+<summary> Planetary Spaceship Yard </summary>
 
-## Planetary Spaceship Yard
 <table>
   <tr><td>
 This Structure is included in FBP Orbital. It is classified as a Planetary Spaceship Yard. The build description for this unit is:
@@ -153,9 +152,8 @@ Build Categories:
 ---------------------------------------------------------------
 
 # Planetary Defenses
-## Anti Spaceship Cannon's
 <details>
-<summary> Avaiable Units </summary>
+<summary> Anti Spaceship Cannon's </summary>
 ### Tech 1 L.A.S.C
 
 <table>
@@ -310,7 +308,8 @@ Coming Soon
 
 </details>
 
-## Anti Spaceship Support Cannon's
+<details>
+<summary> Anti Spaceship Support Cannon's </summary>
 ### Tech 1 L.A.S.S.C
 
 <table>
@@ -462,6 +461,8 @@ Coming Soon
 | Screenshots: | |
 
 </td></tr></table>
+
+</details>
 
 ---------------------------------------------------------------
 
