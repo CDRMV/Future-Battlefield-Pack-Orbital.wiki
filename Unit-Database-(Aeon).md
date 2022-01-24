@@ -89,15 +89,10 @@ Coming Soon
 ---------------------------------------------------------------
 # Unit Statistics
 ---------------------------------------------------------------
-<details>
-<summary> <h1> Planetary Yards </h1> </summary>
-
-|||
-|---|---|
-
-</details>
-
 # Planetary Yards
+<details>
+<summary> Avaiable Units </summary>
+
 ## Planetary Spaceship Yard
 <table>
   <tr><td>
@@ -152,6 +147,8 @@ Build Categories:
 | Screenshots: | |  
 
 </td></tr></table>
+
+</details>
 
 ---------------------------------------------------------------
 
