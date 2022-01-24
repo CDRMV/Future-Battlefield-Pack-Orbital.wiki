@@ -461,31 +461,94 @@ Coming Soon
 | <img src="images/UASP0100_icon.png" width="100">  | Tech 1 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0100 | 
-| Faction | Aeon | 
-| Techlevel | 1 |
-| Buildable by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
+| Faction: | Aeon | 
+| Techlevel: | 1 |
+| Buildable by |* Tech 1 Planetary Spaceship Yard <br></br> * Tech 1 Orbital Spaceship Yard <br></br> * Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Energy storage: ||
+| Mass storage: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | None |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class | None |
+| Buildable layers: ||
+| Abilities | Hyperspace Drive |
+| Weapons: | None |
+| Upgradeable: | No |
 | Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
-| Screenshots | |
+| Screenshots: | |
 
 ## Tech 2 Orbital Engineer
 | <img src="images/UASP0200_icon.png" width="100"> | Tech 2 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0200 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
-| Buildable by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Energy storage: ||
+| Mass storage: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | None |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class | None |
+| Buildable layers: ||
+| Abilities | Hyperspace Drive |
+| Weapons: | None |
+| Upgradeable: | No |
 | Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
-| Screenshots | |
+| Screenshots: | |
 
 ## Tech 3 Orbital Engineer
 | <img src="images/UASP0300_icon.png" width="100"> | Tech 3 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0300 | 
-| Faction | Aeon | 
-| Techlevel | 3 |
-| Buildable by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Faction: | Aeon | 
+| Techlevel: | 3 |
+| Buildable by |* Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Energy storage: ||
+| Mass storage: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | None |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class | None |
+| Buildable layers: ||
+| Abilities | Hyperspace Drive |
+| Weapons: | None |
+| Upgradeable: | No |
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
-| Screenshots | |
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
