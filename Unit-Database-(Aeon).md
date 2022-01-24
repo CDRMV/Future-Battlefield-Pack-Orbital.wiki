@@ -354,7 +354,7 @@ Coming Soon
 | Weapons | | 
 | Abilities | * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Description | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
-| Screenshots | <img src="images/T1cov.png" width="100"> |
+| Screenshots | |
 
 ## Tech 1 Frigate 
 | <img src="images/UASP0102_icon.png" width="100"> | Frigate (Spaceship) | 
@@ -371,6 +371,7 @@ Coming Soon
 | Abilities | * Hangar <br></br> * Sensors (Radar) <br></br>* Planetary Bombardment <br></br>* Hyperspace Jump (Teleport) | 
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
+| Screenshots | |
 
 ## Tech 2 Destroyer
 | <img src="images/UASP0201_icon.png" width="100"> | Destroyer | 
@@ -387,6 +388,7 @@ Coming Soon
 | Abilities | * Hangar <br></br> * Sensors (Radar) <br></br> * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
+| Screenshots | |
 
 ## Tech 2 Cruiser 
 | <img src="images/UASP0202_icon.png" width="100"> | Cruiser | 
@@ -403,6 +405,7 @@ Coming Soon
 | Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
+| Screenshots | |
 
 ## Tech 2 Interdictor 
 | <img src="images/UASP0203_icon.png" width="100"> | Interdictor | 
@@ -418,6 +421,7 @@ Coming Soon
 | Weapons | | 
 | Abilities | * Gravity Generator * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Description | An special Spaceship.<br></br>It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. <br></br>It is armed with powerful Anti Spaceship Weapons and an improved Shield. |
+| Screenshots | |
 
 ## Tech 2 Dropshuttle Carrier 
 | <img src="images/UASP0204_icon.png" width="100"> | Dropshuttle Carrier | 
@@ -434,6 +438,7 @@ Coming Soon
 | Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Building Options | * Dropshuttles |
 | Description | An medium Transport Spaceship.<br></br>It has an large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
+| Screenshots | |
 
 ## Tech 2 Fleet Support
 | <img src="images/UASP0205_icon.png" width="100"> | Fleet Support | 
@@ -449,6 +454,7 @@ Coming Soon
 | Weapons | | 
 | Abilities | * Sensors (Radar) <br></br> * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) <br></br> *Buff | 
 | Description | An medium Fleet Support Spaceship.<br></br>It is able to give some Boosts to nearby Spaceships, which can be effective in several Situations. |
+| Screenshots | |
 
 ## Tech 3 Battleship
 | <img src="images/UASP0302_icon.png" width="100"> | Battleship | 
