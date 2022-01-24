@@ -481,10 +481,8 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class | None |
-| Buildable layers: ||
 | Abilities | Hyperspace Drive |
 | Weapons: | None |
-| Upgradeable: | No |
 | Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
 
@@ -512,10 +510,8 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class | None |
-| Buildable layers: ||
 | Abilities | Hyperspace Drive |
 | Weapons: | None |
-| Upgradeable: | No |
 | Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
 
@@ -543,10 +539,8 @@ Coming Soon
 | Fuel: ||
 | Elevation: ||
 | Transport Class | None |
-| Buildable layers: ||
 | Abilities | Hyperspace Drive |
 | Weapons: | None |
-| Upgradeable: | No |
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
 
@@ -560,8 +554,27 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 1 |
 | Buildable by | * Frigate (Hangar) <br></br>  * Destroyer (Hangar) <br></br> * Battleship (Hangar) <br></br> * Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) <br></br> * Spacestation (Hangar) <br></br> * Hangar Defense | 
-| Description | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
-| Screenshots | |
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Energy storage: ||
+| Mass storage: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class | Light |
+| Abilities |  |
+| Weapons: |  |
+| Description: | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
@@ -573,8 +586,27 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 1 |
 | Buildable by | * Frigate (Hangar) <br></br>  * Destroyer (Hangar) <br></br> * Battleship (Hangar) <br></br> * Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) <br></br> * Spacestation (Hangar) <br></br> * Hangar Defense| 
-| Description | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.|
-| Screenshots | |
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Energy storage: ||
+| Mass storage: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class | Light |
+| Abilities |  |
+| Weapons: |  |
+| Description: | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.|
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
