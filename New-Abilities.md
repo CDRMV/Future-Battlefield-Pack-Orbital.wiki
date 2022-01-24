@@ -20,7 +20,7 @@ That means the new Icon replace the new one.
 ## Deflector Shield
 |Icon| Description|
 |-------------|------------|
-|<img src="images/deflector.png" width="200">|This is a new type of Shield, which generates a Shield Bubble arround the Spaceship. The Impact Effects are the same like the one's from the regular Personal Shield.|
+|<img src="images/deflector.png" width="200">|This is a new type of Shield, which generates a Shield Bubble arround the Spaceship. The Impact Effects are the same like the one's from the regular Personal Shield. The Peronal Shield Icon will be replaced by the new Deflector Shield Icon.|
 
 ## Planetary Bombardment
 |Icon| Description|
