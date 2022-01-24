@@ -20,7 +20,7 @@ That means the new Icon replace the new one.
 ## Deflector Shield
 |Icon| Description|
 |-------------|------------|
-|Coming Soon|This is basically the Personal Shield Ability from the Game itself. However instead to call it Personal Shield on Spaceships it has been renamed in Deflector Shield. Additionally the Personal Shield Icon has been replaced with a new one.|
+|<img src="images/deflector.png" width="200">|This is basically the Personal Shield Ability from the Game itself. However instead to call it Personal Shield on Spaceships it has been renamed in Deflector Shield. Additionally the Personal Shield Icon has been replaced with a new one.|
 
 ## Planetary Bombardment
 |Icon| Description|
@@ -30,7 +30,7 @@ That means the new Icon replace the new one.
 ## Launch Squadrons
 |Icon| Description|
 |-------------|------------|
-|Coming Soon|This is basically the Deploy Ability from the Game itself. However instead to call it Deploy on Spaceships it has been renamed in Launch Squadrons. Additionally the Deploy Icon has been replaced with a new one. |
+|<img src="images/launchsf.png" width="200">|This is basically the Deploy Ability from the Game itself. However instead to call it Deploy on Spaceships it has been renamed in Launch Squadrons. Additionally the Deploy Icon has been replaced with a new one. |
 
 ## Produce a Deroy
 |Icon| Description|
