@@ -90,7 +90,7 @@ Coming Soon
 # Unit Statistics
 ---------------------------------------------------------------
 <details>
-<summary> # Planetary Yards </summary>
+<summary> <h1> Planetary Yards </h1> </summary>
 
 |||
 |---|---|
