@@ -2165,8 +2165,6 @@ Coming Soon
 <details>
 <summary> Battleship </summary>
 
-## Tech 3 Battleship
-
 <table>
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Battleship. The build description for this unit is:
