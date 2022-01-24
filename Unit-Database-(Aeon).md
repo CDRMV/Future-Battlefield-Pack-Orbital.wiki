@@ -1664,7 +1664,7 @@ Coming Soon
 | Transport Class: | |
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
-| Screenshots: | |
+| Screenshots: |<img src="images/T1Cov.png" width="25"> |
 
 </td></tr></table>
 
