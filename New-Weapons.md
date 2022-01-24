@@ -6,12 +6,12 @@ Sorted for each Faction, Type and with additional Statistics.
 ### Oreloris Blaster Cannon
 |Picture|Purpose|Description|
 |-----|--------|--------|
-|<img src="images/waffe1.png" width="300">|* Anti Spaceship <br></br> * Planetary Bombarment|A Energy Blaster Weapon, which causes light to medium Damage to an enemy Spaceship. It is used on several Aeon Spaceships as its primary Weapons and it will be used for Planetary Bombarment too.|
+|<img src="images/Waffe1.png" width="300">|* Anti Spaceship <br></br> * Planetary Bombarment|A Energy Blaster Weapon, which causes light to medium Damage to an enemy Spaceship. It is used on several Aeon Spaceships as its primary Weapons and it will be used for Planetary Bombarment too.|
 
 ### Ayon Energy Blaster
 |Picture|Purpose|Description|
 |-----|-------|--------|
-|<img src="images/waffe2.png" width="300">|* Anti Spaceship <br></br> * Planetary Bombarment|A concentrated Energy Blaster Weapon, which causes alot of Damage to an enemy Spaceship. It is used on several Aeon Spaceships as its primary Weapons and and it will be used for Planetary Bombarment too.|
+|<img src="images/Waffe2.png" width="300">|* Anti Spaceship <br></br> * Planetary Bombarment|A concentrated Energy Blaster Weapon, which causes alot of Damage to an enemy Spaceship. It is used on several Aeon Spaceships as its primary Weapons and and it will be used for Planetary Bombarment too.|
 
 ### Hyana Energy Drone
 |Picture|Purpose|Description|
