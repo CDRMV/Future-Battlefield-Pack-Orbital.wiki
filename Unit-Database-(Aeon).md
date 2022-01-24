@@ -1316,7 +1316,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
     
-> Coming Soon
+> An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. After build this Unit has access to an attached random Prebuild Land Unit. It is armed with some Anti Starfighter and Ground Attack Weapons.
 
 **Abilities**  
 * Radar
@@ -1363,7 +1363,6 @@ Coming Soon
 | Transport Class: | Light |
 | Weapons: |  |
 | Prebuild Unit| Random Tech 1 Land Unit | 
-| Description: | An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br>It is armed with some Anti Starfighter and Ground Attack Weapons.|
 | Screenshots: | |
 
 </td></tr></table>
@@ -1374,7 +1373,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
     
-> Coming Soon
+> An modified Mysteria Dropshuttle. This Unit is able to Drop an Ring Platform to the Planets Surface.
 
 **Abilities**  
 * Radar
@@ -1422,7 +1421,6 @@ Coming Soon
 | Transport Class: | Light |
 | Weapons: |  |
 | Prebuild Unit| None | 
-| Description | An modified Mysteria Dropshuttle.<br></br>This Unit is able to Drop an Ring Platform to the Planets Surface.|
 | Screenshots | |
 
 </td></tr></table>
@@ -1433,7 +1431,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
     
-> Coming Soon
+> An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. After build this Unit has access to an attached random Prebuild Land Unit. It is armed with some Anti Starfighter and Ground Attack Weapons.
 
 **Abilities**  
 * Radar
@@ -1480,7 +1478,6 @@ Coming Soon
 | Transport Class: | Light |
 | Weapons: |  |
 | Prebuild Unit| Random Tech 1 or 2 Land Unit | 
-| Description: | An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.|
 | Screenshots: | |
 
 </td></tr></table>
@@ -1532,7 +1529,6 @@ Coming Soon
 | Elevation: ||
 | Transport Class: | Light |
 | Weapons: |  |
-| Description: | Coming Soon|
 | Screenshots: | |
 
 </td></tr></table>
@@ -1546,7 +1542,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Corvette. The build description for this unit is:
     
-> Coming Soon
+> An small Spaceship, which is designed for fast Attack and Scout Tasks.
 
 **Abilities**  
 * Deflector Shield
@@ -1597,7 +1593,6 @@ Coming Soon
 | Transport Class: | |
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
-| Description: | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
 | Screenshots: | |
 
 </td></tr></table>
@@ -1608,7 +1603,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Frigate. The build description for this unit is:
     
-> Coming Soon
+> An basic Spaceship, which comes with an integrated Hangar and a huge amount of Light Anti Spaceship Turrets.
 
 **Abilities** 
 * Deflector Shield 
@@ -1666,7 +1661,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters <br></br>  * Starbombers |
-| Description: | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
 | Screenshots: | |
 
 </td></tr></table>
@@ -1677,7 +1671,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Destroyer. The build description for this unit is:
     
-> Coming Soon
+> An medium Spaceship. It has an Hangar, powerful Anti Spaceship and Starfighter Weapons.
 
 **Abilities**  
 * Deflector Shield
@@ -1736,7 +1730,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters <br></br>  * Starbombers |
-| Description: | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
 | Screenshots: | |
 
 </td></tr></table>
@@ -1747,7 +1740,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Cruiser. The build description for this unit is:
     
-> Coming Soon
+> An medium Spaceship. It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons.
 
 **Abilities**  
 * Deflector Shield
@@ -1806,7 +1799,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters <br></br>  * Starbombers |
-| Description: | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
 | Screenshots: | |
 
 </td></tr></table>
@@ -1817,7 +1809,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Interdictor. The build description for this unit is:
     
-> Coming Soon
+> An special Spaceship. It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. It is armed with powerful Anti Spaceship Weapons and an improved Shield.
 
 **Abilities**  
 * Deflector Shield
@@ -1869,7 +1861,6 @@ Coming Soon
 | Transport Class: | |
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
-| Description: | An special Spaceship.<br></br>It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. <br></br>It is armed with powerful Anti Spaceship Weapons and an improved Shield. |
 | Screenshots: | |
 
 </td></tr></table>
@@ -1880,7 +1871,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle Carrier. The build description for this unit is:
     
-> Coming Soon
+> An medium Transport Spaceship. It has an large Hangar to produce and storage Dropshuttles. The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. However it is still enough to support an ongoing Invasion with Planetary Bombardment.
 
 **Abilities**  
 * Deflector Shield
@@ -1939,7 +1930,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Dropshuttles |
-| Description: | An medium Transport Spaceship.<br></br>It has an large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
 | Screenshots: | |
 
 </td></tr></table>
@@ -1950,7 +1940,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Fleet Support. The build description for this unit is:
     
-> Coming Soon
+> An medium Fleet Support Spaceship. It is able to give some Boosts to nearby Spaceships, which can be effective in several Situations.
 
 **Abilities**  
 * Deflector Shield
@@ -2002,7 +1992,6 @@ Coming Soon
 | Transport Class: | |
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
-| Description: | An medium Fleet Support Spaceship.<br></br>It is able to give some Boosts to nearby Spaceships, which can be effective in several Situations. |
 | Screenshots: | |
 
 </td></tr></table>
@@ -2013,7 +2002,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Battleship. The build description for this unit is:
     
-> Coming Soon
+> An heavy Space Battleship. It has access to an Hangar to produce and storage small Space Vessels like Starfighters. It is armed with powerful Anti Spaceship, Anti Starfighter and medium Planetary Bombardment Weapons.
 
 **Abilities**  
 * Deflector Shield
@@ -2073,7 +2062,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters <br></br>  * Starbombers |
-| Description: | An heavy Space Battleship. <br></br>It has access to an Hangar to produce and storage small Space Vessels like Starfighters. <br></br>It is armed with powerful Anti Spaceship, Anti Starfighter and medium Planetary Bombardment Weapons. |
 | Screenshots: | |
 
 </td></tr></table>
@@ -2084,7 +2072,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle Carrier. The build description for this unit is:
     
-> Coming Soon
+> An heavy Transport Spaceship. It has an larger Hangar to produce and storage Dropshuttles. The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. However it is still enough to support an ongoing Invasion with Planetary Bombardment.
 
 **Abilities**  
 * Deflector Shield
@@ -2144,7 +2132,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Dropshuttles |
-| Description | An heavy Transport Spaceship.<br></br>It has an larger Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
 | Screenshots: | |
 
 </td></tr></table>
@@ -2159,7 +2146,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Experimental Dropshuttle Carrier. The build description for this unit is:
     
-> Coming Soon
+> An very large Transport Spaceship. It has a large Hangar to produce and storage Dropshuttles. The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots. It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment.
 
 **Abilities**  
 * Deflector Shield
@@ -2224,7 +2211,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters<br></br> * Starbombers<br></br> * Dropshuttles<br></br> * Deroy's (Drop Capsule) |
-| Description: | An very large Transport Spaceship.<br></br>It has a large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br>Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots.<br></br>It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. <br></br>However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment |
 | Screenshots: | |
 
 </td></tr></table>
