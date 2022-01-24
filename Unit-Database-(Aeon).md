@@ -503,7 +503,7 @@ Build Categories:
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25">|
 | Build time: |<img src="images/clock.png" width="25">|
-| Build rate: ||
+| Build rate: |<img src="images/buildtime.png" width="25">|
 | Vision radius: ||
 | Water vision radius: ||
 | Motion type: ||
