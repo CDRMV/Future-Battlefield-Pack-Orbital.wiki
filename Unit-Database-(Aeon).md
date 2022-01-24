@@ -154,6 +154,13 @@ Coming Soon
 
 
 ### Tech 2 A.S.C
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UABAOC200_icon.png" width="100"> | Anti Spaceship Cannon (A.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC200 | 
@@ -173,7 +180,16 @@ Coming Soon
 | Upgradeable: | No |
 | Screenshots: | |
 
+</td></tr></table>
+
 ### Tech 3 H.A.S.C
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UABAOC300_icon.png" width="100"> | Heavy Anti Spaceship Cannon (H.A.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC300 | 
@@ -193,8 +209,17 @@ Coming Soon
 | Upgradeable: | No |
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Anti Spaceship Support Cannon's
 ### Tech 1 L.A.S.S.C
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UABAOSC100_icon.png" width="100"> | Light Anti Spaceship Support Cannon (L.A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC100 | 
@@ -214,7 +239,16 @@ Coming Soon
 | Upgradeable: | No |
 | Screenshots: | |
 
+</td></tr></table>
+
 ### Tech 2 A.S.S.C
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UABAOSC200_icon.png" width="100"> | Anti Spaceship Support Cannon (A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC200 | 
@@ -234,7 +268,16 @@ Coming Soon
 | Upgradeable: | No |
 | Screenshots: | |
 
+</td></tr></table>
+
 ### Tech 3 H.A.S.S.C
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UABAOSC300_icon.png" width="100"> | Heavy Anti Spaceship Support Cannon (H.A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC300 | 
@@ -254,10 +297,19 @@ Coming Soon
 | Upgradeable: | No |
 | Screenshots: | |
 
+</td></tr></table>
+
 ---------------------------------------------------------------
 
 # Dropable Structures
 ## Ring Platform
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
 | --------------- | --------------- | 
 | Unit ID's: | UABRT100, UABRT200, UABRT300 | 
@@ -279,10 +331,19 @@ Coming Soon
 | Special Feature: | Dropable and Buildable |
 | Screenshots: | |
 
+</td></tr></table>
+
 ---------------------------------------------------------------
 
 # Orbital Yards
 ## Orbital Spaceship Yard
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASOS1000_icon.png" width="100"> | Orbital Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1000, UASOS2000, UASOS3000 | 
@@ -304,7 +365,16 @@ Coming Soon
 | Special Feature: | Additonal Defenses |
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Orbital Capital Spaceship Yard
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASOS1001_icon.png" width="100">  | Orbital Capital Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1001, UASOS2001, UASOS3001 | 
@@ -326,10 +396,19 @@ Coming Soon
 | Special Feature: | Additonal Defenses |
 | Screenshots: | |
 
+</td></tr></table>
+
 ---------------------------------------------------------------
 
 # Stations
 ## Spacestation
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASOS2002_icon.png" width="100">  | Spacestation | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2002 | 
@@ -351,11 +430,20 @@ Coming Soon
 | Special Feature: | Enhancement Upgrades |
 | Screenshots: | |
 
+</td></tr></table>
+
 ---------------------------------------------------------------
 
 # Orbital Defenses
 ## Platforms
 ### Tech 1 Defense Platform
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASOS1003_icon.dds" width="100"> | Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS1003 | 
@@ -375,7 +463,16 @@ Coming Soon
 | Upgradeable: | No |
 | Screenshots: | |
 
+</td></tr></table>
+
 ### Tech 1 Anti Starfighter Defense Platform
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASOS1004_icon.dds" width="100"> | Anti Starfighter Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS1004 | 
@@ -395,7 +492,16 @@ Coming Soon
 | Upgradeable: | No |
 | Screenshots: | |
 
+</td></tr></table>
+
 ### Tech 2 Long Range Defense Platform
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASOS2003_icon.png" width="100"> | Long Range Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2003 | 
@@ -415,7 +521,16 @@ Coming Soon
 | Upgradeable: | No |
 | Screenshots: | |
 
+</td></tr></table>
+
 ### Tech 2 Anti Starfighter Defense Platform
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASOS2004_icon.png" width="100"> | Anti Starfighter Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2004 | 
@@ -435,7 +550,16 @@ Coming Soon
 | Upgradeable: | No |
 | Screenshots: | |
 
+</td></tr></table>
+
 ### Tech 2 Defense Platform
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASOS2005_icon.png" width="100"> | Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2005 | 
@@ -455,7 +579,16 @@ Coming Soon
 | Upgradeable: | No |
 | Screenshots: | |
 
+</td></tr></table>
+
 ### Tech 3 Multi Defense Platform
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASOS3003_icon.png" width="100"> | Multi Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS3003 | 
@@ -475,10 +608,19 @@ Coming Soon
 | Upgradeable: | No |
 | Screenshots: | |
 
+</td></tr></table>
+
 ---------------------------------------------------------------
 
 # Orbital Engineers
 ## Tech 1 Orbital Engineer
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0100_icon.png" width="100">  | Tech 1 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0100 | 
@@ -506,7 +648,16 @@ Coming Soon
 | Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Tech 2 Orbital Engineer
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0200_icon.png" width="100"> | Tech 2 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0200 | 
@@ -534,7 +685,16 @@ Coming Soon
 | Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Tech 3 Orbital Engineer
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0300_icon.png" width="100"> | Tech 3 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0300 | 
@@ -562,10 +722,19 @@ Coming Soon
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
 
+</td></tr></table>
+
 ---------------------------------------------------------------
 
 # Starfighters
 ## Tech 1 Basic Starfighter
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 Basic Starfighter | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF100 | 
@@ -590,10 +759,19 @@ Coming Soon
 | Description: | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
 | Screenshots: | |
 
+</td></tr></table>
+
 ---------------------------------------------------------------
 
 # Starbombers
 ## Tech 1 Basic Starbomber
+
+<table>
+  <tr><td>
+
+</td>
+<td> #
+
 | <img src="images/UAFSF101_icon.png" width="100">  | Tech 1 Basic Starbomber | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF101 | 
@@ -618,10 +796,19 @@ Coming Soon
 | Description: | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.|
 | Screenshots: | |
 
+</td></tr></table>
+
 ---------------------------------------------------------------
 
 # Dropshuttles
 ## Tech 2 Dropshuttle
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UAFSF203_icon.png" width="100">  | Tech 2 Dropshuttle | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF203 | 
@@ -647,7 +834,16 @@ Coming Soon
 | Description: | An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br>It is armed with some Anti Starfighter and Ground Attack Weapons.|
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Tech 2 Ring Platform Dropshuttle
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UAFSF204_icon.png" width="100">  | Tech 2 Ring Platform Dropshuttle | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF204 | 
@@ -674,7 +870,16 @@ Coming Soon
 | Description | An modified Mysteria Dropshuttle.<br></br>This Unit is able to Drop an Ring Platform to the Planets Surface.|
 | Screenshots | |
 
+</td></tr></table>
+
 ## Tech 3 Dropshuttle
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UAFSF303_icon.png" width="100">  | Tech 3 Dropshuttle | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF303 | 
@@ -700,9 +905,18 @@ Coming Soon
 | Description: | An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.|
 | Screenshots: | |
 
+</td></tr></table>
+
 ---------------------------------------------------------------
 
 # Civilian Spaceships
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASPT0200_icon.png" width="100">  | Freighter | 
 | --------------- | --------------- | 
 | Unit ID: | UASPT0200 | 
@@ -729,10 +943,19 @@ Coming Soon
 | Description: | Coming Soon|
 | Screenshots: | |
 
+</td></tr></table>
+
 ---------------------------------------------------------------
 
 # Spaceships
 ## Tech 1 Corvette 
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0101_icon.png" width="100"> | Corvette | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0101 | 
@@ -762,7 +985,16 @@ Coming Soon
 | Description: | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Tech 1 Frigate 
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0102_icon.png" width="100"> | Frigate (Spaceship) | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0102 | 
@@ -792,7 +1024,16 @@ Coming Soon
 | Description: | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Tech 2 Destroyer
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0201_icon.png" width="100"> | Destroyer | 
 | --------------- | --------------- |
 | Unit ID: | UASP0201 | 
@@ -823,7 +1064,16 @@ Coming Soon
 | Description: | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Tech 2 Cruiser 
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0202_icon.png" width="100"> | Cruiser | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0202 | 
@@ -854,7 +1104,16 @@ Coming Soon
 | Description: | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Tech 2 Interdictor 
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0203_icon.png" width="100"> | Interdictor | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0203 | 
@@ -884,7 +1143,16 @@ Coming Soon
 | Description: | An special Spaceship.<br></br>It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. <br></br>It is armed with powerful Anti Spaceship Weapons and an improved Shield. |
 | Screenshots: | |
 
-## Tech 2 Dropshuttle Carrier 
+</td></tr></table>
+
+## Tech 2 Dropshuttle Carrier
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+ 
 | <img src="images/UASP0204_icon.png" width="100"> | Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0204 | 
@@ -915,7 +1183,16 @@ Coming Soon
 | Description: | An medium Transport Spaceship.<br></br>It has an large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Tech 2 Fleet Support
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0205_icon.png" width="100"> | Fleet Support | 
 | --------------- | --------------- |
 | Unit ID: | UASP0205 | 
@@ -945,7 +1222,16 @@ Coming Soon
 | Description: | An medium Fleet Support Spaceship.<br></br>It is able to give some Boosts to nearby Spaceships, which can be effective in several Situations. |
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Tech 3 Battleship
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0302_icon.png" width="100"> | Battleship | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0302 | 
@@ -976,7 +1262,16 @@ Coming Soon
 | Description: | An heavy Space Battleship. <br></br>It has access to an Hangar to produce and storage small Space Vessels like Starfighters. <br></br>It is armed with powerful Anti Spaceship, Anti Starfighter and medium Planetary Bombardment Weapons. |
 | Screenshots: | |
 
+</td></tr></table>
+
 ## Tech 3 Dropshuttle Carrier 
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0304_icon.png" width="100"> | Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0304 | 
@@ -1007,11 +1302,20 @@ Coming Soon
 | Description | An heavy Transport Spaceship.<br></br>It has an larger Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
 | Screenshots: | |
 
+</td></tr></table>
+
 ---------------------------------------------------------------
 
 # Experimental
 ## Spaceships
 ### Dropshuttle Carrier 
+
+<table>
+  <tr><td>
+
+</td>
+<td> 
+
 | <img src="images/UASP0404_icon.png" width="100"> | Experimental Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0404 | 
@@ -1041,6 +1345,8 @@ Coming Soon
 | Building Options: | * Starfighters<br></br> * Starbombers<br></br> * Dropshuttles<br></br> * Deroy's (Drop Capsule) |
 | Description: | An very large Transport Spaceship.<br></br>It has a large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br>Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots.<br></br>It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. <br></br>However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment |
 | Screenshots: | |
+
+</td></tr></table>
 
 ---------------------------------------------------------------
 
