@@ -98,7 +98,7 @@ This Structure is included in FBP Orbital. It is classified as a Planetary Space
 > Comming Soon
 
 **Adjacency**  
-Coming Soon
+This Unit uses the Category SIZE16 for adjacency effects from other Units. If necessary, it can be surrounded by 16 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -455,6 +455,28 @@ Coming Soon
 
 <table>
   <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Ring Platform. The build description for this unit is:
+    
+> Comming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buffs
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILDBYTIER1LANDFACTORY
+* BUILDBYTIER2LANDFACTORY (If Upgraded)
+* BUILDBYTIER3LANDFACTORY (If Upgraded)
 
 </td>
 <td> 
@@ -489,6 +511,28 @@ Coming Soon
 
 <table>
   <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Orbital Spaceship Yard. The build description for this unit is:
+    
+> Comming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Comming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILDBYTIER1ORBITALSPACESHIPYARD
+* BUILDBYTIER2ORBITALSPACESHIPYARD (If Upgraded)
+* BUILDBYTIER3ORBITALSPACESHIPYARD (If Upgraded)
 
 </td>
 <td> 
@@ -520,6 +564,28 @@ Coming Soon
 
 <table>
   <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Orbital CAPITAL Spaceship Yard. The build description for this unit is:
+    
+> Comming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Comming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILDBYTIER1ORBITALCAPITALSPACESHIPYARD
+* BUILDBYTIER2ORBITALCAPITALSPACESHIPYARD (If Upgraded)
+* BUILDBYTIER3ORBITALCAPITALSPACESHIPYARD (If Upgraded)
 
 </td>
 <td> 
