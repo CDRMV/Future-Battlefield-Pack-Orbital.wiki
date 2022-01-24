@@ -125,9 +125,9 @@ Coming Soon
 | Buildable by |* Tech 1 Land Engineer <br></br> * Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: ||
 | Motion type: ||
@@ -146,9 +146,9 @@ Coming Soon
 | Buildable by |* Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: ||
 | Motion type: ||
@@ -166,9 +166,9 @@ Coming Soon
 | Buildable by |* Tech 3 Land Engineer|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: ||
 | Motion type: ||
@@ -187,9 +187,9 @@ Coming Soon
 | Buildable by |* Tech 1 Land Engineer <br></br> * Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: ||
 | Motion type: ||
@@ -207,9 +207,9 @@ Coming Soon
 | Buildable by |* Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: ||
 | Motion type: ||
@@ -227,9 +227,9 @@ Coming Soon
 | Buildable by |* Tech 3 Land Engineer|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: ||
 | Motion type: ||
@@ -250,9 +250,9 @@ Coming Soon
 | Buildable by |* Experimental Dropshuttle Carrier (Drop Capsule) <br></br> * Tech 3 Land Engineer (Only Tech 1)|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Water vision radius: ||
@@ -275,9 +275,9 @@ Coming Soon
 | Buildable by |* Tech 1 Orbital Engineer (Only Tech 1)|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Water vision radius: | None |
@@ -297,9 +297,9 @@ Coming Soon
 | Buildable by |* Tech 1 Orbital Engineer (Only Tech 1)|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Water vision radius: | None |
@@ -322,9 +322,9 @@ Coming Soon
 | Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Water vision radius: | None |
@@ -348,9 +348,9 @@ Coming Soon
 | Buildable by |* Tech 1 Orbital Engineer <br></br> * Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: | None |
 | Motion type: ||
@@ -368,9 +368,9 @@ Coming Soon
 | Buildable by |* Tech 1 Orbital Engineer <br></br> * Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: | None |
 | Motion type: ||
@@ -388,9 +388,9 @@ Coming Soon
 | Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: | None |
 | Motion type: ||
@@ -408,9 +408,9 @@ Coming Soon
 | Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: | None |
 | Motion type: ||
@@ -428,9 +428,9 @@ Coming Soon
 | Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: | None |
 | Motion type: ||
@@ -448,9 +448,9 @@ Coming Soon
 | Buildable by | * Tech 3 Orbital Engineer |
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Vision radius: ||
 | Water vision radius: | None |
 | Motion type: ||
@@ -471,13 +471,13 @@ Coming Soon
 | Buildable by |* Tech 1 Planetary Spaceship Yard <br></br> * Tech 1 Orbital Spaceship Yard <br></br> * Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
-| Energy storage: ||
-| Mass storage: ||
+| Energy storage: |<img src="images/energy_icon.png" width="25">|
+| Mass storage: |<img src="images/mass_icon.png" width="25">|
 | Vision radius: ||
 | Radar radius: | None |
 | Motion type: ||
@@ -499,13 +499,13 @@ Coming Soon
 | Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
-| Energy storage: ||
-| Mass storage: ||
+| Energy storage: |<img src="images/energy_icon.png" width="25">|
+| Mass storage: |<img src="images/mass_icon.png" width="25">|
 | Vision radius: ||
 | Radar radius: | None |
 | Motion type: ||
@@ -527,13 +527,13 @@ Coming Soon
 | Buildable by |* Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
-| Energy storage: ||
-| Mass storage: ||
+| Energy storage: |<img src="images/energy_icon.png" width="25">|
+| Mass storage: |<img src="images/mass_icon.png" width="25">|
 | Vision radius: ||
 | Radar radius: | None |
 | Motion type: ||
@@ -558,10 +558,9 @@ Coming Soon
 | Buildable by | * Frigate (Hangar) <br></br>  * Destroyer (Hangar) <br></br> * Battleship (Hangar) <br></br> * Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) <br></br> * Spacestation (Hangar) <br></br> * Hangar Defense | 
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -587,10 +586,9 @@ Coming Soon
 | Buildable by | * Frigate (Hangar) <br></br>  * Destroyer (Hangar) <br></br> * Battleship (Hangar) <br></br> * Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) <br></br> * Spacestation (Hangar) <br></br> * Hangar Defense| 
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -616,10 +614,9 @@ Coming Soon
 | Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -643,10 +640,10 @@ Coming Soon
 | Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar)| 
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -670,10 +667,9 @@ Coming Soon
 | Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -699,13 +695,12 @@ Coming Soon
 | Buildable by | * Tech 2 Spacestation (Tradeport) | 
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Build rate: ||
-| Energy storage: ||
-| Mass storage: ||
+| Energy storage: |<img src="images/energy_icon.png" width="25">|
+| Mass storage: |<img src="images/mass_icon.png" width="25">|
 | Vision radius: ||
 | Radar radius: | |
 | Motion type: ||
@@ -733,10 +728,10 @@ Coming Soon
 | Buildable by |* Tech 1 Planetary Spaceship Yard <br></br> * Tech 1 Orbital Spaceship Yard <br></br> * Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -763,10 +758,10 @@ Coming Soon
 | Buildable by |* Tech 1 Planetary Spaceship Yard <br></br> * Tech 1 Orbital Spaceship Yard <br></br> * Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -793,10 +788,10 @@ Coming Soon
 | Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -824,10 +819,10 @@ Coming Soon
 | Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -855,10 +850,10 @@ Coming Soon
 | Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -885,10 +880,10 @@ Coming Soon
 | Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -916,10 +911,10 @@ Coming Soon
 | Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -946,10 +941,10 @@ Coming Soon
 | Buildable by | * Tech 3 Orbital Capital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -977,10 +972,10 @@ Coming Soon
 | Buildable by | * Tech 3 Orbital Capital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
@@ -1012,10 +1007,10 @@ Coming Soon
 | Buildable by | * Tech 3 Orbital Capital Spaceship Yard|
 | Health: ||
 | Armour: ||
-| Energy cost: ||
-| Mass cost: ||
-| Build time: ||
-| Maintenance cost: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
