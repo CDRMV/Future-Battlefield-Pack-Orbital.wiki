@@ -103,6 +103,7 @@ Coming Soon
 | Energy cost: ||
 | Mass cost: ||
 | Build time: ||
+| Build rate: ||
 | Vision radius: ||
 | Water vision radius: ||
 | Motion type: ||
@@ -252,6 +253,7 @@ Coming Soon
 | Energy cost: ||
 | Mass cost: ||
 | Build time: ||
+| Build rate: ||
 | Vision radius: ||
 | Water vision radius: ||
 | Motion type: ||
@@ -276,6 +278,7 @@ Coming Soon
 | Energy cost: ||
 | Mass cost: ||
 | Build time: ||
+| Build rate: ||
 | Vision radius: ||
 | Water vision radius: | None |
 | Motion type: ||
@@ -297,6 +300,7 @@ Coming Soon
 | Energy cost: ||
 | Mass cost: ||
 | Build time: ||
+| Build rate: ||
 | Vision radius: ||
 | Water vision radius: | None |
 | Motion type: ||
@@ -321,6 +325,7 @@ Coming Soon
 | Energy cost: ||
 | Mass cost: ||
 | Build time: ||
+| Build rate: ||
 | Vision radius: ||
 | Water vision radius: | None |
 | Motion type: ||
