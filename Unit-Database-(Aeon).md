@@ -1561,8 +1561,11 @@ Avaiable Orders for this Unit are:
 Coming Soon
 
 **Weapons**
+<details>
+<summary>Test</summary>
 |||
 |---|---|
+</details>
 
 **Veteran levels**
 Coming Soon
