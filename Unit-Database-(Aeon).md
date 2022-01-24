@@ -474,7 +474,6 @@ Coming Soon
 | Energy storage: ||
 | Mass storage: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | None |
 | Motion type: ||
 | Movement speed: ||
@@ -503,7 +502,6 @@ Coming Soon
 | Energy storage: ||
 | Mass storage: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | None |
 | Motion type: ||
 | Movement speed: ||
@@ -532,7 +530,6 @@ Coming Soon
 | Energy storage: ||
 | Mass storage: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | None |
 | Motion type: ||
 | Movement speed: ||
@@ -562,7 +559,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -592,7 +588,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -622,7 +617,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -650,7 +644,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -678,7 +671,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -710,7 +702,6 @@ Coming Soon
 | Energy storage: ||
 | Mass storage: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -743,7 +734,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -774,7 +764,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -805,7 +794,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -837,7 +825,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -869,7 +856,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -900,7 +886,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -932,7 +917,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -963,7 +947,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -995,7 +978,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
@@ -1031,7 +1013,6 @@ Coming Soon
 | Maintenance cost: ||
 | Build rate: ||
 | Vision radius: ||
-| Water vision radius: | None |
 | Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
