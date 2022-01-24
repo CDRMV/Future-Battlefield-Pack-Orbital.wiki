@@ -733,7 +733,7 @@ Coming Soon
 # Orbital Defenses
 
 <details>
-<summary> Platforms </summary>
+<summary> Tech 1 </summary>
 
 <table>
   <tr><td>
@@ -834,7 +834,10 @@ Coming Soon
 
 </td></tr></table>
 
-### Tech 2 Long Range Defense Platform
+</details>
+
+<details>
+<summary> Tech 2 </summary>
 
 <table>
   <tr><td>
@@ -884,8 +887,6 @@ Coming Soon
 
 </td></tr></table>
 
-### Tech 2 Anti Starfighter Defense Platform
-
 <table>
   <tr><td>
 This Structure is included in FBP Orbital. It is classified as a Orbital Anti Starfighter Defense Platform. The build description for this unit is:
@@ -934,8 +935,6 @@ Coming Soon
 
 </td></tr></table>
 
-### Tech 2 Defense Platform
-
 <table>
   <tr><td>
 This Structure is included in FBP Orbital. It is classified as a Orbital Defense Platform. The build description for this unit is:
@@ -983,6 +982,9 @@ Coming Soon
 | Screenshots: | |
 
 </td></tr></table>
+
+<details>
+<summary> Tech 3 </summary>
 
 ### Tech 3 Multi Defense Platform
 
@@ -1224,7 +1226,9 @@ Build Categories:
 ---------------------------------------------------------------
 
 # Starfighters
-## Tech 1 Basic Starfighter
+
+<details>
+<summary> Tech 1 </summary>
 
 <table>
   <tr><td>
@@ -1277,10 +1281,22 @@ Coming Soon
 
 </td></tr></table>
 
+</details>
+
+<details>
+<summary> Tech 2 </summary>
+</details>
+
+<details>
+<summary> Tech 3 </summary>
+</details>
+
 ---------------------------------------------------------------
 
 # Starbombers
-## Tech 1 Basic Starbomber
+
+<details>
+<summary> Tech 1 </summary>
 
 <table>
   <tr><td>
@@ -1333,10 +1349,26 @@ Coming Soon
 
 </td></tr></table>
 
+</details>
+
+<details>
+<summary> Tech 2 </summary>
+</details>
+
+<details>
+<summary> Tech 3 </summary>
+</details>
+
 ---------------------------------------------------------------
 
 # Dropshuttles
-## Tech 2 Dropshuttle
+
+<details>
+<summary> Tech 1 </summary>
+</details>
+
+<details>
+<summary> Tech 2 </summary>
 
 <table>
   <tr><td>
@@ -1392,8 +1424,6 @@ Coming Soon
 | Screenshots: | |
 
 </td></tr></table>
-
-## Tech 2 Ring Platform Dropshuttle
 
 <table>
   <tr><td>
@@ -1451,7 +1481,10 @@ Coming Soon
 
 </td></tr></table>
 
-## Tech 3 Dropshuttle
+</details>
+
+<details>
+<summary> Tech 3 </summary>
 
 <table>
   <tr><td>
@@ -1508,9 +1541,14 @@ Coming Soon
 
 </td></tr></table>
 
+</details>
+
 ---------------------------------------------------------------
 
 # Civilian Spaceships
+
+<details>
+<summary> Freighter </summary>
 
 <table>
   <tr><td>
@@ -1559,10 +1597,14 @@ Coming Soon
 
 </td></tr></table>
 
+</details>
+
 ---------------------------------------------------------------
 
 # Spaceships
-## Tech 1 Corvette 
+
+<details>
+<summary> Corvette </summary>
 
 <table>
   <tr><td>
@@ -1629,7 +1671,10 @@ Coming Soon
 
 </td></tr></table>
 
-## Tech 1 Frigate 
+</details>
+
+<details>
+<summary> Frigate </summary>
 
 <table>
   <tr><td>
@@ -1698,7 +1743,10 @@ Coming Soon
 
 </td></tr></table>
 
-## Tech 2 Destroyer
+</details>
+
+<details>
+<summary> Destroyer </summary>
 
 <table>
   <tr><td>
@@ -1768,7 +1816,10 @@ Coming Soon
 
 </td></tr></table>
 
-## Tech 2 Cruiser 
+</details>
+
+<details>
+<summary> Cruiser </summary>
 
 <table>
   <tr><td>
@@ -1838,7 +1889,10 @@ Coming Soon
 
 </td></tr></table>
 
-## Tech 2 Interdictor 
+</details>
+
+<details>
+<summary> Interdictor </summary>
 
 <table>
   <tr><td>
@@ -1901,7 +1955,10 @@ Coming Soon
 
 </td></tr></table>
 
-## Tech 2 Dropshuttle Carrier
+</details>
+
+<details>
+<summary> Dropshuttle Carrier </summary>
 
 <table>
   <tr><td>
@@ -1970,6 +2027,77 @@ Coming Soon
 | Screenshots: | |
 
 </td></tr></table>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle Carrier. The build description for this unit is:
+    
+> An heavy Transport Spaceship. It has an larger Hangar to produce and storage Dropshuttles. The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. However it is still enough to support an ongoing Invasion with Planetary Bombardment.
+
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+|||||||
+|---|---|---|---|---|---|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/launchsf.png" width="50" title="Launch Squadrons"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>||||
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER2ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER3ORBITALDROPSHUTTLEHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
+| <img src="images/UASP0304_icon.png" width="100"> | Dropshuttle Carrier | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0304 | 
+| Faction | Aeon | 
+| Techlevel | 3 |
+| Name: | | 
+| Class: | Dropshuttle Carrier | 
+| Role: | * Drop Vehicle Carrier <br></br> * Planetary Bombardment| 
+| Buildable by | * Tech 3 Orbital Capital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Dropshuttles |
+| Screenshots: | |
+
+</td></tr></table>
+
+</details>
 
 ## Tech 2 Fleet Support
 
@@ -2107,74 +2235,6 @@ Coming Soon
 
 ## Tech 3 Dropshuttle Carrier 
 
-<table>
-  <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle Carrier. The build description for this unit is:
-    
-> An heavy Transport Spaceship. It has an larger Hangar to produce and storage Dropshuttles. The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. However it is still enough to support an ongoing Invasion with Planetary Bombardment.
-
-**Abilities**  
-* Deflector Shield
-* Carrier
-* Radar
-* Planetary Bombardment
-* Hyperspace Drive
-
-**Order capabilities**  
-Avaiable Orders for this Unit are:
-
-|||||||
-|---|---|---|---|---|---|
-|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/launchsf.png" width="50" title="Launch Squadrons"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>||||
-
-**Construction**  
-Coming Soon
-
-**Engineering**  
-Build Categories:
-
-* BUILTBYTIER1ORBITALDROPSHUTTLEHANGARBAY 
-* BUILTBYTIER2ORBITALDROPSHUTTLEHANGARBAY 
-* BUILTBYTIER3ORBITALDROPSHUTTLEHANGARBAY 
-
-**Weapons**
-|||
-|---|---|
-
-**Veteran levels**
-Coming Soon
-</td>
-<td> 
-
-| <img src="images/UASP0304_icon.png" width="100"> | Dropshuttle Carrier | 
-| --------------- | --------------- | 
-| Unit ID: | UASP0304 | 
-| Faction | Aeon | 
-| Techlevel | 3 |
-| Name: | | 
-| Class: | Dropshuttle Carrier | 
-| Role: | * Drop Vehicle Carrier <br></br> * Planetary Bombardment| 
-| Buildable by | * Tech 3 Orbital Capital Spaceship Yard|
-| Health: ||
-| Armour: ||
-| Energy cost: |<img src="images/energy_icon.png" width="25">|
-| Mass cost: |<img src="images/mass_icon.png" width="25">|
-| Build time: |<img src="images/clock.png" width="25">|
-| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
-| Build rate: ||
-| Vision radius: ||
-| Radar radius: | |
-| Motion type: ||
-| Movement speed: ||
-| Fuel: ||
-| Elevation: ||
-| Transport Class: | |
-| Defense Systems: | Deflector Shield | 
-| Weapons: | | 
-| Building Options: | * Dropshuttles |
-| Screenshots: | |
-
-</td></tr></table>
 
 ---------------------------------------------------------------
 
