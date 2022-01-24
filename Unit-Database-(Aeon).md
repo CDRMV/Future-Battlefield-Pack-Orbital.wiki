@@ -90,10 +90,10 @@ Coming Soon
 # Unit Statistics
 ---------------------------------------------------------------
 # Planetary Yards
+## Planetary Spaceship Yard
 <table>
-  <tr><th>## Planetary Spaceship Yard </th><th></th></tr>
   <tr><td>
-
+This Structure is included in FBP Orbital. It is classified as a tech 1 light gunship unit. The build description for this unit is:
 </td>
 <td> 
  
