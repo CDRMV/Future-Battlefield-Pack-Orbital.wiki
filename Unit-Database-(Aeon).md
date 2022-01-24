@@ -561,8 +561,6 @@ Coming Soon
 | Build time: ||
 | Maintenance cost: ||
 | Build rate: ||
-| Energy storage: ||
-| Mass storage: ||
 | Vision radius: ||
 | Water vision radius: | None |
 | Radar radius: | |
@@ -593,8 +591,6 @@ Coming Soon
 | Build time: ||
 | Maintenance cost: ||
 | Build rate: ||
-| Energy storage: ||
-| Mass storage: ||
 | Vision radius: ||
 | Water vision radius: | None |
 | Radar radius: | |
@@ -625,8 +621,6 @@ Coming Soon
 | Build time: ||
 | Maintenance cost: ||
 | Build rate: ||
-| Energy storage: ||
-| Mass storage: ||
 | Vision radius: ||
 | Water vision radius: | None |
 | Radar radius: | |
@@ -655,8 +649,6 @@ Coming Soon
 | Build time: ||
 | Maintenance cost: ||
 | Build rate: ||
-| Energy storage: ||
-| Mass storage: ||
 | Vision radius: ||
 | Water vision radius: | None |
 | Radar radius: | |
@@ -685,8 +677,6 @@ Coming Soon
 | Build time: ||
 | Maintenance cost: ||
 | Build rate: ||
-| Energy storage: ||
-| Mass storage: ||
 | Vision radius: ||
 | Water vision radius: | None |
 | Radar radius: | |
@@ -741,15 +731,30 @@ Coming Soon
 | Unit ID: | UASP0101 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard  | 
-| Name | | 
-| Class | Corvette | 
-| Role | Scout | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Description | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
-| Screenshots | |
+| Name: | | 
+| Class: | Corvette | 
+| Role: | Scout | 
+| Buildable by |* Tech 1 Planetary Spaceship Yard <br></br> * Tech 1 Orbital Spaceship Yard <br></br> * Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Abilities: |* Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Description: | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
+| Screenshots: | |
 
 ## Tech 1 Frigate 
 | <img src="images/UASP0102_icon.png" width="100"> | Frigate (Spaceship) | 
@@ -757,16 +762,30 @@ Coming Soon
 | Unit ID: | UASP0102 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard  | 
-| Name | | 
-| Class | Frigate | 
-| Role | Support | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar) <br></br>* Planetary Bombardment <br></br>* Hyperspace Jump (Teleport) | 
-| Building Options | * Starfighters <br></br>  * Starbombers |
-| Description | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
-| Screenshots | |
+| Name: | | 
+| Class: | Frigate | 
+| Role: | *Escort <br></br> *Support | 
+| Buildable by |* Tech 1 Planetary Spaceship Yard <br></br> * Tech 1 Orbital Spaceship Yard <br></br> * Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Description: | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
+| Screenshots: | |
 
 ## Tech 2 Destroyer
 | <img src="images/UASP0201_icon.png" width="100"> | Destroyer | 
@@ -774,16 +793,31 @@ Coming Soon
 | Unit ID: | UASP0201 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard  | 
-| Name | | 
-| Class | Destroyer | 
-| Role | * Escort <br></br>  * Assault | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar) <br></br> * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | * Starfighters <br></br>  * Starbombers |
-| Description | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
-| Screenshots | |
+| Name: | | 
+| Class: | Destroyer | 
+| Role: | *Escort <br></br> *Assault | 
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Starfighters <br></br>  * Starbombers |
+| Description: | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
+| Screenshots: | |
 
 ## Tech 2 Cruiser 
 | <img src="images/UASP0202_icon.png" width="100"> | Cruiser | 
@@ -791,16 +825,31 @@ Coming Soon
 | Unit ID: | UASP0202 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Buildable by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
-| Name | | 
-| Class | Cruiser | 
-| Role | * Escort <br></br> * Assault <br></br> * Long Distance Fire Support | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | * Starfighters <br></br>  * Starbombers |
-| Description | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
-| Screenshots | |
+| Name: | | 
+| Class: | Cruiser | 
+| Role: | *Escort <br></br> *Assault <br></br> * Long Distance Fire Support| 
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Starfighters <br></br>  * Starbombers |
+| Description: | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
+| Screenshots: | |
 
 ## Tech 2 Interdictor 
 | <img src="images/UASP0203_icon.png" width="100"> | Interdictor | 
@@ -808,15 +857,30 @@ Coming Soon
 | Unit ID: | UASP0203 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard  | 
-| Name | | 
-| Class | Interdictor | 
-| Role | * Escort <br></br> * Support <br></br> * Ambush | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Gravity Generator * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Description | An special Spaceship.<br></br>It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. <br></br>It is armed with powerful Anti Spaceship Weapons and an improved Shield. |
-| Screenshots | |
+| Name: | | 
+| Class: | Interdictor | 
+| Role: | *Escort <br></br> *Support <br></br> * Ambush| 
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Abilities: | * Gravity generator <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Description: | An special Spaceship.<br></br>It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. <br></br>It is armed with powerful Anti Spaceship Weapons and an improved Shield. |
+| Screenshots: | |
 
 ## Tech 2 Dropshuttle Carrier 
 | <img src="images/UASP0204_icon.png" width="100"> | Dropshuttle Carrier | 
@@ -824,16 +888,31 @@ Coming Soon
 | Unit ID: | UASP0204 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard  | 
-| Name | | 
-| Class | Dropshuttle Carrier | 
-| Role | * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | * Dropshuttles |
-| Description | An medium Transport Spaceship.<br></br>It has an large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
-| Screenshots | |
+| Name: | | 
+| Class: | Dropshuttle Carrier | 
+| Role: | * Drop Vehicle Carrier <br></br> * Planetary Bombardment| 
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Dropshuttles |
+| Description: | An medium Transport Spaceship.<br></br>It has an large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
+| Screenshots: | |
 
 ## Tech 2 Fleet Support
 | <img src="images/UASP0205_icon.png" width="100"> | Fleet Support | 
@@ -841,15 +920,30 @@ Coming Soon
 | Unit ID: | UASP0205 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard | 
-| Name | | 
-| Class | Military Freighter | 
-| Role | * Escort <br></br>  * Support | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Sensors (Radar) <br></br> * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) <br></br> *Buff | 
-| Description | An medium Fleet Support Spaceship.<br></br>It is able to give some Boosts to nearby Spaceships, which can be effective in several Situations. |
-| Screenshots | |
+| Name: | | 
+| Class: | Military Freighter | 
+| Role: | *Escort <br></br> * Support | 
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Abilities: |* Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) * Buffs | 
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Description: | An medium Fleet Support Spaceship.<br></br>It is able to give some Boosts to nearby Spaceships, which can be effective in several Situations. |
+| Screenshots: | |
 
 ## Tech 3 Battleship
 | <img src="images/UASP0302_icon.png" width="100"> | Battleship | 
@@ -857,16 +951,31 @@ Coming Soon
 | Unit ID: | UASP0302 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Buildable by | Orbital Capital Spaceship Yard | 
-| Name | | 
-| Class | Battleship | 
-| Role |  * Assault <br></br> * Long Distance Fire Support <br></br> * Planetary Bombardment| 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | * Starfighters <br></br>  * Starbombers |
-| Description | An heavy Space Battleship. <br></br>It has access to an Hangar to produce and storage small Space Vessels like Starfighters. <br></br>It is armed with powerful Anti Spaceship, Anti Starfighter and medium Planetary Bombardment Weapons. |
-| Screenshots | |
+| Name: | | 
+| Class: | Battleship | 
+| Role: | * Assault <br></br> * Planetary Bombardment <br></br> * Long Distance Fire Support| 
+| Buildable by | * Tech 3 Orbital Capital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Starfighters <br></br>  * Starbombers |
+| Description: | An heavy Space Battleship. <br></br>It has access to an Hangar to produce and storage small Space Vessels like Starfighters. <br></br>It is armed with powerful Anti Spaceship, Anti Starfighter and medium Planetary Bombardment Weapons. |
+| Screenshots: | |
 
 ## Tech 3 Dropshuttle Carrier 
 | <img src="images/UASP0304_icon.png" width="100"> | Dropshuttle Carrier | 
@@ -874,16 +983,31 @@ Coming Soon
 | Unit ID: | UASP0304 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Buildable by | Orbital Capital Spaceship Yard | 
-| Name | | 
-| Class | Dropshuttle Carrier | 
-| Role | * Assault <br></br> * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | * Dropshuttles |
+| Name: | | 
+| Class: | Dropshuttle Carrier | 
+| Role: | * Drop Vehicle Carrier <br></br> * Planetary Bombardment| 
+| Buildable by | * Tech 3 Orbital Capital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Dropshuttles |
 | Description | An heavy Transport Spaceship.<br></br>It has an larger Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
-| Screenshots | |
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
@@ -895,16 +1019,31 @@ Coming Soon
 | Unit ID: | UASP0404 | 
 | Faction | Aeon | 
 | Techlevel | Experimental |
-| Buildable by | Orbital Capital Spaceship Yard | 
-| Name | | 
-| Class | Experimental Dropshuttle Carrier | 
-| Role | * Assault <br></br> * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) <br></br> * Can Drop Deroy's| 
-| Building Options | * Starfighters<br></br> * Starbombers<br></br> * Dropshuttles<br></br> * Deroy's (Drop Capsule) |
-| Description | An very large Transport Spaceship.<br></br>It has a large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br>Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots.<br></br>It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. <br></br>However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment |
-| Screenshots | |
+| Name: | | 
+| Class: | Experimental Dropshuttle Carrier | 
+| Role: | * Assault <br></br> * Drop Vehicle Carrier <br></br> * Planetary Bombardment| 
+| Buildable by | * Tech 3 Orbital Capital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Abilities: | * Hangar <br></br> * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) * Deroy drop Capsule Facility | 
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Starfighters<br></br> * Starbombers<br></br> * Dropshuttles<br></br> * Deroy's (Drop Capsule) |
+| Description: | An very large Transport Spaceship.<br></br>It has a large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br>Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots.<br></br>It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. <br></br>However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment |
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
