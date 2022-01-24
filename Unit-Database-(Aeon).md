@@ -89,7 +89,7 @@ Coming Soon
 ---------------------------------------------------------------
 # Unit Statistics
 ---------------------------------------------------------------
-# Planetary Yards
+## Planetary Yards
 <details>
 <summary> Planetary Spaceship Yard </summary>
 
@@ -151,7 +151,7 @@ Build Categories:
 
 ---------------------------------------------------------------
 
-# Planetary Defenses
+## Planetary Defenses
 <details>
 <summary> Anti Spaceship Cannon's </summary>
 
@@ -455,7 +455,7 @@ Coming Soon
 
 ---------------------------------------------------------------
 
-# Dropable Structures
+## Dropable Structures
 
 <details>
 <summary> Ring Platform </summary>
@@ -519,7 +519,7 @@ Build Categories:
 
 ---------------------------------------------------------------
 
-# Orbital Yards
+## Orbital Yards
 
 <details>
 <summary> Orbital Spaceship Yard </summary>
@@ -657,7 +657,7 @@ Coming Soon
 
 ---------------------------------------------------------------
 
-# Stations
+## Stations
 <details>
 <summary> Spacestation </summary>
 
@@ -730,7 +730,7 @@ Coming Soon
 
 ---------------------------------------------------------------
 
-# Orbital Defenses
+## Orbital Defenses
 
 <details>
 <summary> Tech 1 </summary>
@@ -1041,7 +1041,7 @@ Coming Soon
 
 ---------------------------------------------------------------
 
-# Orbital Engineers
+## Orbital Engineers
 
 <details>
 <summary> Tech 1 </summary>
@@ -1226,7 +1226,7 @@ Build Categories:
 
 ---------------------------------------------------------------
 
-# Starfighters
+## Starfighters
 
 <details>
 <summary> Tech 1 </summary>
@@ -1294,7 +1294,7 @@ Coming Soon
 
 ---------------------------------------------------------------
 
-# Starbombers
+## Starbombers
 
 <details>
 <summary> Tech 1 </summary>
@@ -1362,7 +1362,7 @@ Coming Soon
 
 ---------------------------------------------------------------
 
-# Dropshuttles
+## Dropshuttles
 
 <details>
 <summary> Tech 1 </summary>
@@ -1546,7 +1546,7 @@ Coming Soon
 
 ---------------------------------------------------------------
 
-# Civilian Spaceships
+## Civilian Spaceships
 
 <details>
 <summary> Freighter </summary>
@@ -1602,7 +1602,7 @@ Coming Soon
 
 ---------------------------------------------------------------
 
-# Spaceships
+## Spaceships
 
 <details>
 <summary> Corvette </summary>
@@ -2242,7 +2242,7 @@ Coming Soon
 
 </details>
 
-#  Experimental
+##  Experimental
 
 <details>
 <summary> Spaceships </summary>
@@ -2322,13 +2322,13 @@ Coming Soon
 </td></tr></table>
 </details>
 
-#  Titan
+##  Titan
 
 <details>
 <summary> Spaceships </summary>
 </details>
 
-#  Hero
+##  Hero
 
 <details>
 <summary> Spaceships </summary>
