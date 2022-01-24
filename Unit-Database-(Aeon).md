@@ -95,10 +95,21 @@ Coming Soon
 | <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
-| Faction | Aeon | 
-| Techlevel | 1 - 3 |
-| Upgradeable | Yes |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 1 - 3 |
+| Buildable by |* Tech 1 Land Engineer <br></br> (Only Tech 1)|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: | None |
+| Upgradeable: | Yes |
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
@@ -108,50 +119,123 @@ Coming Soon
 | <img src="images/UABAOC100_icon.png" width="100"> | Light Anti Spaceship Cannon (L.A.S.C) | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC100 | 
-| Faction | Aeon | 
-| Techlevel | 1 |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 1 |
+| Buildable by |* Tech 1 Land Engineer <br></br> * Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: | |
+| Upgradeable: | No |
+| Screenshots: | |
+
 
 ### Tech 2 A.S.C
 | <img src="images/UABAOC200_icon.png" width="100"> | Anti Spaceship Cannon (A.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC200 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
 ### Tech 3 H.A.S.C
 | <img src="images/UABAOC300_icon.png" width="100"> | Heavy Anti Spaceship Cannon (H.A.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC300 | 
-| Faction | Aeon | 
-| Techlevel | 3 |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 3 |
+| Buildable by |* Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
 ## Anti Spaceship Support Cannon's
 ### Tech 1 L.A.S.S.C
 | <img src="images/UABAOSC100_icon.png" width="100"> | Light Anti Spaceship Support Cannon (L.A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC100 | 
-| Faction | Aeon | 
-| Techlevel | 1 |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 1 |
+| Buildable by |* Tech 1 Land Engineer <br></br> * Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
 ### Tech 2 A.S.S.C
 | <img src="images/UABAOSC200_icon.png" width="100"> | Anti Spaceship Support Cannon (A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC200 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
 ### Tech 3 H.A.S.S.C
 | <img src="images/UABAOSC300_icon.png" width="100"> | Heavy Anti Spaceship Support Cannon (H.A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC300 | 
-| Faction | Aeon | 
-| Techlevel | 3 |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 3 |
+| Buildable by |* Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
@@ -160,11 +244,22 @@ Coming Soon
 | <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
 | --------------- | --------------- | 
 | Unit ID's: | UABRT100, UABRT200, UABRT300 | 
-| Faction | Aeon | 
-| Techlevel | 1 - 3 |
-| Upgradeable | Yes |
-| Special Feature | Dropable and Buildable |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 1 - 3 |
+| Buildable by |* Experimental Dropshuttle Carrier (Drop Capsule) <br></br> * Tech 3 Land Engineer (Only Tech 1)|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: | None |
+| Upgradeable: | 1 - 3 |
+| Special Feature: | Dropable and Buildable |
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
@@ -173,21 +268,43 @@ Coming Soon
 | <img src="images/UASOS1000_icon.png" width="100"> | Orbital Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1000, UASOS2000, UASOS3000 | 
-| Faction | Aeon | 
-| Techlevel | 1 - 3 |
-| Upgradeable | Yes |
-| Special Feature | Additonal Defenses |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 1 - 3 |
+| Buildable by |* Tech 1 Orbital Engineer (Only Tech 1)|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | 1 - 3 |
+| Special Feature: | Additonal Defenses |
+| Screenshots: | |
 
 ## Orbital Capital Spaceship Yard
 | <img src="images/UASOS1001_icon.png" width="100">  | Orbital Capital Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1001, UASOS2001, UASOS3001 | 
-| Faction | Aeon | 
-| Techlevel | 1 - 3 |
-| Upgradeable | Yes |
-| Special Feature | Additonal Defenses |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 1 - 3 |
+| Buildable by |* Tech 1 Orbital Engineer (Only Tech 1)|
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | 1 - 3 |
+| Special Feature: | Additonal Defenses |
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
@@ -196,10 +313,22 @@ Coming Soon
 | <img src="images/UASOS2002_icon.png" width="100">  | Spacestation | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2002 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
-| Special Feature | Enhancement Upgrades |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | With Enhancements |
+| Special Feature: | Enhancement Upgrades |
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
@@ -209,48 +338,121 @@ Coming Soon
 | <img src="images/UASOS1003_icon.dds" width="100"> | Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS1003 | 
-| Faction | Aeon | 
-| Techlevel | 1 |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 1 |
+| Buildable by |* Tech 1 Orbital Engineer <br></br> * Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
 ### Tech 1 Anti Starfighter Defense Platform
 | <img src="images/UASOS1004_icon.dds" width="100"> | Anti Starfighter Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS1004 | 
-| Faction | Aeon | 
-| Techlevel | 1 |
+| Faction: | Aeon | 
+| Techlevel: | 1 |
+| Buildable by |* Tech 1 Orbital Engineer <br></br> * Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
 ### Tech 2 Long Range Defense Platform
 | <img src="images/UASOS2003_icon.png" width="100"> | Long Range Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2003 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
 ### Tech 2 Anti Starfighter Defense Platform
 | <img src="images/UASOS2004_icon.png" width="100"> | Anti Starfighter Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2004 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
 ### Tech 2 Defense Platform
 | <img src="images/UASOS2005_icon.png" width="100"> | Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2005 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
 ### Tech 3 Multi Defense Platform
 | <img src="images/UASOS3003_icon.png" width="100"> | Multi Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS3003 | 
-| Faction | Aeon | 
-| Techlevel | 3 |
-| Screenshots | |
+| Faction: | Aeon | 
+| Techlevel: | 3 |
+| Buildable by | * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
