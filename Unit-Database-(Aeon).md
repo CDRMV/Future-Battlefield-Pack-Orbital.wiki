@@ -100,9 +100,9 @@ Coming Soon
 | Buildable by |* Tech 1 Land Engineer (Only Tech 1)|
 | Health: ||
 | Armour: ||
-| Energy cost: |<img src="images/energy_icon.png" width="20">|
-| Mass cost: |<img src="images/mass_icon.png" width="20">|
-| Build time: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
 | Build rate: ||
 | Vision radius: ||
 | Water vision radius: ||
