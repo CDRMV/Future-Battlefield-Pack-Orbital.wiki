@@ -784,8 +784,6 @@ Coming Soon
 
 </td></tr></table>
 
-### Tech 1 Anti Starfighter Defense Platform
-
 <table>
   <tr><td>
 This Structure is included in FBP Orbital. It is classified as a Orbital Anti Starfighter Defense Platform. The build description for this unit is:
@@ -986,8 +984,6 @@ Coming Soon
 
 <details>
 <summary> Tech 3 </summary>
-
-### Tech 3 Multi Defense Platform
 
 <table>
   <tr><td>
