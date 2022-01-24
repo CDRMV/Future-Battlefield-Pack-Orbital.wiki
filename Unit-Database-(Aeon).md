@@ -147,6 +147,26 @@ Build Categories:
 
 <table>
   <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Light Anti Spaceship Cannon. The build description for this unit is:
+    
+> Comming Soon
+
+**Adjacency**  
+This Unit uses the Category SIZE4 for adjacency effects from other Units. If necessary, it can be surrounded by 4 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Oders for this Unit:
+
+||
+|---|
+
+**Construction**  
+Comming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILDBYTIER1PLANETARYSPACESHIPYARD
 
 </td>
 <td> 
