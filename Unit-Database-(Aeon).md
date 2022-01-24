@@ -97,6 +97,20 @@ This Structure is included in FBP Orbital. It is classified as a Planetary Space
     
 > Comming Soon
 
+## Adjacency
+Coming Soon
+
+## Order capabilities
+Avaiable Oders for this Unit:
+
+||
+|---|
+
+## Engineering
+Build Categories:
+
+* BUILDBYTIER1PLANETARYSPACESHIPYARD
+
 </td>
 <td> 
  
