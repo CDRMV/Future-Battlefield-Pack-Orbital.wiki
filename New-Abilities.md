@@ -5,8 +5,8 @@ However some Abilites have get a new Icon instead of using the stock one.
 That means the new Icon replace the new one.   
 
 # Overview
-|<a href="#hyperspace-drive" target="_blank"><img src="images/abil_icon.png" width="80" title="Hyperspace Drive"></a>| |
-|-------------------------|-------------------------|
+|<a href="#hyperspace-drive" target="_blank"><img src="images/abil_icon.png" width="80" title="Hyperspace Drive"></a>| <a href="#deflector-shield" target="_blank"><img src="images/deflector.png" width="80" title="Deflector Shield"></a> | <a href="#launch-squadrons" target="_blank"><img src="images/launchsf.png" width="80" title="Launch Squadrons"></a>|
+|-------------------------|-------------------------|-------------------------|
 
 -----------------------------------------------------------------------------------------------
 
@@ -15,32 +15,32 @@ That means the new Icon replace the new one.
 
 |Icon| Description|
 |-------------|------------|
-|<img src="images/abil_icon.png" width="200">|This is basically the Teleportation Ability from the Game itself. However instead to call it Teleportation on Spaceships it has been renamed in Hyperspace Drive. The regular Teleportation Effects has been replaced with a Hyperspace Wormhole Effect. Additionally the Teleport Icon has been replaced with a new one.|
+|<img src="images/abil_icon.png" width="100">|Makes the spaceship jump into hyperspace. And comes out at the destination.|
 
 ## Deflector Shield
 |Icon| Description|
 |-------------|------------|
-|Coming Soon|This is basically the Personal Shield Ability from the Game itself. However instead to call it Personal Shield on Spaceships it has been renamed in Deflector Shield. Additionally the Personal Shield Icon has been replaced with a new one.|
+|<img src="images/deflector.png" width="100">|Generates a Shield Dome arround the Spaceship to intercept enemy Projectiles.|
 
 ## Planetary Bombardment
 |Icon| Description|
 |-------------|------------|
-|Coming Soon|This is basically the Weapon Switch Ability from the Game itself. Not all Spaceship Weapons will be able to fire at planetary targets automatically. Therefore, they must switch to the respective weapon mode. Additionally the Weapon Switch Icon has been replaced with a new one.|
+|Coming Soon|Switches the Orbital Weapon to Planetary Bombardment Mode, which makes it able to attack Planetary Targets. Or Backwards|
 
 ## Launch Squadrons
 |Icon| Description|
 |-------------|------------|
-|Coming Soon|This is basically the Deploy Ability from the Game itself. However instead to call it Deploy on Spaceships it has been renamed in Launch Squadrons. Additionally the Deploy Icon has been replaced with a new one. |
+|<img src="images/launchsf.png" width="100">|Launches some small Space vessels from the Hangar.|
 
 ## Produce a Deroy
 |Icon| Description|
 |-------------|------------|
-|Coming Soon|This is basically the Silo Build Ability from the Game itself. However instead to call it Production on the Experimental Dropshuttle Carrier (Spaceship) it has been renamed in Produce a Deroy. Instead of an Missile it will produce an Deroy Capsule Projectile. Additionally the Silo Build Icon has been replaced with a new one.|
+|Coming Soon|Produce a Deroy (Elite Extermination Bot) and storage it into the Capsule Projetile Storage|
 
 ## Drop a Deroy
 |Icon| Description|
 |-------------|------------|
-|Coming Soon|This is basically the Manual Tactical Launch (Tactical) Ability from the Game itself. However instead to call it Tactical on the Experimental Dropshuttle Carrier (Spaceship) it has been renamed in Drop a Deroy. This Ability gives the Player the option to set a Landing Point for the Deroy Drop Capsule Projectile on the Map. If a Landing Point has been set the Projectile will be launched and moves to the target Location. Additionally the Tactical Icon has been replaced with a new one.|
+|Coming Soon|Launch the Deroy Capsule Projectile to Drop the Deroysomewhere on the Planet.|
 
 ## Gravity Generator
 |Icon| Description|

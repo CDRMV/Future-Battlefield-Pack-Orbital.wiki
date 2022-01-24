@@ -8,7 +8,7 @@
 ---------------------------------------------------------------  
 ### Planetary Structures
 
-| <a href="#planetary-spaceship-yard" target="_blank">![](images/UAB0106_icon.png "Spaceship Yard")</a> | <a href="#tech-1-lasc" target="_blank">![](images/UABAOC100_icon.png "Light Anti Spaceship Cannon")</a> | <a href="#tech-1-lassc" target="_blank">![](images/UABAOSC100_icon.png "Light Anti Spaceship Support Cannon")</a> |<a href="#ring-platform" target="_blank">![](images/UABRT100_icon.png "Ring Platform")</a> | 
+| <a href="#planetary-yards" target="_blank">![](images/UAB0106_icon.png "Spaceship Yard")</a> | <a href="#planetary-defenses" target="_blank">![](images/UABAOC100_icon.png "Light Anti Spaceship Cannon")</a> | <a href="#planetary-defenses" target="_blank">![](images/UABAOSC100_icon.png "Light Anti Spaceship Support Cannon")</a> |<a href="#ring-platform" target="_blank">![](images/UABRT100_icon.png "Ring Platform")</a> | 
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
@@ -24,7 +24,7 @@
 
 ---------------------------------------------------------------  
 ### Planetary Structures  
-|<a href="#planetary-spaceship-yard" target="_blank">![](images/UAB0206_icon.png "Spaceship Yard")</a>|<a href="#tech-2-asc" target="_blank">![](images/UABAOC200_icon.png "Anti Spaceship Cannon")</a>|<a href="#tech-2-assc" target="_blank">![](images/UABAOSC200_icon.png "Anti Spaceship Support Cannon")</a>|<a href="#ring-platform" target="_blank">![](images/UABRT200_icon.png "Ring Platform")</a>|
+|<a href="#planetary-yards" target="_blank">![](images/UAB0206_icon.png "Spaceship Yard")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOC200_icon.png "Anti Spaceship Cannon")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOSC200_icon.png "Anti Spaceship Support Cannon")</a>|<a href="#ring-platform" target="_blank">![](images/UABRT200_icon.png "Ring Platform")</a>|
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures   
@@ -43,7 +43,7 @@
 
 ---------------------------------------------------------------  
 ### Planetary Structures  
-|<a href="#planetary-spaceship-yard" target="_blank">![](images/UAB0306_icon.png "Spaceship Yard")</a>|<a href="#tech-3-hasc" target="_blank">![](images/UABAOC300_icon.png "Heavy Anti Spaceship Cannon")</a>|<a href="#tech-3-hassc" target="_blank">![](images/UABAOSC300_icon.png "Anti Spaceship Support Cannon")</a>|<a href="#ring-platform" target="_blank">![](images/UABRT300_icon.png "Ring Platform")</a>|
+|<a href="#planetary-yards" target="_blank">![](images/UAB0306_icon.png "Spaceship Yard")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOC300_icon.png "Heavy Anti Spaceship Cannon")</a>|<a href="#planetary-defenses" target="_blank">![](images/UABAOSC300_icon.png "Anti Spaceship Support Cannon")</a>|<a href="#ring-platform" target="_blank">![](images/UABRT300_icon.png "Ring Platform")</a>|
 | --------------- | --------------- | --------------- | --------------- |
 
 ### Orbital Structures
@@ -90,416 +90,2232 @@ Coming Soon
 # Unit Statistics
 ---------------------------------------------------------------
 # Planetary Yards
-## Planetary Spaceship Yard
+<details>
+<summary> Planetary Spaceship Yard </summary>
 
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Spaceship Yard. The build description for this unit is:
+    
+> Comming Soon
+
+**Adjacency**  
+This Unit uses the Category SIZE16 for adjacency effects from other Units. If necessary, it can be surrounded by 16 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Abilities**  
+* Upgradable 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Comming Soon
+
+**Engineering**  
+Some build categories are only available after upgrade.
+Build Categories:
+
+* BUILDBYTIER1PLANETARYSPACESHIPYARD
+* BUILDBYTIER2PLANETARYSPACESHIPYARD 
+* BUILDBYTIER3PLANETARYSPACESHIPYARD 
+
+</td>
+<td> 
+ 
 | <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
-| Faction | Aeon | 
-| Techlevel | 1 - 3 |
-| Upgradeable | Yes |
+| Faction: | Aeon | 
+| Techlevel: | 1 - 3 |
+| Buildable by |* Tech 1 Land Engineer (Only Tech 1)|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: | None |
+| Upgradeable: | Yes |
+| Screenshots: | |  
+
+</td></tr></table>
+
+</details>
 
 ---------------------------------------------------------------
 
 # Planetary Defenses
-## Anti Spaceship Cannon's
-### Tech 1 L.A.S.C
-| <img src="images/UABAOC100_icon.png" width="100"> | Light Anti Spaceship Cannon (L.A.S.C) | 
+<details>
+<summary> Anti Spaceship Cannon's </summary>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Light Anti Spaceship Cannon. The build description for this unit is:
+    
+> Comming Soon
+
+**Adjacency**  
+This Unit uses the Category SIZE4 for adjacency effects from other Units. If necessary, it can be surrounded by 4 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+
+</td>
+<td> 
+
+| <img src="images/UABAOC100_icon.png" width="100"> | Light <br></br> Anti Spaceship Cannon <br></br> (L.A.S.C) | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC100 | 
-| Faction | Aeon | 
-| Techlevel | 1 |
+| Faction: | Aeon | 
+| Techlevel: | 1 |
+| Buildable by |* Tech 1 Land Engineer <br></br> * Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: | |
+| Upgradeable: | No |
+| Screenshots: | |
 
-### Tech 2 A.S.C
-| <img src="images/UABAOC200_icon.png" width="100"> | Anti Spaceship Cannon (A.S.C)| 
+</td></tr></table>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Anti Spaceship Cannon. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Unit uses the Category SIZE12 for adjacency effects from other Units. If necessary, it can be surrounded by 12 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Comming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
+| <img src="images/UABAOC200_icon.png" width="100"> | Anti Spaceship Cannon <br></br> (A.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC200 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
-### Tech 3 H.A.S.C
-| <img src="images/UABAOC300_icon.png" width="100"> | Heavy Anti Spaceship Cannon (H.A.S.C)| 
+</td></tr></table>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Heavy Anti Spaceship Cannon. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Unit uses the Category SIZE16 for adjacency effects from other Units. If necessary, it can be surrounded by 16 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Comming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
+| <img src="images/UABAOC300_icon.png" width="100"> | Heavy <br></br> Anti Spaceship Cannon <br></br> (H.A.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC300 | 
-| Faction | Aeon | 
-| Techlevel | 3 |
+| Faction: | Aeon | 
+| Techlevel: | 3 |
+| Buildable by |* Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
-## Anti Spaceship Support Cannon's
-### Tech 1 L.A.S.S.C
-| <img src="images/UABAOSC100_icon.png" width="100"> | Light Anti Spaceship Support Cannon (L.A.S.S.C)| 
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Anti Spaceship Support Cannon's </summary>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Light Anti Spaceship Support Cannon. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Unit uses the Category SIZE4 for adjacency effects from other Units. If necessary, it can be surrounded by 4 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+
+</td>
+<td> 
+
+| <img src="images/UABAOSC100_icon.png" width="100"> | Light <br></br> Anti Spaceship Support Cannon <br></br> (L.A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC100 | 
-| Faction | Aeon | 
-| Techlevel | 1 |
+| Faction: | Aeon | 
+| Techlevel: | 1 |
+| Buildable by |* Tech 1 Land Engineer <br></br> * Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
-### Tech 2 A.S.S.C
-| <img src="images/UABAOSC200_icon.png" width="100"> | Anti Spaceship Support Cannon (A.S.S.C)| 
+</td></tr></table>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Anti Spaceship Support Cannon. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Unit uses the Category SIZE12 for adjacency effects from other Units. If necessary, it can be surrounded by 12 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
+| <img src="images/UABAOSC200_icon.png" width="100"> | Anti Spaceship Support Cannon <br></br> (A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC200 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
-### Tech 3 H.A.S.S.C
-| <img src="images/UABAOSC300_icon.png" width="100"> | Heavy Anti Spaceship Support Cannon (H.A.S.S.C)| 
+</td></tr></table>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Planetary Heavy Anti Spaceship Support Cannon. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Unit uses the Category SIZE16 for adjacency effects from other Units. If necessary, it can be surrounded by 16 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+
+</td>
+<td> 
+
+| <img src="images/UABAOSC300_icon.png" width="100"> | Heavy <br></br> Anti Spaceship Support Cannon <br></br> (H.A.S.S.C)| 
 | --------------- | --------------- | 
 | Unit ID: | UABAOSC300 | 
-| Faction | Aeon | 
-| Techlevel | 3 |
+| Faction: | Aeon | 
+| Techlevel: | 3 |
+| Buildable by |* Tech 3 Land Engineer|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
+
+</td></tr></table>
+
+</details>
 
 ---------------------------------------------------------------
 
 # Dropable Structures
-## Ring Platform
+
+<details>
+<summary> Ring Platform </summary>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Ring Platform. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buffs
+
+**Abilities**  
+* Upgradable 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Some build categories are only available after upgrade.
+Build Categories:
+
+* BUILDBYTIER1LANDFACTORY
+* BUILDBYTIER2LANDFACTORY
+* BUILDBYTIER3LANDFACTORY 
+
+</td>
+<td> 
+
 | <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
 | --------------- | --------------- | 
 | Unit ID's: | UABRT100, UABRT200, UABRT300 | 
-| Faction | Aeon | 
-| Techlevel | 1 - 3 |
-| Upgradeable | Yes |
-| Special Feature | Dropable and Buildable |
+| Faction: | Aeon | 
+| Techlevel: | 1 - 3 |
+| Buildable by |* Experimental Dropshuttle Carrier (Drop Capsule) <br></br> * Tech 3 Land Engineer (Only Tech 1)|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: | None |
+| Upgradeable: | 1 - 3 |
+| Special Feature: | Dropable and Buildable |
+| Screenshots: | |
+
+</td></tr></table>
+
+</details>
 
 ---------------------------------------------------------------
 
 # Orbital Yards
-## Orbital Spaceship Yard
+
+<details>
+<summary> Orbital Spaceship Yard </summary>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Orbital Spaceship Yard. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space.
+
+**Abilities**  
+* Upgradable 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Some build categories are only available after upgrade.
+Build Categories:
+
+* BUILDBYTIER1ORBITALSPACESHIPYARD
+* BUILDBYTIER2ORBITALSPACESHIPYARD 
+* BUILDBYTIER3ORBITALSPACESHIPYARD 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+
+</td>
+<td> 
+
 | <img src="images/UASOS1000_icon.png" width="100"> | Orbital Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1000, UASOS2000, UASOS3000 | 
-| Faction | Aeon | 
-| Techlevel | 1 - 3 |
-| Upgradeable | Yes |
-| Special Feature | Additonal Defenses |
+| Faction: | Aeon | 
+| Techlevel: | 1 - 3 |
+| Buildable by |* Tech 1 Orbital Engineer (Only Tech 1)|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | 1 - 3 |
+| Special Feature: | Additonal Defenses |
+| Screenshots: | |
 
-## Orbital Capital Spaceship Yard
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Orbital Capital Spaceship Yard </summary>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Orbital Capital Spaceship Yard. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Abilities**  
+* Upgradable 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Some build categories are only available after upgrade.
+Build Categories:
+
+* BUILDBYTIER1ORBITALCAPITALSPACESHIPYARD
+* BUILDBYTIER2ORBITALCAPITALSPACESHIPYARD 
+* BUILDBYTIER3ORBITALCAPITALSPACESHIPYARD 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+
+</td>
+<td> 
+
 | <img src="images/UASOS1001_icon.png" width="100">  | Orbital Capital Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1001, UASOS2001, UASOS3001 | 
-| Faction | Aeon | 
-| Techlevel | 1 - 3 |
-| Upgradeable | Yes |
-| Special Feature | Additonal Defenses |
+| Faction: | Aeon | 
+| Techlevel: | 1 - 3 |
+| Buildable by |* Tech 1 Orbital Engineer (Only Tech 1)|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | 1 - 3 |
+| Special Feature: | Additonal Defenses |
+| Screenshots: | |
+
+</td></tr></table>
+
+</details>
 
 ---------------------------------------------------------------
 
 # Stations
-## Spacestation
-| <img src="images/UASOS2002_icon.png" width="100">  | Spacestation | 
+<details>
+<summary> Spacestation </summary>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Spacestation. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Abilities**  
+* Customize
+* Upgradable
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Some build categories are only available after upgrade.
+Build Categories:
+
+* BUILDBYTIER1ORBITALSPACESHIPYARD 
+* BUILTBYTIER1ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALTRADEPORT 
+
+**Weapons**
+Weapons are available after each Enhancement Upgrade 
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+
+</td>
+<td> 
+
+| <img src="images/UASOS2002_icon.png" width="100">  | Tech 2 Spacestation | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2002 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
-| Special Feature | Enhancement Upgrades |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | With Enhancements |
+| Special Feature: | Enhancement Upgrades |
+| Screenshots: | |
+
+</td></tr></table>
+
+</details>
 
 ---------------------------------------------------------------
 
 # Orbital Defenses
-## Platforms
-### Tech 1 Defense Platform
+
+<details>
+<summary> Tech 1 </summary>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Orbital Defense Platform. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+
+</td>
+<td> 
+
 | <img src="images/UASOS1003_icon.dds" width="100"> | Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS1003 | 
-| Faction | Aeon | 
-| Techlevel | 1 |
+| Faction: | Aeon | 
+| Techlevel: | 1 |
+| Buildable by |* Tech 1 Orbital Engineer <br></br> * Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
+
+</td></tr></table>
 
 ### Tech 1 Anti Starfighter Defense Platform
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Orbital Anti Starfighter Defense Platform. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASOS1004_icon.dds" width="100"> | Anti Starfighter Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS1004 | 
-| Faction | Aeon | 
-| Techlevel | 1 |
+| Faction: | Aeon | 
+| Techlevel: | 1 |
+| Buildable by |* Tech 1 Orbital Engineer <br></br> * Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
-### Tech 2 Long Range Defense Platform
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Tech 2 </summary>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Orbital Long Range Defense Platform. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASOS2003_icon.png" width="100"> | Long Range Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2003 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
-### Tech 2 Anti Starfighter Defense Platform
+</td></tr></table>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Orbital Anti Starfighter Defense Platform. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASOS2004_icon.png" width="100"> | Anti Starfighter Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2004 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
 
-### Tech 2 Defense Platform
+</td></tr></table>
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Orbital Defense Platform. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASOS2005_icon.png" width="100"> | Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2005 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
+
+</td></tr></table>
+</details>
+
+<details>
+<summary> Tech 3 </summary>
 
 ### Tech 3 Multi Defense Platform
+
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. It is classified as a Orbital Multi Defense Platform. The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASOS3003_icon.png" width="100"> | Multi Defense Platform | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS3003 | 
-| Faction | Aeon | 
-| Techlevel | 3 |
+| Faction: | Aeon | 
+| Techlevel: | 3 |
+| Buildable by | * Tech 3 Orbital Engineer |
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Vision radius: ||
+| Water vision radius: | None |
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: ||
+| Upgradeable: | No |
+| Screenshots: | |
+
+</td></tr></table>
+
+</details>
 
 ---------------------------------------------------------------
 
 # Orbital Engineers
-## Tech 1 Orbital Engineer
+
+<details>
+<summary> Tech 1 </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
+    
+> An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.
+
+**Abilities**  
+* Engineering Suite
+* Radar
+* Hyperspace Drive 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILDBYTIER1ORBITALENGINEER 
+
+</td>
+<td> 
+
 | <img src="images/UASP0100_icon.png" width="100">  | Tech 1 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0100 | 
-| Faction | Aeon | 
-| Techlevel | 1 |
-| Can be built by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
-| Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
+| Faction: | Aeon | 
+| Techlevel: | 1 |
+| Buildable by |* Tech 1 Planetary Spaceship Yard <br></br> * Tech 1 Orbital Spaceship Yard <br></br> * Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Energy storage: |<img src="images/energy_icon.png" width="25">|
+| Mass storage: |<img src="images/mass_icon.png" width="25">|
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | None |
+| Weapons: | None |
+| Screenshots: | |
 
-## Tech 2 Orbital Engineer
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Tech 2 </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
+    
+> An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.
+
+**Abilities**  
+* Engineering Suite
+* Radar
+* Hyperspace Drive 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILDBYTIER1ORBITALENGINEER 
+* BUILDBYTIER2ORBITALENGINEER 
+</td>
+<td> 
+
 | <img src="images/UASP0200_icon.png" width="100"> | Tech 2 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0200 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
-| Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
+| Faction: | Aeon | 
+| Techlevel: | 2 |
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Energy storage: |<img src="images/energy_icon.png" width="25">|
+| Mass storage: |<img src="images/mass_icon.png" width="25">|
+| Vision radius: ||
+| Radar radius: ||
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | None |
+| Weapons: | None |
+| Screenshots: | |
 
-## Tech 3 Orbital Engineer
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Tech 3 </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
+    
+> An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.
+
+**Abilities**  
+* Engineering Suite
+* Radar
+* Hyperspace Drive 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILDBYTIER1ORBITALENGINEER 
+* BUILDBYTIER2ORBITALENGINEER 
+* BUILDBYTIER3ORBITALENGINEER 
+</td>
+<td> 
+
 | <img src="images/UASP0300_icon.png" width="100"> | Tech 3 Orbital Engineer | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0300 | 
-| Faction | Aeon | 
-| Techlevel | 3 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
-| Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
+| Faction: | Aeon | 
+| Techlevel: | 3 |
+| Buildable by |* Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Energy storage: |<img src="images/energy_icon.png" width="25">|
+| Mass storage: |<img src="images/mass_icon.png" width="25">|
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | None |
+| Weapons: | None |
+| Screenshots: | |
+
+</td></tr></table>
+
+</details
 
 ---------------------------------------------------------------
 
 # Starfighters
-## Tech 1 Basic Starfighter
+
+<details>
+<summary> Tech 1 </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Basic Starfighter. The build description for this unit is:
+    
+> The first Generation of an Aeon Starfighter. Armed with two light Laser Cannons to destroy enemy Starfighters.
+
+**Abilities**  
+* Radar
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 Basic Starfighter | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Can be built by | Hangar | 
-| Description | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
+| Buildable by | * Frigate (Hangar) <br></br>  * Destroyer (Hangar) <br></br> * Battleship (Hangar) <br></br> * Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) <br></br> * Spacestation (Hangar) <br></br> * Hangar Defense | 
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | Light |
+| Weapons: |  |
+| Screenshots: | |
+
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Tech 2 </summary>
+</details>
+
+<details>
+<summary> Tech 3 </summary>
+</details>
 
 ---------------------------------------------------------------
 
 # Starbombers
-## Tech 1 Basic Starbomber
+
+<details>
+<summary> Tech 1 </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Basic Starbomber. The build description for this unit is:
+    
+> The first Generation of an Aeon Starbomber. Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.
+
+**Abilities**  
+* Radar
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UAFSF101_icon.png" width="100">  | Tech 1 Basic Starbomber | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF101 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Can be built by | Hangar | 
-| Description | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.|
+| Buildable by | * Frigate (Hangar) <br></br>  * Destroyer (Hangar) <br></br> * Battleship (Hangar) <br></br> * Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) <br></br> * Spacestation (Hangar) <br></br> * Hangar Defense| 
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | Light |
+| Weapons: |  |
+| Screenshots: | |
+
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Tech 2 </summary>
+</details>
+
+<details>
+<summary> Tech 3 </summary>
+</details>
 
 ---------------------------------------------------------------
 
 # Dropshuttles
-## Tech 2 Dropshuttle
+
+<details>
+<summary> Tech 1 </summary>
+</details>
+
+<details>
+<summary> Tech 2 </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
+    
+> An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. After build this Unit has access to an attached random Prebuild Land Unit. It is armed with some Anti Starfighter and Ground Attack Weapons.
+
+**Abilities**  
+* Radar
+* Transport
+* Prebuild Land Unit 
+* Ground Attack
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UAFSF203_icon.png" width="100">  | Tech 2 Dropshuttle | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF203 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
-| Abilities | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
-| Prebuild Unit | Random Tech 1 Land Unit | 
-| Description | An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br>It is armed with some Anti Starfighter and Ground Attack Weapons.|
+| Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | Light |
+| Weapons: |  |
+| Prebuild Unit| Random Tech 1 Land Unit | 
+| Screenshots: | |
 
-## Tech 2 Ring Platform Dropshuttle
+</td></tr></table>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
+    
+> An modified Mysteria Dropshuttle. This Unit is able to Drop an Ring Platform to the Planets Surface.
+
+**Abilities**  
+* Radar
+* Transport
+* Can Drop a Ring Platform 
+* Ground Attack
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UAFSF204_icon.png" width="100">  | Tech 2 Ring Platform Dropshuttle | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF204 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar)| 
-| Abilities | * Transport <br></br> * Drop a Ring Platform | 
-| Description | An modified Mysteria Dropshuttle.<br></br>This Unit is able to Drop an Ring Platform to the Planets Surface.|
+| Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar)| 
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | Light |
+| Weapons: |  |
+| Prebuild Unit| None | 
+| Screenshots | |
 
-## Tech 3 Dropshuttle
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Tech 3 </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
+    
+> An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. After build this Unit has access to an attached random Prebuild Land Unit. It is armed with some Anti Starfighter and Ground Attack Weapons.
+
+**Abilities**  
+* Radar
+* Transport
+* Prebuild Land Unit 
+* Ground Attack
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UAFSF303_icon.png" width="100">  | Tech 3 Dropshuttle | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF303 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Can be built by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
-| Abilities | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
-| Prebuild Unit | Random Tech 2 Land Unit | 
-| Description | An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.|
+| Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | Light |
+| Weapons: |  |
+| Prebuild Unit| Random Tech 1 or 2 Land Unit | 
+| Screenshots: | |
+
+</td></tr></table>
+
+</details>
 
 ---------------------------------------------------------------
 
 # Civilian Spaceships
+
+<details>
+<summary> Freighter </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Civilian Freighter. The build description for this unit is:
+    
+> Coming Soon
+
+**Abilities**  
+* Energy and Mass Storage
+
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASPT0200_icon.png" width="100">  | Freighter | 
 | --------------- | --------------- | 
 | Unit ID: | UASPT0200 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | * Tradeport | 
-| Abilities | * Mobile Energy and Mass Storage | 
-| Description | Coming Soon|
+| Buildable by | * Tech 2 Spacestation (Tradeport) | 
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Energy storage: |<img src="images/energy_icon.png" width="25">|
+| Mass storage: |<img src="images/mass_icon.png" width="25">|
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | Light |
+| Weapons: |  |
+| Screenshots: | |
+
+</td></tr></table>
+
+</details>
 
 ---------------------------------------------------------------
 
 # Spaceships
-## Tech 1 Corvette 
+
+<details>
+<summary> Corvette </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Corvette. The build description for this unit is:
+    
+> An small Spaceship, which is designed for fast Attack and Scout Tasks.
+
+**Abilities**  
+* Deflector Shield
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+|||||||
+|---|---|---|---|---|---|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>|||||
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+<details>
+<summary>Oreloris Blaster Cannon</summary>
+
+|||
+|---|---|
+
+</details>
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASP0101_icon.png" width="100"> | Corvette | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0101 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Can be built by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
-| Name | | 
-| Class | Corvette | 
-| Role | Scout | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Description | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
+| Name: | | 
+| Class: | Corvette | 
+| Role: | Scout | 
+| Buildable by |* Tech 1 Planetary Spaceship Yard <br></br> * Tech 1 Orbital Spaceship Yard <br></br> * Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Screenshots: | |
 
-## Tech 1 Frigate 
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Frigate </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Frigate. The build description for this unit is:
+    
+> An basic Spaceship, which comes with an integrated Hangar and a huge amount of Light Anti Spaceship Turrets.
+
+**Abilities** 
+* Deflector Shield 
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+|||||||
+|---|---|---|---|---|---|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/launchsf.png" width="50" title="Launch Squadrons"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>||||
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASP0102_icon.png" width="100"> | Frigate (Spaceship) | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0102 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
-| Name | | 
-| Class | Frigate | 
-| Role | Support | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar) <br></br>* Planetary Bombardment <br></br>* Hyperspace Jump (Teleport) | 
-| Building Options | * Starfighters <br></br>  * Starbombers |
-| Description | An basic Spaceship, which comes with an integrated Hangar <br></br> and a huge amount of Light Anti Spaceship Turrets. |
+| Name: | | 
+| Class: | Frigate | 
+| Role: | *Escort <br></br> *Support | 
+| Buildable by |* Tech 1 Planetary Spaceship Yard <br></br> * Tech 1 Orbital Spaceship Yard <br></br> * Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Starfighters <br></br>  * Starbombers |
+| Screenshots: | |
 
-## Tech 2 Destroyer
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Destroyer </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Destroyer. The build description for this unit is:
+    
+> An medium Spaceship. It has an Hangar, powerful Anti Spaceship and Starfighter Weapons.
+
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+|||||||
+|---|---|---|---|---|---|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/launchsf.png" width="50" title="Launch Squadrons"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>||||
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASP0201_icon.png" width="100"> | Destroyer | 
 | --------------- | --------------- |
 | Unit ID: | UASP0201 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
-| Name | | 
-| Class | Destroyer | 
-| Role | * Escort <br></br>  * Assault | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar) <br></br> * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | * Starfighters <br></br>  * Starbombers |
-| Description | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
+| Name: | | 
+| Class: | Destroyer | 
+| Role: | *Escort <br></br> *Assault | 
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Starfighters <br></br>  * Starbombers |
+| Screenshots: | |
 
-## Tech 2 Cruiser 
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Cruiser </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Cruiser. The build description for this unit is:
+    
+> An medium Spaceship. It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons.
+
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+|||||||
+|---|---|---|---|---|---|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/launchsf.png" width="50" title="Launch Squadrons"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>||||
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASP0202_icon.png" width="100"> | Cruiser | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0202 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
-| Name | | 
-| Class | Cruiser | 
-| Role | * Escort <br></br> * Assault <br></br> * Long Distance Fire Support | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | * Starfighters <br></br>  * Starbombers |
-| Description | An medium Spaceship.<br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons. |
+| Name: | | 
+| Class: | Cruiser | 
+| Role: | *Escort <br></br> *Assault <br></br> * Long Distance Fire Support| 
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Starfighters <br></br>  * Starbombers |
+| Screenshots: | |
 
-## Tech 2 Interdictor 
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Interdictor </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Interdictor. The build description for this unit is:
+    
+> An special Spaceship. It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. It is armed with powerful Anti Spaceship Weapons and an improved Shield.
+
+**Abilities**  
+* Deflector Shield
+* Gravity Generator
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+|||||||
+|---|---|---|---|---|---|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>|||||
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASP0203_icon.png" width="100"> | Interdictor | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0203 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
-| Name | | 
-| Class | Interdictor | 
-| Role | * Escort <br></br> * Support <br></br> * Ambush | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Gravity Generator * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Description | An special Spaceship.<br></br>It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. <br></br>It is armed with powerful Anti Spaceship Weapons and an improved Shield. |
+| Name: | | 
+| Class: | Interdictor | 
+| Role: | *Escort <br></br> *Support <br></br> * Ambush| 
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Screenshots: | |
 
-## Tech 2 Dropshuttle Carrier 
+</td></tr></table>
+
+</details>
+
+<details>
+<summary> Dropshuttle Carrier </summary>
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle Carrier. The build description for this unit is:
+    
+> An medium Transport Spaceship. It has an large Hangar to produce and storage Dropshuttles. The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. However it is still enough to support an ongoing Invasion with Planetary Bombardment.
+
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+|||||||
+|---|---|---|---|---|---|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/launchsf.png" width="50" title="Launch Squadrons"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>||||
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER2ORBITALDROPSHUTTLEHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+ 
 | <img src="images/UASP0204_icon.png" width="100"> | Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0204 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
-| Name | | 
-| Class | Dropshuttle Carrier | 
-| Role | * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | * Dropshuttles |
-| Description | An medium Transport Spaceship.<br></br>It has an large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
+| Name: | | 
+| Class: | Dropshuttle Carrier | 
+| Role: | * Drop Vehicle Carrier <br></br> * Planetary Bombardment| 
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Dropshuttles |
+| Screenshots: | |
 
-## Tech 2 Fleet Support
-| <img src="images/UASP0205_icon.png" width="100"> | Fleet Support | 
-| --------------- | --------------- |
-| Unit ID: | UASP0205 | 
-| Faction | Aeon | 
-| Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
-| Name | | 
-| Class | Military Freighter | 
-| Role | * Escort <br></br>  * Support | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Sensors (Radar) <br></br> * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) <br></br> *Buff | 
-| Description | An medium Fleet Support Spaceship.<br></br>It is able to give some Boosts to nearby Spaceships, which can be effective in several Situations. |
+</td></tr></table>
 
-## Tech 3 Battleship
-| <img src="images/UASP0302_icon.png" width="100"> | Battleship | 
-| --------------- | --------------- | 
-| Unit ID: | UASP0302 | 
-| Faction | Aeon | 
-| Techlevel | 3 |
-| Can be built by | Orbital Capital Spaceship Yard | 
-| Name | | 
-| Class | Battleship | 
-| Role |  * Assault <br></br> * Long Distance Fire Support <br></br> * Planetary Bombardment| 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | * Starfighters <br></br>  * Starbombers |
-| Description | An heavy Space Battleship. <br></br>It has access to an Hangar to produce and storage small Space Vessels like Starfighters. <br></br>It is armed with powerful Anti Spaceship, Anti Starfighter and medium Planetary Bombardment Weapons. |
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle Carrier. The build description for this unit is:
+    
+> An heavy Transport Spaceship. It has an larger Hangar to produce and storage Dropshuttles. The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. However it is still enough to support an ongoing Invasion with Planetary Bombardment.
 
-## Tech 3 Dropshuttle Carrier 
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+|||||||
+|---|---|---|---|---|---|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/launchsf.png" width="50" title="Launch Squadrons"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>||||
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER2ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER3ORBITALDROPSHUTTLEHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASP0304_icon.png" width="100"> | Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0304 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Can be built by | Orbital Capital Spaceship Yard | 
-| Name | | 
-| Class | Dropshuttle Carrier | 
-| Role | * Assault <br></br> * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
-| Building Options | * Dropshuttles |
-| Description | An heavy Transport Spaceship.<br></br>It has an larger Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet.<br></br>The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br>However it is still enough to support an ongoing Invasion with Planetary Bombardment. |
+| Name: | | 
+| Class: | Dropshuttle Carrier | 
+| Role: | * Drop Vehicle Carrier <br></br> * Planetary Bombardment| 
+| Buildable by | * Tech 3 Orbital Capital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Dropshuttles |
+| Screenshots: | |
+
+</td></tr></table>
+
+</details>
+
+## Tech 2 Fleet Support
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Fleet Support. The build description for this unit is:
+    
+> An medium Fleet Support Spaceship. It is able to give some Boosts to nearby Spaceships, which can be effective in several Situations.
+
+**Abilities**  
+* Deflector Shield
+* Support Buffs 
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+|||||||
+|---|---|---|---|---|---|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>|||||
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
+| <img src="images/UASP0205_icon.png" width="100"> | Fleet Support | 
+| --------------- | --------------- |
+| Unit ID: | UASP0205 | 
+| Faction | Aeon | 
+| Techlevel | 2 |
+| Name: | | 
+| Class: | Military Freighter | 
+| Role: | *Escort <br></br> * Support | 
+| Buildable by |* Tech 2 Planetary Spaceship Yard <br></br> * Tech 2 Orbital Spaceship Yard <br></br> * Tech 3 Planetary Spaceship Yard <br></br> * Tech 3 Orbital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Screenshots: | |
+
+</td></tr></table>
+
+## Tech 3 Battleship
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Battleship. The build description for this unit is:
+    
+> An heavy Space Battleship. It has access to an Hangar to produce and storage small Space Vessels like Starfighters. It is armed with powerful Anti Spaceship, Anti Starfighter and medium Planetary Bombardment Weapons.
+
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+|||||||
+|---|---|---|---|---|---|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/launchsf.png" width="50" title="Launch Squadrons"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>||||
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALHANGARBAY 
+* BUILTBYTIER3ORBITALHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
+| <img src="images/UASP0302_icon.png" width="100"> | Battleship | 
+| --------------- | --------------- | 
+| Unit ID: | UASP0302 | 
+| Faction | Aeon | 
+| Techlevel | 3 |
+| Name: | | 
+| Class: | Battleship | 
+| Role: | * Assault <br></br> * Planetary Bombardment <br></br> * Long Distance Fire Support| 
+| Buildable by | * Tech 3 Orbital Capital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Starfighters <br></br>  * Starbombers |
+| Screenshots: | |
+
+</td></tr></table>
+
+## Tech 3 Dropshuttle Carrier 
+
 
 ---------------------------------------------------------------
 
 # Experimental
 ## Spaceships
 ### Dropshuttle Carrier 
+
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Experimental Dropshuttle Carrier. The build description for this unit is:
+    
+> An very large Transport Spaceship. It has a large Hangar to produce and storage Dropshuttles. The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots. It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment.
+
+**Abilities**  
+* Deflector Shield
+* Carrier
+* Deroy Drop Capsule Facility 
+* Can Drop Deroy's
+* Radar
+* Planetary Bombardment
+* Hyperspace Drive
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+|||||||
+|---|---|---|---|---|---|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/launchsf.png" width="50" title="Launch Squadrons"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>||||
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILTBYTIER1ORBITALHANGARBAY 
+* BUILTBYTIER2ORBITALHANGARBAY 
+* BUILTBYTIER3ORBITALHANGARBAY 
+* BUILTBYTIER1ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER2ORBITALDROPSHUTTLEHANGARBAY 
+* BUILTBYTIER3ORBITALDROPSHUTTLEHANGARBAY 
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
+</td>
+<td> 
+
 | <img src="images/UASP0404_icon.png" width="100"> | Experimental Dropshuttle Carrier | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0404 | 
 | Faction | Aeon | 
 | Techlevel | Experimental |
-| Can be built by | Orbital Capital Spaceship Yard | 
-| Name | | 
-| Class | Experimental Dropshuttle Carrier | 
-| Role | * Assault <br></br> * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
-| Defense Systems | Personal Shield | 
-| Weapons | | 
-| Abilities | * Hangar <br></br> * Sensors (Radar)<br></br>  * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) <br></br> * Can Drop Deroy's| 
-| Building Options | * Starfighters<br></br> * Starbombers<br></br> * Dropshuttles<br></br> * Deroy's (Drop Capsule) |
-| Description | An very large Transport Spaceship.<br></br>It has a large Hangar to produce and storage Dropshuttles. <br></br>The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br>Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots.<br></br>It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. <br></br>However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment |
+| Name: | | 
+| Class: | Experimental Dropshuttle Carrier | 
+| Role: | * Assault <br></br> * Drop Vehicle Carrier <br></br> * Planetary Bombardment| 
+| Buildable by | * Tech 3 Orbital Capital Spaceship Yard|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | |
+| Defense Systems: | Deflector Shield | 
+| Weapons: | | 
+| Building Options: | * Starfighters<br></br> * Starbombers<br></br> * Dropshuttles<br></br> * Deroy's (Drop Capsule) |
+| Screenshots: | |
+
+</td></tr></table>
 
 ---------------------------------------------------------------
 
