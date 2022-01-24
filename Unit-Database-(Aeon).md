@@ -91,7 +91,27 @@ Coming Soon
 ---------------------------------------------------------------
 # Planetary Yards
 ## Planetary Spaceship Yard
-<DIV markdown="1">
+<div markdown="1">
+<table>
+  <tr>
+    <th>Company</th>
+    <th>Contact</th>
+    <th>Country</th>
+  </tr>
+  <tr>
+    <td>Alfreds Futterkiste</td>
+    <td>Maria Anders</td>
+    <td>Germany</td>
+  </tr>
+  <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td>
+    <td>Mexico</td>
+  </tr>
+</table>
+</div>
+
+
 | <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
@@ -111,7 +131,6 @@ Coming Soon
 | Weapons: | None |
 | Upgradeable: | Yes |
 | Screenshots: | |
-</DIV>
 
 
 ---------------------------------------------------------------
