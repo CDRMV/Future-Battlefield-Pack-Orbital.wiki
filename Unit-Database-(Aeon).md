@@ -93,7 +93,7 @@ Coming Soon
 ## Planetary Spaceship Yard
 <div markdown="1">
 <div class="t1">
-<table id="tblOne" style="width:50%; float:left">
+<table id="tblOne">
   <tr>
     <th></th>
     <th></th>
@@ -112,7 +112,7 @@ Coming Soon
 </table>
 </div>
 <div class="t2">
-<table id="tbltwo" style="width:50%; float:left">
+<table id="tbltwo">
   <tr>
     <th></th>
     <th></th>
