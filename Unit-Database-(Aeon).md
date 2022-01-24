@@ -1562,9 +1562,11 @@ Coming Soon
 
 **Weapons**
 <details>
-<summary>Test</summary>
+<summary>Oreloris Blaster Cannon</summary>
+
 |||
 |---|---|
+
 </details>
 
 **Veteran levels**
