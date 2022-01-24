@@ -91,7 +91,7 @@ Coming Soon
 ---------------------------------------------------------------
 # Planetary Yards
 ## Planetary Spaceship Yard
-<div markdown="1">
+<DIV markdown="1">
 | <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
@@ -111,7 +111,7 @@ Coming Soon
 | Weapons: | None |
 | Upgradeable: | Yes |
 | Screenshots: | |
-</div>
+</DIV>
 
 
 ---------------------------------------------------------------
