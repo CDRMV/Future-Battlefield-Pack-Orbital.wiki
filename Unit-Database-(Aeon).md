@@ -2322,7 +2322,7 @@ Coming Soon
 
 <details>
 <summary> Titans </summary>
-</details
+</details>
 
 <details>
 <summary> Hero </summary>
