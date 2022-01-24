@@ -15,12 +15,12 @@ That means the new Icon replace the new one.
 
 |Icon| Description|
 |-------------|------------|
-|<img src="images/abil_icon.png" width="50">|Makes the spaceship jump into hyperspace. And comes out at the destination.|
+|<img src="images/abil_icon.png" width="100">|Makes the spaceship jump into hyperspace. And comes out at the destination.|
 
 ## Deflector Shield
 |Icon| Description|
 |-------------|------------|
-|<img src="images/deflector.png" width="50">|Generates a Shield Dome arround the Spaceship to intercept enemy Projectiles.|
+|<img src="images/deflector.png" width="100">|Generates a Shield Dome arround the Spaceship to intercept enemy Projectiles.|
 
 ## Planetary Bombardment
 |Icon| Description|
@@ -30,7 +30,7 @@ That means the new Icon replace the new one.
 ## Launch Squadrons
 |Icon| Description|
 |-------------|------------|
-|<img src="images/launchsf.png" width="50">|Launches some small Space vessels from the Hangar.|
+|<img src="images/launchsf.png" width="100">|Launches some small Space vessels from the Hangar.|
 
 ## Produce a Deroy
 |Icon| Description|
