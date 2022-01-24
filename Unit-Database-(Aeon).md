@@ -100,6 +100,9 @@ This Structure is included in FBP Orbital. It is classified as a Planetary Space
 **Adjacency**  
 This Unit uses the Category SIZE16 for adjacency effects from other Units. If necessary, it can be surrounded by 16 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
 
+**Abilities**  
+* Upgradable 
+
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
@@ -113,6 +116,8 @@ Comming Soon
 Build Categories:
 
 * BUILDBYTIER1PLANETARYSPACESHIPYARD
+* BUILDBYTIER2PLANETARYSPACESHIPYARD (If Upgraded)
+* BUILDBYTIER3PLANETARYSPACESHIPYARD (If Upgraded)
 
 </td>
 <td> 
@@ -462,6 +467,9 @@ This Structure is included in FBP Orbital. It is classified as a Ring Platform. 
 **Adjacency**  
 This Structure doesn't has access to Adjacency Buffs
 
+**Abilities**  
+* Upgradable 
+
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
@@ -516,7 +524,10 @@ This Structure is included in FBP Orbital. It is classified as a Orbital Spacesh
 > Coming Soon
 
 **Adjacency**  
-This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space.
+
+**Abilities**  
+* Upgradable 
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -570,6 +581,9 @@ This Structure is included in FBP Orbital. It is classified as a Orbital Capital
 
 **Adjacency**  
 This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Abilities**  
+* Upgradable 
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -626,6 +640,10 @@ This Structure is included in FBP Orbital. It is classified as a Spacestation. T
 
 **Adjacency**  
 This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+
+**Abilities**  
+* Customize
+* Upgradable
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -990,6 +1008,28 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
+    
+> Coming Soon
+
+**Abilities**  
+* Engineering Suite
+* Radar
+* Hyperspace Drive 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILDBYTIER1ORBITALENGINEER 
 
 </td>
 <td> 
@@ -1010,7 +1050,7 @@ Coming Soon
 | Energy storage: |<img src="images/energy_icon.png" width="25">|
 | Mass storage: |<img src="images/mass_icon.png" width="25">|
 | Vision radius: ||
-| Radar radius: | None |
+| Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
 | Fuel: ||
@@ -1027,7 +1067,29 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Engineering Suite
+* Radar
+* Hyperspace Drive 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILDBYTIER1ORBITALENGINEER 
+* BUILDBYTIER2ORBITALENGINEER 
 </td>
 <td> 
 
@@ -1047,7 +1109,7 @@ Coming Soon
 | Energy storage: |<img src="images/energy_icon.png" width="25">|
 | Mass storage: |<img src="images/mass_icon.png" width="25">|
 | Vision radius: ||
-| Radar radius: | None |
+| Radar radius: ||
 | Motion type: ||
 | Movement speed: ||
 | Fuel: ||
@@ -1064,7 +1126,30 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Engineering Suite
+* Radar
+* Hyperspace Drive 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Build Categories:
+
+* BUILDBYTIER1ORBITALENGINEER 
+* BUILDBYTIER2ORBITALENGINEER 
+* BUILDBYTIER3ORBITALENGINEER 
 </td>
 <td> 
 
@@ -1084,7 +1169,7 @@ Coming Soon
 | Energy storage: |<img src="images/energy_icon.png" width="25">|
 | Mass storage: |<img src="images/mass_icon.png" width="25">|
 | Vision radius: ||
-| Radar radius: | None |
+| Radar radius: | |
 | Motion type: ||
 | Movement speed: ||
 | Fuel: ||
@@ -1104,7 +1189,28 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Basic Starfighter. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Radar
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1141,9 +1247,30 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Basic Starbomber. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Radar
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
-<td> #
+<td> 
 
 | <img src="images/UAFSF101_icon.png" width="100">  | Tech 1 Basic Starbomber | 
 | --------------- | --------------- | 
@@ -1178,7 +1305,31 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Radar
+* Transport
+* Prebuild Land Unit 
+* Ground Attack
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1213,7 +1364,31 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Radar
+* Transport
+* Can Drop a Ring Platform 
+* Ground Attack
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1249,7 +1424,31 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Radar
+* Transport
+* Prebuild Land Unit 
+* Ground Attack
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Weapons**
+|||
+|---|---|
+
+**Veteran levels**
+Coming Soon
 </td>
 <td> 
 
@@ -1286,7 +1485,22 @@ Coming Soon
 
 <table>
   <tr><td>
+This Orbital Unit is included in FBP Orbital. It is classified as a Civilian Freighter. The build description for this unit is:
+    
+> Coming Soon
 
+**Abilities**  
+* Energy and Mass Storage
+
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
 </td>
 <td> 
 
