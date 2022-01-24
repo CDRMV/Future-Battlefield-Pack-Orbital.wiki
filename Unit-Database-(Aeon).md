@@ -154,7 +154,6 @@ Build Categories:
 # Planetary Defenses
 <details>
 <summary> Anti Spaceship Cannon's </summary>
-### Tech 1 L.A.S.C
 
 <table>
   <tr><td>
@@ -205,9 +204,6 @@ Coming Soon
 
 </td></tr></table>
 
-
-### Tech 2 A.S.C
-
 <table>
   <tr><td>
 This Structure is included in FBP Orbital. It is classified as a Planetary Anti Spaceship Cannon. The build description for this unit is:
@@ -255,8 +251,6 @@ Coming Soon
 | Screenshots: | |
 
 </td></tr></table>
-
-### Tech 3 H.A.S.C
 
 <table>
   <tr><td>
@@ -310,7 +304,6 @@ Coming Soon
 
 <details>
 <summary> Anti Spaceship Support Cannon's </summary>
-### Tech 1 L.A.S.S.C
 
 <table>
   <tr><td>
@@ -361,8 +354,6 @@ Coming Soon
 
 </td></tr></table>
 
-### Tech 2 A.S.S.C
-
 <table>
   <tr><td>
 This Structure is included in FBP Orbital. It is classified as a Planetary Anti Spaceship Support Cannon. The build description for this unit is:
@@ -410,8 +401,6 @@ Coming Soon
 | Screenshots: | |
 
 </td></tr></table>
-
-### Tech 3 H.A.S.S.C
 
 <table>
   <tr><td>
@@ -467,7 +456,9 @@ Coming Soon
 ---------------------------------------------------------------
 
 # Dropable Structures
-## Ring Platform
+
+<details>
+<summary> Ring Platform </summary>
 
 <table>
   <tr><td>
@@ -524,10 +515,14 @@ Build Categories:
 
 </td></tr></table>
 
+</details>
+
 ---------------------------------------------------------------
 
 # Orbital Yards
-## Orbital Spaceship Yard
+
+<details>
+<summary> Orbital Spaceship Yard </summary>
 
 <table>
   <tr><td>
@@ -591,7 +586,10 @@ Coming Soon
 
 </td></tr></table>
 
-## Orbital Capital Spaceship Yard
+</details>
+
+<details>
+<summary> Orbital Capital Spaceship Yard </summary>
 
 <table>
   <tr><td>
@@ -654,6 +652,8 @@ Coming Soon
 | Screenshots: | |
 
 </td></tr></table>
+
+</details>
 
 ---------------------------------------------------------------
 
