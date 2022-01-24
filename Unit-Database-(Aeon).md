@@ -480,8 +480,8 @@ Coming Soon
 | Movement speed: ||
 | Fuel: ||
 | Elevation: ||
-| Transport Class | None |
-| Abilities | Hyperspace Drive |
+| Transport Class: | None |
+| Abilities: | Hyperspace Drive |
 | Weapons: | None |
 | Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
@@ -509,8 +509,8 @@ Coming Soon
 | Movement speed: ||
 | Fuel: ||
 | Elevation: ||
-| Transport Class | None |
-| Abilities | Hyperspace Drive |
+| Transport Class: | None |
+| Abilities: | Hyperspace Drive |
 | Weapons: | None |
 | Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
@@ -538,8 +538,8 @@ Coming Soon
 | Movement speed: ||
 | Fuel: ||
 | Elevation: ||
-| Transport Class | None |
-| Abilities | Hyperspace Drive |
+| Transport Class: | None |
+| Abilities: | Hyperspace Drive |
 | Weapons: | None |
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
@@ -570,8 +570,8 @@ Coming Soon
 | Movement speed: ||
 | Fuel: ||
 | Elevation: ||
-| Transport Class | Light |
-| Abilities |  |
+| Transport Class: | Light |
+| Abilities: |  |
 | Weapons: |  |
 | Description: | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
 | Screenshots: | |
@@ -602,8 +602,8 @@ Coming Soon
 | Movement speed: ||
 | Fuel: ||
 | Elevation: ||
-| Transport Class | Light |
-| Abilities |  |
+| Transport Class: | Light |
+| Abilities: |  |
 | Weapons: |  |
 | Description: | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.|
 | Screenshots: | |
@@ -618,10 +618,28 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 2 |
 | Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
-| Abilities | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
-| Buildable by | Random Tech 1 Land Unit | 
-| Description | An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br>It is armed with some Anti Starfighter and Ground Attack Weapons.|
-| Screenshots | |
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Energy storage: ||
+| Mass storage: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | Light |
+| Abilities: | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
+| Weapons: |  |
+| Prebuild Unit| Random Tech 1 Land Unit | 
+| Description: | An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br>It is armed with some Anti Starfighter and Ground Attack Weapons.|
+| Screenshots: | |
 
 ## Tech 2 Ring Platform Dropshuttle
 | <img src="images/UAFSF204_icon.png" width="100">  | Tech 2 Ring Platform Dropshuttle | 
@@ -630,7 +648,26 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 2 |
 | Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar)| 
-| Abilities | * Transport <br></br> * Drop a Ring Platform | 
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Energy storage: ||
+| Mass storage: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | Light |
+| Abilities: | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
+| Weapons: |  |
+| Prebuild Unit| None | 
 | Description | An modified Mysteria Dropshuttle.<br></br>This Unit is able to Drop an Ring Platform to the Planets Surface.|
 | Screenshots | |
 
@@ -641,10 +678,28 @@ Coming Soon
 | Faction | Aeon | 
 | Techlevel | 3 |
 | Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
-| Abilities | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
-| Prebuild Unit | Random Tech 2 Land Unit | 
-| Description | An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.|
-| Screenshots | |
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Energy storage: ||
+| Mass storage: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | Light |
+| Abilities: | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
+| Weapons: |  |
+| Prebuild Unit| Random Tech 1 or 2 Land Unit | 
+| Description: | An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.|
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
@@ -654,10 +709,28 @@ Coming Soon
 | Unit ID: | UASPT0200 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Buildable by | * Tradeport | 
-| Abilities | * Mobile Energy and Mass Storage | 
-| Description | Coming Soon|
-| Screenshots | |
+| Buildable by | * Tech 2 Spacestation (Tradeport) | 
+| Health: ||
+| Armour: ||
+| Energy cost: ||
+| Mass cost: ||
+| Build time: ||
+| Maintenance cost: ||
+| Build rate: ||
+| Energy storage: ||
+| Mass storage: ||
+| Vision radius: ||
+| Water vision radius: | None |
+| Radar radius: | |
+| Motion type: ||
+| Movement speed: ||
+| Fuel: ||
+| Elevation: ||
+| Transport Class: | Light |
+| Abilities: | * Mobile Energy and Mass storage| 
+| Weapons: |  |
+| Description: | Coming Soon|
+| Screenshots: | |
 
 ---------------------------------------------------------------
 
