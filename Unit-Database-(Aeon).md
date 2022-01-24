@@ -389,7 +389,7 @@ Coming Soon
 | Abilities | * Hangar <br></br> * Sensors (Radar) <br></br> * Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Building Options | * Starfighters <br></br>  * Starbombers |
 | Description | An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons. |
-| Screenshots | <img src="images/T2D.png" width="100">|
+| Screenshots | <img src="images/T2_D.png" width="100">|
 
 ## Tech 2 Cruiser 
 | <img src="images/UASP0202_icon.png" width="100"> | Cruiser | 
