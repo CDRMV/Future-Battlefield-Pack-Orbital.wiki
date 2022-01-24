@@ -92,7 +92,6 @@ Coming Soon
 # Planetary Yards
 ## Planetary Spaceship Yard
 <table>
-  <tr><th></th> <th></th></tr>
   <tr><td>
 
 </td>
@@ -127,7 +126,6 @@ Coming Soon
 ### Tech 1 L.A.S.C
 
 <table>
-  <tr><th></th> <th></th></tr>
   <tr><td>
 
 </td>
