@@ -354,7 +354,7 @@ Coming Soon
 | Weapons | | 
 | Abilities | * Sensors (Radar) <br></br>*  Planetary Bombardment <br></br> * Hyperspace Jump (Teleport) | 
 | Description | An small Spaceship, which is designed for fast Attack and Scout Tasks. |
-| Screenshots | <img src="images/T1Cov.png" width="100"> |
+| Screenshots | <img src="images/T1Covette.png" width="100"> |
 
 ## Tech 1 Frigate 
 | <img src="images/UASP0102_icon.png" width="100"> | Frigate (Spaceship) | 
