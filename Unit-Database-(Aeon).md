@@ -1554,6 +1554,7 @@ This Orbital Unit is included in FBP Orbital. It is classified as a Corvette. Th
 Avaiable Orders for this Unit are:
 
 |||||||
+|---|---|---|---|---|---|
 |<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="80" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/launchsf.png" width="80" title="Launch Squadrons"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="80" title="Hyperspace Drive"></a>||||
 |---|---|---|---|---|---|
 
