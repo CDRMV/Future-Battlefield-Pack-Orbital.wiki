@@ -1029,7 +1029,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
     
-> Coming Soon
+> An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.
 
 **Abilities**  
 * Engineering Suite
@@ -1076,7 +1076,6 @@ Build Categories:
 | Elevation: ||
 | Transport Class: | None |
 | Weapons: | None |
-| Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
 
 </td></tr></table>
@@ -1087,7 +1086,7 @@ Build Categories:
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
     
-> Coming Soon
+> An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.
 
 **Abilities**  
 * Engineering Suite
@@ -1134,7 +1133,6 @@ Build Categories:
 | Elevation: ||
 | Transport Class: | None |
 | Weapons: | None |
-| Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
 
 </td></tr></table>
@@ -1145,7 +1143,7 @@ Build Categories:
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
     
-> Coming Soon
+> An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.
 
 **Abilities**  
 * Engineering Suite
@@ -1193,7 +1191,6 @@ Build Categories:
 | Elevation: ||
 | Transport Class: | None |
 | Weapons: | None |
-| Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots: | |
 
 </td></tr></table>
@@ -1207,7 +1204,7 @@ Build Categories:
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Basic Starfighter. The build description for this unit is:
     
-> Coming Soon
+> The first Generation of an Aeon Starfighter. Armed with two light Laser Cannons to destroy enemy Starfighters.
 
 **Abilities**  
 * Radar
@@ -1250,7 +1247,6 @@ Coming Soon
 | Elevation: ||
 | Transport Class: | Light |
 | Weapons: |  |
-| Description: | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
 | Screenshots: | |
 
 </td></tr></table>
@@ -1264,7 +1260,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. It is classified as a Basic Starbomber. The build description for this unit is:
     
-> Coming Soon
+> The first Generation of an Aeon Starbomber. Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.
 
 **Abilities**  
 * Radar
@@ -1307,7 +1303,6 @@ Coming Soon
 | Elevation: ||
 | Transport Class: | Light |
 | Weapons: |  |
-| Description: | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.|
 | Screenshots: | |
 
 </td></tr></table>
