@@ -90,8 +90,8 @@ Coming Soon
 # Unit Statistics
 ---------------------------------------------------------------
 # Planetary Yards
-## Planetary Spaceship Yard
 <table>
+  <tr><th>## Planetary Spaceship Yard </th><th></th></tr>
   <tr><td>
 
 </td>
