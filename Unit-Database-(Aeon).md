@@ -498,7 +498,7 @@ Build Categories:
 | Faction: | Aeon | 
 | Techlevel: | 1 - 3 |
 | Buildable by |* Experimental Dropshuttle Carrier (Drop Capsule) <br></br> * Tech 3 Land Engineer (Only Tech 1)|
-| Health: |<img src="images/health.dds" width="25">|
+| Health: |<img src="images/Health.dds" width="25">|
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25">|
