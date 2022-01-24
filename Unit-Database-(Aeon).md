@@ -261,7 +261,7 @@ Coming Soon
 | Unit ID: | UASP0100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Can be built by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
+| Buildable by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
 | Description | An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots | |
 
@@ -271,7 +271,7 @@ Coming Soon
 | Unit ID: | UASP0200 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Buildable by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Description | An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots | |
 
@@ -281,7 +281,7 @@ Coming Soon
 | Unit ID: | UASP0300 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Buildable by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Description | An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.|
 | Screenshots | |
 
@@ -294,7 +294,7 @@ Coming Soon
 | Unit ID: | UAFSF100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Can be built by | Hangar | 
+| Buildable by | * Frigate (Hangar) <br></br>  * Destroyer (Hangar) <br></br> * Battleship (Hangar) <br></br> * Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) <br></br> * Spacestation (Hangar) <br></br> * Hangar Defense | 
 | Description | The first Generation of an Aeon Starfighter. <br></br>Armed with two light Laser Cannons to destroy enemy Starfighters.|
 | Screenshots | |
 
@@ -307,7 +307,7 @@ Coming Soon
 | Unit ID: | UAFSF101 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Can be built by | Hangar | 
+| Buildable by | * Frigate (Hangar) <br></br>  * Destroyer (Hangar) <br></br> * Battleship (Hangar) <br></br> * Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) <br></br> * Spacestation (Hangar) <br></br> * Hangar Defense| 
 | Description | The first Generation of an Aeon Starbomber. <br></br>Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.|
 | Screenshots | |
 
@@ -320,9 +320,9 @@ Coming Soon
 | Unit ID: | UAFSF203 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
+| Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
 | Abilities | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
-| Prebuild Unit | Random Tech 1 Land Unit | 
+| Buildable by | Random Tech 1 Land Unit | 
 | Description | An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br>It is armed with some Anti Starfighter and Ground Attack Weapons.|
 | Screenshots | |
 
@@ -332,7 +332,7 @@ Coming Soon
 | Unit ID: | UAFSF204 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar)| 
+| Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar)| 
 | Abilities | * Transport <br></br> * Drop a Ring Platform | 
 | Description | An modified Mysteria Dropshuttle.<br></br>This Unit is able to Drop an Ring Platform to the Planets Surface.|
 | Screenshots | |
@@ -343,7 +343,7 @@ Coming Soon
 | Unit ID: | UAFSF303 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Can be built by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
+| Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
 | Abilities | * Transport <br></br> * Prebuild Land Unit <br></br> * Drop Land Units| 
 | Prebuild Unit | Random Tech 2 Land Unit | 
 | Description | An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br>After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.|
@@ -357,7 +357,7 @@ Coming Soon
 | Unit ID: | UASPT0200 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | * Tradeport | 
+| Buildable by | * Tradeport | 
 | Abilities | * Mobile Energy and Mass Storage | 
 | Description | Coming Soon|
 | Screenshots | |
@@ -371,7 +371,7 @@ Coming Soon
 | Unit ID: | UASP0101 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Can be built by | Planetary Spaceship Yard and Orbital Spaceship Yard | 
+| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard  | 
 | Name | | 
 | Class | Corvette | 
 | Role | Scout | 
@@ -387,7 +387,7 @@ Coming Soon
 | Unit ID: | UASP0102 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard  | 
 | Name | | 
 | Class | Frigate | 
 | Role | Support | 
@@ -404,7 +404,7 @@ Coming Soon
 | Unit ID: | UASP0201 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard  | 
 | Name | | 
 | Class | Destroyer | 
 | Role | * Escort <br></br>  * Assault | 
@@ -421,7 +421,7 @@ Coming Soon
 | Unit ID: | UASP0202 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Buildable by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
 | Name | | 
 | Class | Cruiser | 
 | Role | * Escort <br></br> * Assault <br></br> * Long Distance Fire Support | 
@@ -438,7 +438,7 @@ Coming Soon
 | Unit ID: | UASP0203 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard  | 
 | Name | | 
 | Class | Interdictor | 
 | Role | * Escort <br></br> * Support <br></br> * Ambush | 
@@ -454,7 +454,7 @@ Coming Soon
 | Unit ID: | UASP0204 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard  | 
 | Name | | 
 | Class | Dropshuttle Carrier | 
 | Role | * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
@@ -471,7 +471,7 @@ Coming Soon
 | Unit ID: | UASP0205 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Can be built by | Planetary Spaceship Yard <br></br>  Orbital Spaceship Yard | 
+| Buildable by | * Planetary Spaceship Yard <br></br>  * Orbital Spaceship Yard | 
 | Name | | 
 | Class | Military Freighter | 
 | Role | * Escort <br></br>  * Support | 
@@ -487,7 +487,7 @@ Coming Soon
 | Unit ID: | UASP0302 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Can be built by | Orbital Capital Spaceship Yard | 
+| Buildable by | Orbital Capital Spaceship Yard | 
 | Name | | 
 | Class | Battleship | 
 | Role |  * Assault <br></br> * Long Distance Fire Support <br></br> * Planetary Bombardment| 
@@ -504,7 +504,7 @@ Coming Soon
 | Unit ID: | UASP0304 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Can be built by | Orbital Capital Spaceship Yard | 
+| Buildable by | Orbital Capital Spaceship Yard | 
 | Name | | 
 | Class | Dropshuttle Carrier | 
 | Role | * Assault <br></br> * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
@@ -525,7 +525,7 @@ Coming Soon
 | Unit ID: | UASP0404 | 
 | Faction | Aeon | 
 | Techlevel | Experimental |
-| Can be built by | Orbital Capital Spaceship Yard | 
+| Buildable by | Orbital Capital Spaceship Yard | 
 | Name | | 
 | Class | Experimental Dropshuttle Carrier | 
 | Role | * Assault <br></br> * Drop Vehicle Carrier <br></br> * Planetary Bombardment | 
