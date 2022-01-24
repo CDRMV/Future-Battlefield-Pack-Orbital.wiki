@@ -5,8 +5,8 @@ However some Abilites have get a new Icon instead of using the stock one.
 That means the new Icon replace the new one.   
 
 # Overview
-|<a href="#hyperspace-drive" target="_blank"><img src="images/abil_icon.png" width="80" title="Hyperspace Drive"></a>| |
-|-------------------------|-------------------------|
+|<a href="#hyperspace-drive" target="_blank"><img src="images/abil_icon.png" width="80" title="Hyperspace Drive"></a>| <a href="#deflector-shield" target="_blank"><img src="images/abil_icon.png" width="80" title="Deflector Shield"></a> | <a href="#launch-squadrons" target="_blank"><img src="images/abil_icon.png" width="80" title="Launch Squadrons"></a>|
+|-------------------------|-------------------------|-------------------------|
 
 -----------------------------------------------------------------------------------------------
 
