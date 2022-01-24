@@ -982,6 +982,7 @@ Coming Soon
 | Screenshots: | |
 
 </td></tr></table>
+</details>
 
 <details>
 <summary> Tech 3 </summary>
