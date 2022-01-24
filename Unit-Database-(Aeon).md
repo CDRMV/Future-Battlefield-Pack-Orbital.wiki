@@ -2242,8 +2242,10 @@ Coming Soon
 
 </details>
 
+#  Experimental
+
 <details>
-<summary> Experimentals </summary>
+<summary> Spaceships </summary>
 
 <table>
   <tr><td>
@@ -2320,11 +2322,15 @@ Coming Soon
 </td></tr></table>
 </details>
 
-<details>
-<summary> Titans </summary>
-</details>
+#  Titan
 
 <details>
-<summary> Hero </summary>
+<summary> Spaceships </summary>
+</details>
+
+#  Hero
+
+<details>
+<summary> Spaceships </summary>
 </details>
 
