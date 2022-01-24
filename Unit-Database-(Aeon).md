@@ -97,7 +97,7 @@ Coming Soon
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
 | Faction: | Aeon | 
 | Techlevel: | 1 - 3 |
-| Buildable by |* Tech 1 Land Engineer <br></br> (Only Tech 1)|
+| Buildable by |* Tech 1 Land Engineer (Only Tech 1)|
 | Health: ||
 | Armour: ||
 | Energy cost: ||
