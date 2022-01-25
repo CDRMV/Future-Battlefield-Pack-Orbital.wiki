@@ -3,7 +3,7 @@
 <table>
   <tr><td>
 
-| <img src="images/UAFSF101_icon.png" width="100">  | Tech 1 Basic Starbomber |  
+| <img src="images/UAFSF101_icon.png" width="100">  | Tech 1 <br></br> Basic Starbomber |  
 |---|---|
 
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Basic Starbomber. <br></br> The build description for this unit is:
