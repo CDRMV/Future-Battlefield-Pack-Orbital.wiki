@@ -1,8 +1,6 @@
 [Home](home)  
-
 ## Annoucements
-[Early Access](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Early-Access-Update-(Article))    
-
+[Early Access Updates](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Early-Access-Update-(Article))    
 ## Unit Databases 
 [Aeon](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Aeon))  
 [Cybran](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Cybran))  
