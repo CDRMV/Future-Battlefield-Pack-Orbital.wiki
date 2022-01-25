@@ -102,7 +102,7 @@ This Structure is included in FBP Orbital. <br></br> It is classified as a Plane
 > Comming Soon
 
 **Adjacency**  
-This Unit uses the Category SIZE16 for adjacency effects from other Units. <br></br> If necessary, it can be surrounded by 16 other structures. <br></br> However these Structures should have the Size of an Tech 1 Power Generator <br></br> to generate the correct Buff effects.
+This Unit uses the Category SIZE16 for adjacency effects from other Units. <br></br> If necessary, it can be surrounded by 16 other structures. <br></br> However these Structures should have the Size of <br></br> an Tech 1 Power Generator to generate the correct Buff effects.
 
 **Abilities**  
 * Upgradable 
@@ -117,7 +117,7 @@ Avaiable Orders for this Unit are:
 Comming Soon
 
 **Engineering**  
-Some build categories are only available after upgrade.
+Some build categories are only available after upgrade. <br></br>
 Build Categories:
 
 * BUILDBYTIER1PLANETARYSPACESHIPYARD
