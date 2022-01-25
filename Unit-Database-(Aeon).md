@@ -131,7 +131,6 @@ Build Categories:
 </td>
 <td> 
 
-| |  | 
 | --------------- | --------------- | 
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
 | Faction: | Aeon | 
@@ -149,7 +148,6 @@ Build Categories:
 | Buildable layers: ||
 | Weapons: | None |
 | Upgradeable: | Yes |
-| Screenshots: | |  
 
 </td></tr></table>
 
