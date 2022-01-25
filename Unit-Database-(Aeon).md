@@ -1689,7 +1689,7 @@ This Orbital Unit is included in FBP Orbital. It is classified as a Frigate. The
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
-|<img src="images/Attack.dds" width="50" title="Attack">||||||
+|<img src="images/guard.dds" width="50" title="Attack">||||||
 |---|---|---|---|---|---|
 |<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/launchsf.png" width="50" title="Launch Squadrons"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>||||
 
