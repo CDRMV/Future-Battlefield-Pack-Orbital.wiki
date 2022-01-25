@@ -3,7 +3,7 @@
 <table>
   <tr><td>
 
-| <img src="images/UABAOSC300_icon.png" width="100"> | Heavy Anti Spaceship Support Cannon <br></br> (H.A.S.S.C)| 
+| <img src="images/UABAOSC300_icon.png" width="100"> | Tech 3 <br></br> Heavy Anti Spaceship Support Cannon <br></br> (H.A.S.S.C)| 
 |---|---|
 
 This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Heavy Anti Spaceship <br></br> Support Cannon. The build description for this unit is:
