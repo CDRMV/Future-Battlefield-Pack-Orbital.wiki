@@ -1677,7 +1677,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Corvette. <br></br> The build description for this unit is:
     
-> An small Spaceship, which is designed for fast Attack and Scout Tasks.
+> An small Spaceship, <br></br> which is designed for fast Attack and Scout Tasks.
 
 **Abilities**  
 * Deflector Shield
@@ -1750,7 +1750,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Frigate. <br></br> The build description for this unit is:
     
-> An basic Spaceship, which comes with an integrated Hangar and a huge amount of Light Anti Spaceship Turrets.
+> An basic Spaceship, <br></br> which comes with an integrated Hangar and a huge amount of <br></br> Light Anti Spaceship Turrets.
 
 **Abilities** 
 * Deflector Shield 
@@ -1821,9 +1821,11 @@ Coming Soon
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Destroyer. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Destroyer. <br></br> The build description for this unit is:
     
-> An medium Spaceship. It has an Hangar, powerful Anti Spaceship and Starfighter Weapons.
+> An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons.
 
 **Abilities**  
 * Deflector Shield
@@ -1854,6 +1856,7 @@ Build Categories:
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -1894,9 +1897,11 @@ Coming Soon
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Cruiser. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Cruiser. <br></br> The build description for this unit is:
     
-> An medium Spaceship. It has an Hangar, powerful Anti Spaceship, Anti Starfighter and Long Distance Weapons.
+> An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship, <br></br> Anti Starfighter and Long Distance Weapons.
 
 **Abilities**  
 * Deflector Shield
@@ -1927,6 +1932,7 @@ Build Categories:
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -1967,9 +1973,11 @@ Coming Soon
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Interdictor. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Interdictor. <br></br> The build description for this unit is:
     
-> An special Spaceship. It has an integrated Gravity Generator, which is able to interupt enemy Hyperspace Technologies. It is armed with powerful Anti Spaceship Weapons and an improved Shield.
+> An special Spaceship. <br></br> It has an integrated Gravity Generator, <br></br> which is able to interupt enemy Hyperspace Technologies. <br></br> It is armed with powerful Anti Spaceship Weapons and an improved Shield.
 
 **Abilities**  
 * Deflector Shield
@@ -1994,6 +2002,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
