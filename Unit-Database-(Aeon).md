@@ -131,8 +131,9 @@ Build Categories:
 </td>
 <td> 
 
-| Unit ID's: | UAB0106, UAB0206, UAB0306 | 
+|||
 | --------------- | --------------- | 
+| Unit ID's: | UAB0106, UAB0206, UAB0306 | 
 | Faction: | Aeon | 
 | Techlevel: | 1 - 3 |
 | Buildable by |* Tech 1 Land Engineer (Only Tech 1)|
@@ -193,8 +194,9 @@ Coming Soon
 </td>
 <td> 
 
-| Unit ID: | UABAOC100 | 
+|||
 | --------------- | --------------- | 
+| Unit ID: | UABAOC100 | 
 | Faction: | Aeon | 
 | Techlevel: | 1 |
 | Buildable by |* Tech 1 Land Engineer <br></br> * Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
@@ -246,7 +248,7 @@ Coming Soon
 </td>
 <td> 
 
-| | | 
+|||
 | --------------- | --------------- | 
 | Unit ID: | UABAOC200 | 
 | Faction: | Aeon | 
@@ -263,7 +265,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: ||
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -318,7 +319,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: ||
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -378,7 +378,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: ||
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -433,7 +432,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: ||
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -488,7 +486,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: ||
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -558,7 +555,6 @@ Build Categories:
 | Weapons: | None |
 | Upgradeable: | 1 - 3 |
 | Special Feature: | Dropable and Buildable |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -635,7 +631,6 @@ Coming Soon
 | Weapons: ||
 | Upgradeable: | 1 - 3 |
 | Special Feature: | Additonal Defenses |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -708,7 +703,6 @@ Coming Soon
 | Weapons: ||
 | Upgradeable: | 1 - 3 |
 | Special Feature: | Additonal Defenses |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -787,7 +781,6 @@ Coming Soon
 | Weapons: ||
 | Upgradeable: | With Enhancements |
 | Special Feature: | Enhancement Upgrades |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -851,7 +844,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: ||
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -906,7 +898,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: ||
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -966,7 +957,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: ||
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1021,7 +1011,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: ||
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1076,7 +1065,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: ||
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 </details>
@@ -1135,7 +1123,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: ||
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1205,7 +1192,6 @@ Build Categories:
 | Elevation: ||
 | Transport Class: | None |
 | Weapons: | None |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1272,7 +1258,6 @@ Build Categories:
 | Elevation: ||
 | Transport Class: | None |
 | Weapons: | None |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1340,7 +1325,6 @@ Build Categories:
 | Elevation: ||
 | Transport Class: | None |
 | Weapons: | None |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1407,7 +1391,6 @@ Coming Soon
 | Elevation: ||
 | Transport Class: | Light |
 | Weapons: |  |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1482,7 +1465,6 @@ Coming Soon
 | Elevation: ||
 | Transport Class: | Light |
 | Weapons: |  |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1565,7 +1547,6 @@ Coming Soon
 | Transport Class: | Light |
 | Weapons: |  |
 | Prebuild Unit| Random Tech 1 Land Unit | 
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1628,7 +1609,6 @@ Coming Soon
 | Transport Class: | Light |
 | Weapons: |  |
 | Prebuild Unit| None | 
-| Screenshots | |
 
 </td></tr></table>
 
@@ -1695,7 +1675,6 @@ Coming Soon
 | Transport Class: | Light |
 | Weapons: |  |
 | Prebuild Unit| Random Tech 1 or 2 Land Unit | 
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1758,7 +1737,6 @@ Coming Soon
 | Elevation: ||
 | Transport Class: | Light |
 | Weapons: |  |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1839,7 +1817,6 @@ Coming Soon
 | Transport Class: | |
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
-| Screenshots: |<img src="images/T1Cov.PNG" width="25"> |
 
 </td></tr></table>
 
@@ -1918,7 +1895,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters <br></br>  * Starbombers |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -1998,7 +1974,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters <br></br>  * Starbombers |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -2078,7 +2053,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters <br></br>  * Starbombers |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -2151,7 +2125,6 @@ Coming Soon
 | Transport Class: | |
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -2231,7 +2204,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Dropshuttles |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -2307,7 +2279,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Dropshuttles |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -2380,7 +2351,6 @@ Coming Soon
 | Transport Class: | |
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -2461,7 +2431,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters <br></br>  * Starbombers |
-| Screenshots: | |
 
 </td></tr></table>
 
@@ -2549,7 +2518,6 @@ Coming Soon
 | Defense Systems: | Deflector Shield | 
 | Weapons: | | 
 | Building Options: | * Starfighters<br></br> * Starbombers<br></br> * Dropshuttles<br></br> * Deroy's (Drop Capsule) |
-| Screenshots: | |
 
 </td></tr></table>
 </details>
