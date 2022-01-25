@@ -927,12 +927,12 @@ Coming Soon
 | <img src="images/UASOS2003_icon.png" width="100"> | Long Range Defense Platform | 
 |---|---|
 
-This Structure is included in FBP Orbital. It is classified as a Orbital Long Range Defense Platform. The build description for this unit is:
+This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Long Range Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
 
 **Adjacency**  
-This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space. 
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -1361,6 +1361,10 @@ Build Categories:
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 Basic Starfighter |  
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Basic Starfighter. <br></br> The build description for this unit is:
     
 > The first Generation of an Aeon Starfighter. <br></br> Armed with two light Laser Cannons to destroy enemy Starfighters.
@@ -1387,7 +1391,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 Basic Starfighter | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF100 | 
 | Faction | Aeon | 
@@ -1432,6 +1436,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UAFSF101_icon.png" width="100">  | Tech 1 Basic Starbomber |  
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Basic Starbomber. <br></br> The build description for this unit is:
     
 > The first Generation of an Aeon Starbomber. Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.
@@ -1458,7 +1466,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UAFSF101_icon.png" width="100">  | Tech 1 Basic Starbomber | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF101 | 
 | Faction | Aeon | 
@@ -1507,6 +1515,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UAFSF203_icon.png" width="100">  | Tech 2 Dropshuttle | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle. <br></br> The build description for this unit is:
     
 > An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br> After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.
@@ -1536,7 +1548,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UAFSF203_icon.png" width="100">  | Tech 2 Dropshuttle | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF203 | 
 | Faction | Aeon | 
@@ -1565,6 +1577,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UAFSF204_icon.png" width="100">  | Tech 2 Ring Platform Dropshuttle | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle. <br></br> The build description for this unit is:
     
 > An modified Mysteria Dropshuttle. <br></br> This Unit is able to Drop an Ring Platform to the Planets Surface.
@@ -1594,7 +1610,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UAFSF204_icon.png" width="100">  | Tech 2 Ring Platform Dropshuttle | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF204 | 
 | Faction | Aeon | 
@@ -1629,6 +1645,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UAFSF303_icon.png" width="100">  | Tech 3 Dropshuttle | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle. <br></br> The build description for this unit is:
     
 > An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br> After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.
@@ -1658,7 +1678,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UAFSF303_icon.png" width="100">  | Tech 3 Dropshuttle | 
+||| 
 | --------------- | --------------- | 
 | Unit ID: | UAFSF303 | 
 | Faction | Aeon | 
@@ -1696,6 +1716,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASPT0200_icon.png" width="100">  | Freighter | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Civilian Freighter. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -1716,7 +1740,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASPT0200_icon.png" width="100">  | Freighter | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASPT0200 | 
 | Faction | Aeon | 
@@ -1755,6 +1779,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0101_icon.png" width="100"> | Tech 1 Corvette | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Corvette. <br></br> The build description for this unit is:
     
 > An small Spaceship, <br></br> which is designed for fast Attack and Scout Tasks.
@@ -1790,7 +1818,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASP0101_icon.png" width="100"> | Corvette | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0101 | 
 | Faction | Aeon | 
@@ -1828,6 +1856,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0102_icon.png" width="100"> | Tech 1 Frigate | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Frigate. <br></br> The build description for this unit is:
     
 > An basic Spaceship, <br></br> which comes with an integrated Hangar and a huge amount of <br></br> Light Anti Spaceship Turrets.
@@ -1864,7 +1896,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASP0102_icon.png" width="100"> | Frigate (Spaceship) | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0102 | 
 | Faction | Aeon | 
@@ -1903,6 +1935,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0201_icon.png" width="100"> | Tech 2 Destroyer | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Destroyer. <br></br> The build description for this unit is:
     
 > An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons.
@@ -1940,7 +1976,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASP0201_icon.png" width="100"> | Destroyer | 
+| | | 
 | --------------- | --------------- |
 | Unit ID: | UASP0201 | 
 | Faction | Aeon | 
@@ -1979,6 +2015,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0202_icon.png" width="100"> | Tech 2 Cruiser | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Cruiser. <br></br> The build description for this unit is:
     
 > An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter <br></br> and Long Distance Weapons.
@@ -2016,7 +2056,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASP0202_icon.png" width="100"> | Cruiser | 
+||| 
 | --------------- | --------------- | 
 | Unit ID: | UASP0202 | 
 | Faction | Aeon | 
@@ -2055,6 +2095,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0203_icon.png" width="100"> | Tech 2 Interdictor | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Interdictor. <br></br> The build description for this unit is:
     
 > An special Spaceship. <br></br> It has an integrated Gravity Generator, <br></br> which is able to interupt enemy Hyperspace Technologies. <br></br> It is armed with powerful Anti Spaceship Weapons and an improved Shield.
@@ -2086,7 +2130,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASP0203_icon.png" width="100"> | Interdictor | 
+||| 
 | --------------- | --------------- | 
 | Unit ID: | UASP0203 | 
 | Faction | Aeon | 
@@ -2124,6 +2168,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0204_icon.png" width="100"> | Tech 2 Dropshuttle Carrier | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle Carrier. <br></br> The build description for this unit is:
     
 > An medium Transport Spaceship. <br></br> It has an large Hangar to produce and storage Dropshuttles. <br></br> The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br> The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br> However it is still enough to support an ongoing Invasion with Planetary Bombardment.
@@ -2161,7 +2209,7 @@ Coming Soon
 </td>
 <td> 
  
-| <img src="images/UASP0204_icon.png" width="100"> | Dropshuttle Carrier | 
+||| 
 | --------------- | --------------- | 
 | Unit ID: | UASP0204 | 
 | Faction | Aeon | 
@@ -2195,6 +2243,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0304_icon.png" width="100"> | Tech 3 Dropshuttle Carrier | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle Carrier. <br></br> The build description for this unit is:
     
 > An heavy Transport Spaceship. <br></br> It has an larger Hangar to produce and storage Dropshuttles. <br></br> The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br> The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br> However it is still enough to support an ongoing Invasion with Planetary Bombardment.
@@ -2233,7 +2285,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASP0304_icon.png" width="100"> | Dropshuttle Carrier | 
+||| 
 | --------------- | --------------- | 
 | Unit ID: | UASP0304 | 
 | Faction | Aeon | 
@@ -2272,6 +2324,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0205_icon.png" width="100"> | Tech 2 Fleet Support | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Fleet Support. <br></br> The build description for this unit is:
     
 > An medium Fleet Support Spaceship. <br></br> It is able to give some Boosts to nearby Spaceships, <br></br> which can be effective in several Situations.
@@ -2303,7 +2359,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASP0205_icon.png" width="100"> | Fleet Support | 
+||| 
 | --------------- | --------------- |
 | Unit ID: | UASP0205 | 
 | Faction | Aeon | 
@@ -2341,6 +2397,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0302_icon.png" width="100"> | Tech 3 Battleship | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Battleship. <br></br> The build description for this unit is:
     
 > An heavy Space Battleship. <br></br> It has access to an Hangar to produce and storage small Space Vessels like Starfighters. <br></br> It is armed with powerful Anti Spaceship, Anti Starfighter <br></br> and medium Planetary Bombardment Weapons.
@@ -2379,7 +2439,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASP0302_icon.png" width="100"> | Battleship | 
+||| 
 | --------------- | --------------- | 
 | Unit ID: | UASP0302 | 
 | Faction | Aeon | 
@@ -2420,6 +2480,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0404_icon.png" width="100"> | Experimental Dropshuttle Carrier | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Experimental Dropshuttle Carrier. <br></br> The build description for this unit is:
     
 > An very large Transport Spaceship. <br></br> It has a large Hangar to produce and storage Dropshuttles. <br></br> The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br> Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots. <br></br> It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. <br></br> However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment.
@@ -2463,7 +2527,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASP0404_icon.png" width="100"> | Experimental Dropshuttle Carrier | 
+||| 
 | --------------- | --------------- | 
 | Unit ID: | UASP0404 | 
 | Faction | Aeon | 
