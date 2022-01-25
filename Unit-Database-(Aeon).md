@@ -1928,7 +1928,7 @@ This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a De
 > An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons.
 
 **Background Story** 
-> During the Infinite War, it turned out that the Corvettes and Frigates <br></br> of the Royal Orbital Armada of the Aeon <br></br> were becoming more and more obsolete <br></br> due to the increasing demands in space combat <br></br>against the other factions. <br></br> Therefore, many experiences flowed into <br></br> the construction of a new generation of destroyers. <br></br> The destroyers of the ... Class <br></br> is one of them that emerged from this project. <br></br> Compared to older spaceships, <br></br> the destroyer has a variety of improved weapon systems <br></br> and a stronger deflector shield
+> During the Infinite War, it turned out that the Corvettes and Frigates <br></br> of the Royal Orbital Armada of the Aeon <br></br> were becoming more and more obsolete <br></br> due to the increasing demands in space combat <br></br>against the other factions. <br></br> Therefore, many experiences flowed into <br></br> the construction of a new generation of destroyers. <br></br> The destroyers of the ... Class <br></br> is one of them that emerged from this project. <br></br> Compared to older spaceships, <br></br> the destroyer has a variety of improved weapon systems <br></br> and a stronger deflector shield.
 
 **Abilities**  
 * Deflector Shield
@@ -2011,6 +2011,9 @@ Coming Soon
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Cruiser. <br></br> The build description for this unit is:
     
 > An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter <br></br> and Long Distance Weapons.
+
+**Background Story** 
+> This cruiser was originally developed for use <br></br> against the Zeneta pirates in the Henea Nebula. <br></br> But after the outbreak of the infinite war, <br></br> it was commissioned to the royal orbital armada of the Aeon <br></br> as a long-range support spacecraft. <br></br> With the recently developed Hyana energy drones, <br></br> the older weapons of the Zisor type have been completely replaced.
 
 **Abilities**  
 * Deflector Shield
