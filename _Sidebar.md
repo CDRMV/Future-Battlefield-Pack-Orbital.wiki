@@ -25,4 +25,4 @@ Addons
 
 ***
 
-[Back to Main Page](home) 
+[Back to Wiki Home Page](home) 
