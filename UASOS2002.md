@@ -27,7 +27,7 @@ Avaiable Orders for this Unit are:
 Coming Soon
 
 **Engineering**  
-Some build categories are only available after upgrade.
+Some build categories are only available after upgrade. <br></br>
 Build Categories:
 
 * BUILDBYTIER1ORBITALSPACESHIPYARD 
