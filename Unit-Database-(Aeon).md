@@ -98,8 +98,12 @@ Coming Soon
 <table>
   <tr><td>
 
+<center>
+
 |<img src="images/UAB0106_icon.png" width="100">|Planetary Spaceship Yard|
 |---|---|
+
+</center>
 
 This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Spaceship Yard. <br></br> The build description for this unit is:
     
@@ -131,7 +135,7 @@ Build Categories:
 </td>
 <td> 
  
-| <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard || 
+| <img src="images/UAB0106_icon.png" width="100"> | Planetary Spaceship Yard | 
 | --------------- | --------------- | 
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
 | Faction: | Aeon | 
