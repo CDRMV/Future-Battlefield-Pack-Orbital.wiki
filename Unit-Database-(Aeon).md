@@ -1792,6 +1792,9 @@ Coming Soon
 </td>
 <td> 
 
+|<img src="images/T1Cov.PNG" width="300">| 
+|---|
+
 | | | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0101 | 
