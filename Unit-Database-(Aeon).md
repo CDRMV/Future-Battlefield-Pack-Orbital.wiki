@@ -1761,6 +1761,9 @@ This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Co
     
 > An small Spaceship, <br></br> which is designed for fast Attack and Scout Tasks.
 
+**Background Story** 
+> The Corvette is one of the first commissioned spacecraft <br></br> of the Royal Orbital Armada of the Aeon. <br></br> The first missions took place <br></br> already in the time of the infinite war. <br></br> However, the nature of the missions are mostly limited to reconnaissance and rapid raids.
+
 **Abilities**  
 * Deflector Shield
 * Radar
@@ -1839,6 +1842,9 @@ Coming Soon
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Frigate. <br></br> The build description for this unit is:
     
 > An basic Spaceship, <br></br> which comes with an integrated Hangar and a huge amount of <br></br> Light Anti Spaceship Turrets.
+
+**Background Story** 
+> Originally planned as a light civilian passenger spaceship, <br></br> this Spaceship was militarized by the Royal Administration of Military Technology <br></br> of the Aeon and commissioned as a frigate. Therefore, the frigates belong to the first spaceships <br></br> of the Royal Orbital Armada of the Aeon. <br></br> Although these ships were slower than Corvettes, <br></br> they were able to win many missions due to their <br></br> higher firepower of their primary weapon systems <br></br> as well as the squadrons of starfighters and bombers.
 
 **Abilities** 
 * Deflector Shield 
