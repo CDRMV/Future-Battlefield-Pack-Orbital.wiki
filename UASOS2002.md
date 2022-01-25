@@ -35,7 +35,7 @@ Build Categories:
 * BUILTBYTIER2ORBITALHANGARBAY 
 * BUILTBYTIER2ORBITALTRADEPORT 
 
-**Weapons**
+**Weapons** <br></br>
 Weapons are available after each Enhancement Upgrade 
 |||
 |---|---|
