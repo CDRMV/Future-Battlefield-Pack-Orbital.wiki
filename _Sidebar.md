@@ -1,4 +1,6 @@
 [Home](home)
+
+![FBPO Logo](images/FBPO_icon.png)
   
 ### Annoucements
 [Early Access Updates](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Early-Access-Update-(Article))    
