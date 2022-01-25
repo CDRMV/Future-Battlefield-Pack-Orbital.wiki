@@ -97,7 +97,8 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
-This Structure is included in FBP Orbital. It is classified as a Planetary Spaceship Yard. The build description for this unit is:
+This Structure is included in FBP Orbital. 
+It is classified as a Planetary Spaceship Yard. The build description for this unit is:
     
 > Comming Soon
 
