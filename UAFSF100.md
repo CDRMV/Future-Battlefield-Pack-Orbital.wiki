@@ -3,7 +3,7 @@
 <table>
   <tr><td>
 
-| <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 Basic Starfighter |  
+| <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 <br></br> Basic Starfighter |  
 |---|---|
 
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Basic Starfighter. <br></br> The build description for this unit is:
