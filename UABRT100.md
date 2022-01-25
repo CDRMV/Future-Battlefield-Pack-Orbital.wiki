@@ -41,7 +41,7 @@ Build Categories:
 | Unit ID's: | UABRT100 <br></br> UABRT200 <br></br> UABRT300 | 
 | Faction: | Aeon | 
 | Techlevel: | 1 - 3 |
-| Buildable by |Experimental Dropshuttle Carrier (Drop Capsule) <br></br> Land Engineer (Tech 1)|
+| Buildable by |Experimental Dropshuttle Carrier <br></br> (As Drop Capsule) <br></br> Land Engineer (Tech 1)|
 | Health: ||
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
