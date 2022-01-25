@@ -8,8 +8,8 @@
 [Early Access Version](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Installation)
 
 ### Unit Databases 
-| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Aeon-Database" target="_blank"><img src="images/aeon_logo.png" width="50"></a> | 
-|---| 
+| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Aeon-Database" target="_blank"><img src="images/aeon_logo.png" width="50"></a> | In Progress | 
+|---|---| 
 | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Cybran-Database" target="_blank"><img src="images/cybran_logo.png" width="50"></a> |
 | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/UEF-Database" target="_blank"><img src="images/uef_logo.png" width="50"></a> |
 | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Seraphim-Database" target="_blank"><img src="images/seraphim_logo.png" width="50"></a> |
