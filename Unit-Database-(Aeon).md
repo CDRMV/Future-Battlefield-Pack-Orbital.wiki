@@ -339,12 +339,12 @@ Coming Soon
 | <img src="images/UABAOSC100_icon.png" width="100"> | Light Anti Spaceship Support Cannon (L.A.S.S.C)| 
 |---|---|
 
-This Structure is included in FBP Orbital. It is classified as a Planetary Light Anti Spaceship Support Cannon. The build description for this unit is:
+This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Light Anti Spaceship Support Cannon. <br></br> The build description for this unit is:
     
 > Coming Soon
 
 **Adjacency**  
-This Unit uses the Category SIZE4 for adjacency effects from other Units. If necessary, it can be surrounded by 4 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+This Unit uses the Category SIZE4 for adjacency effects from other Units. <br></br> If necessary, it can be surrounded by 4 other structures. <br></br> However these Structures should have the Size of an <br></br> Tech 1 Power Generator to generate the correct Buff effects.
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -509,6 +509,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Ring Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -539,7 +543,7 @@ Build Categories:
 </td>
 <td> 
 
-| <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID's: | UABRT100, UABRT200, UABRT300 | 
 | Faction: | Aeon | 
@@ -575,6 +579,10 @@ Build Categories:
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASOS1000_icon.png" width="100"> | Orbital Spaceship Yard | 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Spaceship Yard. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -612,7 +620,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASOS1000_icon.png" width="100"> | Orbital Spaceship Yard | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1000, UASOS2000, UASOS3000 | 
 | Faction: | Aeon | 
@@ -644,6 +652,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASOS1001_icon.png" width="100">  | Orbital Capital Spaceship Yard | 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Capital Spaceship Yard. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -681,7 +693,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASOS1001_icon.png" width="100">  | Orbital Capital Spaceship Yard | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID's: | UASOS1001, UASOS2001, UASOS3001 | 
 | Faction: | Aeon | 
@@ -716,6 +728,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASOS2002_icon.png" width="100">  | Tech 2 Spacestation | 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Spacestation. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -756,7 +772,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASOS2002_icon.png" width="100">  | Tech 2 Spacestation | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2002 | 
 | Faction: | Aeon | 
@@ -792,6 +808,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASOS1003_icon.dds" width="100"> | Defense Platform | 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -818,7 +838,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASOS1003_icon.dds" width="100"> | Defense Platform | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS1003 | 
 | Faction: | Aeon | 
@@ -843,6 +863,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASOS1004_icon.dds" width="100"> | Anti Starfighter Defense Platform | 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Anti Starfighter Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -869,7 +893,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASOS1004_icon.dds" width="100"> | Anti Starfighter Defense Platform | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS1004 | 
 | Faction: | Aeon | 
@@ -899,6 +923,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASOS2003_icon.png" width="100"> | Long Range Defense Platform | 
+|---|---|
+
 This Structure is included in FBP Orbital. It is classified as a Orbital Long Range Defense Platform. The build description for this unit is:
     
 > Coming Soon
@@ -925,7 +953,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASOS2003_icon.png" width="100"> | Long Range Defense Platform | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2003 | 
 | Faction: | Aeon | 
@@ -950,6 +978,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASOS2004_icon.png" width="100"> | Anti Starfighter Defense Platform | 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Anti Starfighter Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -976,7 +1008,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASOS2004_icon.png" width="100"> | Anti Starfighter Defense Platform | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2004 | 
 | Faction: | Aeon | 
@@ -1001,6 +1033,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASOS2005_icon.png" width="100"> | Defense Platform | 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -1027,7 +1063,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASOS2005_icon.png" width="100"> | Defense Platform | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS2005 | 
 | Faction: | Aeon | 
@@ -1056,6 +1092,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASOS3003_icon.png" width="100"> | Multi Defense Platform | 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Multi Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -1082,7 +1122,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UASOS3003_icon.png" width="100"> | Multi Defense Platform | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASOS3003 | 
 | Faction: | Aeon | 
@@ -1116,6 +1156,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0100_icon.png" width="100">  | Tech 1 Orbital Engineer | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Orbital Engineer. <br></br> The build description for this unit is:
     
 > An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.
@@ -1142,7 +1186,7 @@ Build Categories:
 </td>
 <td> 
 
-| <img src="images/UASP0100_icon.png" width="100">  | Tech 1 Orbital Engineer | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0100 | 
 | Faction: | Aeon | 
@@ -1178,6 +1222,10 @@ Build Categories:
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0200_icon.png" width="100"> | Tech 2 Orbital Engineer | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Orbital Engineer. <br></br> The build description for this unit is:
     
 > An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.
@@ -1205,7 +1253,7 @@ Build Categories:
 </td>
 <td> 
 
-| <img src="images/UASP0200_icon.png" width="100"> | Tech 2 Orbital Engineer | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0200 | 
 | Faction: | Aeon | 
@@ -1241,6 +1289,10 @@ Build Categories:
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UASP0300_icon.png" width="100"> | Tech 3 Orbital Engineer | 
+|---|---|
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Orbital Engineer. <br></br> The build description for this unit is:
     
 > An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.
@@ -1269,7 +1321,7 @@ Build Categories:
 </td>
 <td> 
 
-| <img src="images/UASP0300_icon.png" width="100"> | Tech 3 Orbital Engineer | 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UASP0300 | 
 | Faction: | Aeon | 
