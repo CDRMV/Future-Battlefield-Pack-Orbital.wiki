@@ -131,8 +131,8 @@ Build Categories:
 </td>
 <td> 
 
-| --------------- | --------------- | 
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
+| --------------- | --------------- | 
 | Faction: | Aeon | 
 | Techlevel: | 1 - 3 |
 | Buildable by |* Tech 1 Land Engineer (Only Tech 1)|
@@ -193,9 +193,8 @@ Coming Soon
 </td>
 <td> 
 
-|  |  | 
-| --------------- | --------------- | 
 | Unit ID: | UABAOC100 | 
+| --------------- | --------------- | 
 | Faction: | Aeon | 
 | Techlevel: | 1 |
 | Buildable by |* Tech 1 Land Engineer <br></br> * Tech 2 Land Engineer <br></br> * Tech 3 Land Engineer|
@@ -210,7 +209,6 @@ Coming Soon
 | Buildable layers: ||
 | Weapons: | |
 | Upgradeable: | No |
-| Screenshots: | |
 
 </td></tr></table>
 
