@@ -40,7 +40,7 @@ Coming Soon
 | Unit ID: | UAFSF303 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Buildable by | Dropshuttle Carrier (Tech 3) <br></br> * Experimental Dropshuttle Carrier| 
+| Buildable by | Dropshuttle Carrier (Tech 3) <br></br> Experimental Dropshuttle Carrier| 
 | Health: ||
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
