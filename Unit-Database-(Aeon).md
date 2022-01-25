@@ -1792,7 +1792,7 @@ Coming Soon
 </td>
 <td> 
 
-|<img src="images/T1Cov.PNG" width="350">| 
+|<img src="images/T1Cov.PNG" width="390">| 
 |---|
 
 | | | 
@@ -1872,7 +1872,7 @@ Coming Soon
 </td>
 <td> 
 
-|<img src="images/T1F.PNG" width="350">| 
+|<img src="images/T1F.PNG" width="390">| 
 |---|
 
 | | | 
@@ -1954,6 +1954,9 @@ Coming Soon
 </td>
 <td> 
 
+|<img src="images/T2DD.PNG" width="390">| 
+|---|
+
 | | | 
 | --------------- | --------------- |
 | Unit ID: | UASP0201 | 
@@ -2032,6 +2035,9 @@ Coming Soon
 </td></tr></table>
 </td>
 <td> 
+
+|<img src="images/T2C.PNG" width="390">| 
+|---|
 
 ||| 
 | --------------- | --------------- | 
