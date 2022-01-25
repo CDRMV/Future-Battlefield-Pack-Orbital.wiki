@@ -97,6 +97,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+|<img src="images/UAB0106_icon.png" width="100">|Planetary Spaceship Yard|
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Spaceship Yard. <br></br> The build description for this unit is:
     
 > Comming Soon
