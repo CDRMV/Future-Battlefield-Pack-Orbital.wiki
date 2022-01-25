@@ -3,7 +3,7 @@
 <table>
   <tr><td>
 
-| <img src="images/UABAOC200_icon.png" width="100"> | Anti Spaceship Cannon (A.S.C)| 
+| <img src="images/UABAOC200_icon.png" width="100"> | Anti Spaceship Cannon <br></br> (A.S.C)| 
 |---|---|
 
 This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Anti Spaceship Cannon. <br></br> The build description for this unit is:
