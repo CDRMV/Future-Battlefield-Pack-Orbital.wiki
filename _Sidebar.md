@@ -1,6 +1,6 @@
 [Home](home)
 <details>
-[Early Access Update](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Early-Access-Update-(Article))
+<summary>[Early Access Update](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Early-Access-Update-(Article))</summary>
 </details>
 [Page 2](page-2)
 
