@@ -26,7 +26,7 @@ Avaiable Orders for this Unit are:
 Coming Soon
 
 **Engineering**  
-Some build categories are only available after upgrade.
+Some build categories are only available after upgrade. <br></br>
 Build Categories:
 
 * BUILDBYTIER1ORBITALCAPITALSPACESHIPYARD
@@ -45,10 +45,10 @@ Coming Soon
 
 | | | 
 | --------------- | --------------- | 
-| Unit ID's: | UASOS1001, UASOS2001, UASOS3001 | 
+| Unit ID's: | UASOS1001 <br></br> UASOS2001 <br></br> UASOS3001 | 
 | Faction: | Aeon | 
 | Techlevel: | 1 - 3 |
-| Buildable by |* Tech 1 Orbital Engineer (Only Tech 1)|
+| Buildable by |Orbital Engineer (Tech 1)|
 | Health: ||
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
