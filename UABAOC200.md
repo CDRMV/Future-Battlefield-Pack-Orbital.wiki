@@ -11,7 +11,7 @@ This Structure is included in FBP Orbital. <br></br> It is classified as a Plane
 > Coming Soon
 
 **Adjacency**  
-This Unit uses the Category SIZE12 for adjacency effects from other Units. <br></br> If necessary, it can be surrounded by 12 other structures. <br></br> However these Structures should have the Size of <br></br> an Tech 1 Power Generator to generate the correct Buff effects.
+This Unit uses the Category SIZE12 for adjacency <br></br> effects from other Units. If necessary, <br></br> it can be surrounded by 12 other structures. <br></br> However these Structures should have the Size of <br></br> an Tech 1 Power Generator to generate the correct <br></br> Buff effects.
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
