@@ -1792,7 +1792,7 @@ Coming Soon
 </td>
 <td> 
 
-|<img src="images/T1Cov.PNG" width="300">| 
+|<img src="images/T1Cov.PNG" width="400">| 
 |---|
 
 | | | 
@@ -1871,6 +1871,8 @@ Coming Soon
 </td></tr></table>
 </td>
 <td> 
+
+|<img src="images/T1F.PNG" width="400">| 
 
 | | | 
 | --------------- | --------------- | 
