@@ -3,7 +3,7 @@
 <table>
   <tr><td>
 
-| <img src="images/UABAOSC200_icon.png" width="100"> | Anti Spaceship Support Cannon <br></br> (A.S.S.C)| 
+| <img src="images/UABAOSC200_icon.png" width="100"> | Tech 2 <br></br> Anti Spaceship Support Cannon <br></br> (A.S.S.C)| 
 |---|---|
 
 This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Anti Spaceship <br></br> Support Cannon. The build description for this unit is:
