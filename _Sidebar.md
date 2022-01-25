@@ -1,5 +1,7 @@
-0. [Home](home)
-1. [News](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Early-Access-Update-(Article))
-2. [Page 2](page-2)
+[Home](home)
+<details>
+[Early Access Update](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Early-Access-Update-(Article))
+</details>
+[Page 2](page-2)
 
 [Edit sidebar](/_sidebar/edit)
