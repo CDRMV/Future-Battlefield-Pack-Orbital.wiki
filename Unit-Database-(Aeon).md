@@ -2158,7 +2158,7 @@ Coming Soon
 
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle Carrier. <br></br> The build description for this unit is:
     
-> An medium Transport Spaceship. <br></br> It has an large Hangar to produce and storage Dropshuttles. <br></br> The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br> The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br> However it is still enough to support an ongoing Invasion with Planetary Bombardment.
+> An medium Transport Spaceship. <br></br> It has an large Hangar to produce and storage Dropshuttles. <br></br> The Dropshuttles are able to Drop some Landunits <br></br> or an Ringplatform to the Planet. <br></br> The Combat Strength against enemy Spaceships is limited <br></br> by a few Anti Spaceship Weapons. <br></br> However it is still enough to support <br></br> an ongoing Invasion with Planetary Bombardment.
 
 **Abilities**  
 * Deflector Shield
@@ -2235,7 +2235,7 @@ Coming Soon
 
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle Carrier. <br></br> The build description for this unit is:
     
-> An heavy Transport Spaceship. <br></br> It has an larger Hangar to produce and storage Dropshuttles. <br></br> The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br> The Combat Strength against enemy Spaceships is limited by a few Anti Spaceship Weapons. <br></br> However it is still enough to support an ongoing Invasion with Planetary Bombardment.
+> An heavy Transport Spaceship. <br></br> It has an larger Hangar to produce and storage Dropshuttles. <br></br> The Dropshuttles are able to Drop some Landunits <br></br> or an Ringplatform to the Planet. <br></br> The Combat Strength against enemy Spaceships <br></br> is limited by a few Anti Spaceship Weapons. <br></br> However it is still enough to support <br></br> an ongoing Invasion with Planetary Bombardment.
 
 **Abilities**  
 * Deflector Shield
@@ -2271,7 +2271,7 @@ Coming Soon
 </td>
 <td> 
 
-|<img src="images/T3DC.PNG" width="410">| 
+|<img src="images/T3DC.PNG" width="390">| 
 |---|
 
 ||| 
@@ -2426,7 +2426,7 @@ Coming Soon
 </td>
 <td> 
 
-|<img src="images/T3B.PNG" width="390">| 
+|<img src="images/T3BB.PNG" width="390">| 
 |---|
 
 ||| 
@@ -2475,7 +2475,7 @@ Coming Soon
 
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Experimental Dropshuttle Carrier. <br></br> The build description for this unit is:
     
-> An very large Transport Spaceship. <br></br> It has a large Hangar to produce and storage Dropshuttles. <br></br> The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br> Next to of the Dropshuttles this Spaceship is able to build and drop the Deroy Elite Extermination Bots. <br></br> It has a large amount of Anti Spaceship Weapons to defend itself agianst enemy Spaceships. <br></br> However the Weapons can be used to support an ongoing Invasion with an large Planetary Bombardment.
+> An very large Transport Spaceship. <br></br> It has a large Hangar to produce and storage Dropshuttles. <br></br> The Dropshuttles are able to Drop some Landunits or an Ringplatform to the Planet. <br></br> Next to of the Dropshuttles this Spaceship is able to build <br></br> and drop the Deroy Elite Extermination Bots. <br></br> It has a large amount of Anti Spaceship Weapons to defend itself <br></br> agianst enemy Spaceships. <br></br> However the Weapons can be used to support <br></br> an ongoing Invasion with an large Planetary Bombardment.
 
 **Abilities**  
 * Deflector Shield
