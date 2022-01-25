@@ -8,11 +8,11 @@
 [Early Access Version](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Installation)
 
 ### Unit Databases 
-[Aeon](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Aeon))  
-[Cybran](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Cybran))  
-[UEF](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(UEF))  
-[Seraphim](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Seraphim))  
-[Nomads](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Unit-Database-(Nomads))  
+[Aeon](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Aeon-Database)  
+[Cybran](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Cybran-Database)  
+[UEF](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/UEF-Database)  
+[Seraphim](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Seraphim-Database)  
+[Nomads](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Nomads-Database)  
 
 ### Other Databases
 [New Abilities](https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities)  
