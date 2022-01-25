@@ -220,6 +220,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UABAOC200_icon.png" width="100"> | Anti Spaceship Cannon (A.S.C)| 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Anti Spaceship Cannon. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -246,7 +250,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UABAOC200_icon.png" width="100"> | Anti Spaceship Cannon <br></br> (A.S.C)| 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC200 | 
 | Faction: | Aeon | 
@@ -271,6 +275,10 @@ Coming Soon
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UABAOC300_icon.png" width="100"> | Heavy Anti Spaceship Cannon (H.A.S.C)| 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Heavy Anti Spaceship Cannon. <br></br> The build description for this unit is:
     
 > Coming Soon
@@ -297,7 +305,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UABAOC300_icon.png" width="100"> | Heavy <br></br> Anti Spaceship Cannon <br></br> (H.A.S.C)| 
+| | | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC300 | 
 | Faction: | Aeon | 
