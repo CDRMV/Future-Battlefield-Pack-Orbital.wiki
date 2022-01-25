@@ -1086,7 +1086,9 @@ Coming Soon
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Orbital Engineer. <br></br> The build description for this unit is:
     
 > An Tech 1 Orbital Unit, which is able to build, repair, capture and reclaim.
 
@@ -1108,7 +1110,7 @@ Coming Soon
 Build Categories:
 
 * BUILDBYTIER1ORBITALENGINEER 
-
+</td></tr></table>
 </td>
 <td> 
 
@@ -1146,7 +1148,9 @@ Build Categories:
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Orbital Engineer. <br></br> The build description for this unit is:
     
 > An Tech 2 Orbital Unit, which is able to build, repair, capture and reclaim.
 
@@ -1169,6 +1173,7 @@ Build Categories:
 
 * BUILDBYTIER1ORBITALENGINEER 
 * BUILDBYTIER2ORBITALENGINEER 
+</td></tr></table>
 </td>
 <td> 
 
@@ -1206,7 +1211,9 @@ Build Categories:
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Orbital Engineer. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Orbital Engineer. <br></br> The build description for this unit is:
     
 > An Tech 3 Orbital Unit, which is able to build, repair, capture and reclaim.
 
@@ -1230,6 +1237,7 @@ Build Categories:
 * BUILDBYTIER1ORBITALENGINEER 
 * BUILDBYTIER2ORBITALENGINEER 
 * BUILDBYTIER3ORBITALENGINEER 
+</td></tr></table>
 </td>
 <td> 
 
@@ -1271,9 +1279,11 @@ Build Categories:
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Basic Starfighter. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Basic Starfighter. <br></br> The build description for this unit is:
     
-> The first Generation of an Aeon Starfighter. Armed with two light Laser Cannons to destroy enemy Starfighters.
+> The first Generation of an Aeon Starfighter. <br></br> Armed with two light Laser Cannons to destroy enemy Starfighters.
 
 **Abilities**  
 * Radar
@@ -1293,6 +1303,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -1339,7 +1350,9 @@ Coming Soon
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Basic Starbomber. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Basic Starbomber. <br></br> The build description for this unit is:
     
 > The first Generation of an Aeon Starbomber. Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.
 
@@ -1361,6 +1374,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -1411,9 +1425,11 @@ Coming Soon
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle. <br></br> The build description for this unit is:
     
-> An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. After build this Unit has access to an attached random Prebuild Land Unit. It is armed with some Anti Starfighter and Ground Attack Weapons.
+> An Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br> After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.
 
 **Abilities**  
 * Radar
@@ -1436,6 +1452,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -1466,9 +1483,11 @@ Coming Soon
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle. <br></br> The build description for this unit is:
     
-> An modified Mysteria Dropshuttle. This Unit is able to Drop an Ring Platform to the Planets Surface.
+> An modified Mysteria Dropshuttle. <br></br> This Unit is able to Drop an Ring Platform to the Planets Surface.
 
 **Abilities**  
 * Radar
@@ -1491,6 +1510,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -1527,9 +1547,11 @@ Coming Soon
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Dropshuttle. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle. <br></br> The build description for this unit is:
     
-> An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. After build this Unit has access to an attached random Prebuild Land Unit. It is armed with some Anti Starfighter and Ground Attack Weapons.
+> An heavy Dropshuttle, which is able to Drop or Transport Land Units to an Planet or to an other Location. <br></br> After build this Unit has access to an attached random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter and Ground Attack Weapons.
 
 **Abilities**  
 * Radar
@@ -1552,6 +1574,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -1591,7 +1614,9 @@ Coming Soon
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Civilian Freighter. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Civilian Freighter. <br></br> The build description for this unit is:
     
 > Coming Soon
 
@@ -1607,6 +1632,7 @@ Avaiable Orders for this Unit are:
 
 **Construction**  
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -1647,7 +1673,9 @@ Coming Soon
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Corvette. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Corvette. <br></br> The build description for this unit is:
     
 > An small Spaceship, which is designed for fast Attack and Scout Tasks.
 
@@ -1678,6 +1706,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -1717,7 +1746,9 @@ Coming Soon
 
 <table>
   <tr><td>
-This Orbital Unit is included in FBP Orbital. It is classified as a Frigate. The build description for this unit is:
+<table>
+  <tr><td>
+This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Frigate. <br></br> The build description for this unit is:
     
 > An basic Spaceship, which comes with an integrated Hangar and a huge amount of Light Anti Spaceship Turrets.
 
@@ -1749,6 +1780,7 @@ Build Categories:
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
