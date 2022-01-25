@@ -8,7 +8,7 @@
 
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Basic Starfighter. <br></br> The build description for this unit is:
     
-> The first Generation of an Aeon Starfighter. <br></br> Armed with two light Laser Cannons to destroy <br></br> enemy Starfighters.
+> The first Generation of an Aeon Starfighter. <br></br> Armed with two light Laser Cannons to <br></br> destroy enemy Starfighters.
 
 **Abilities**  
 * Radar
