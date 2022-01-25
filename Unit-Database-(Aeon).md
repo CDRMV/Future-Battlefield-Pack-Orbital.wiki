@@ -131,7 +131,7 @@ Build Categories:
 </td>
 <td> 
  
-| |  | 
+|: <img src="images/UAB0106_icon.png" width="100"> : |  | 
 | --------------- | --------------- | 
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
 | Faction: | Aeon | 
