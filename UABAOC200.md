@@ -37,7 +37,7 @@ Coming Soon
 | Unit ID: | UABAOC200 | 
 | Faction: | Aeon | 
 | Techlevel: | 2 |
-| Buildable by |Land Engineer (Tech 2) <br></br> Land Engineer (Tech 3)|
+| Buildable by |Land Engineer (Tech 2 - 3)|
 | Health: ||
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
