@@ -3,12 +3,12 @@
 <table>
   <tr><td>
 
-| <img src="images/UAFSF303_icon.png" width="100">  | Tech 3 Dropshuttle | 
+| <img src="images/UAFSF303_icon.png" width="100">  | Tech 3 <br></br> Dropshuttle | 
 |---|---|
 
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle. <br></br> The build description for this unit is:
     
-> An heavy Dropshuttle, which is able to Drop or Transport <br></br> Land Units to an Planet or to an other Location. <br></br> After build this Unit has access to an attached <br></br> random Prebuild Land Unit. It is armed with some Anti Starfighter <br></br> and Ground Attack Weapons.
+> An heavy Dropshuttle, which is able to Drop or Transport <br></br> Land Units to an Planet or to an other Location. <br></br> After build this Unit has access to an attached <br></br> random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter <br></br> and Ground Attack Weapons.
 
 **Abilities**  
 * Radar
@@ -40,7 +40,7 @@ Coming Soon
 | Unit ID: | UAFSF303 | 
 | Faction | Aeon | 
 | Techlevel | 3 |
-| Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) | 
+| Buildable by | Dropshuttle Carrier (Tech 3) <br></br> * Experimental Dropshuttle Carrier| 
 | Health: ||
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
