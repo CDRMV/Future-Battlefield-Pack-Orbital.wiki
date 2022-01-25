@@ -8,7 +8,7 @@
 
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Basic Starbomber. <br></br> The build description for this unit is:
     
-> The first Generation of an Aeon Starbomber. Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.
+> The first Generation of an Aeon Starbomber. <br></br> Armed with six Anti Spaceship Niama Missilelaunchers <br></br> and an additional Defense Turret agianst enemy Starfighters.
 
 **Abilities**  
 * Radar
