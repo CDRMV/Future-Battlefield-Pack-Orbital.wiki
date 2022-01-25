@@ -4,13 +4,13 @@
 # Unit Databases
 | Aeon | Cybrans | UEF | Seraphim | Nomads |
 | --------------- | --------------- | --------------- | --------------- | --------------- |
-| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/5.-Unit-Database-(Aeon)" target="_blank"><img src="images/aeon_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/5.-Unit-Database-(Cybran)" target="_blank"><img src="images/cybran_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/5.-Unit-Database-(UEF)" target="_blank"><img src="images/uef_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/5.-Unit-Database-(Seraphim)" target="_blank"><img src="images/seraphim_logo.png" width="150"></a>| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/5.-Unit-Database-(Nomads)" target="_blank"><img src="images/nomads_logo.png" width="150"></a> | 
+| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Aeon-Database" target="_blank"><img src="images/aeon_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Cybran-Database" target="_blank"><img src="images/cybran_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/UEF-Database" target="_blank"><img src="images/uef_logo.png" width="150"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Seraphim-Database" target="_blank"><img src="images/seraphim_logo.png" width="150"></a>| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Nomads-Database" target="_blank"><img src="images/nomads_logo.png" width="150"></a> | 
 | In Progress | Coming Soon | Coming Soon | Coming Soon | Coming Soon |
 ----------------------------------------------------------------------------------------------------------------------------
 # Other Databases
 | New Weapons | New Techlevels | New Upgrades | New Abilities  |
 | --------------- | --------------- | --------------- | --------------- |
-| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/6.-New-Weapons" target="_blank"><img src="images/weapon_icon.png" width="100"></a>| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/6.-New-Techlevels" target="_blank"><img src="images/techlevels.png" width="100"></a> |<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/6.-New-Upgrades" target="_blank"><img src="images/DefRing1_icon.png" width="100"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/6.-New-Abilities" target="_blank"><img src="images/abil_icon.png" width="100"></a> |  
+| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Weapons" target="_blank"><img src="images/weapon_icon.png" width="100"></a>| <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Techlevels" target="_blank"><img src="images/techlevels.png" width="100"></a> |<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Upgrades" target="_blank"><img src="images/DefRing1_icon.png" width="100"></a> | <a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="100"></a> |  
 | In Progress | In Progress | In Progress | In Progress | 
 
 ----------------------------------------------------------------------------------------------------------------------------
@@ -41,14 +41,14 @@ Future Battlefield Pack Orbital (short: FBP Orbital) is an Modification for Supr
 The Mod itself is still in Development in general.   
 The main development priority at the moment is to finish the Aeon Orbital Tech Tree.   
 A full Road Map and other Informations about the Mod Development can be found here:   
-https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/2.-Mod-Development
+https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Mod-Development
 
 
 ## How can I install this Mod?     
 Since this mod is still in development, there is no official release version yet.  
 However you can check out the current Development Stage of this Mod as Early Access.  
 Just follow the Install Instructions to get the Early Access Version:  
-https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/3.-Installation
+https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/Installation
 
 ## Who is the Creator of this Mod?  
 CDRMV (Marvin Viedt)
