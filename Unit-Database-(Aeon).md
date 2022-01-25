@@ -1873,6 +1873,7 @@ Coming Soon
 <td> 
 
 |<img src="images/T1F.PNG" width="400">| 
+|---|
 
 | | | 
 | --------------- | --------------- | 
