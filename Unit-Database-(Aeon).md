@@ -1770,7 +1770,7 @@ This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Co
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
-|<img src="images/patrol.dds" width="50">||||||
+|||||||
 |---|---|---|---|---|---|
 |<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/deflector.png" width="50" title="Deflector Shield"></a>|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/New-Abilities" target="_blank"><img src="images/abil_icon.png" width="50" title="Hyperspace Drive"></a>|||||
 
@@ -2271,7 +2271,7 @@ Coming Soon
 </td>
 <td> 
 
-|<img src="images/T3DC.PNG" width="390">| 
+|<img src="images/T3DC.PNG" width="420">| 
 |---|
 
 ||| 
@@ -2426,7 +2426,7 @@ Coming Soon
 </td>
 <td> 
 
-|<img src="images/T3BB.PNG" width="390">| 
+|<img src="images/T3BS.PNG" width="420">| 
 |---|
 
 ||| 
@@ -2516,7 +2516,7 @@ Coming Soon
 </td>
 <td> 
 
-|<img src="images/EXDC.PNG" width="390">| 
+|<img src="images/EXDC.PNG" width="420">| 
 |---|
 
 ||| 
