@@ -130,8 +130,8 @@ Build Categories:
 </td></tr></table>
 </td>
 <td> 
- 
-|: <img src="images/UAB0106_icon.png" width="100"> : |  | 
+
+| |  | 
 | --------------- | --------------- | 
 | Unit ID's: | UAB0106, UAB0206, UAB0306 | 
 | Faction: | Aeon | 
@@ -165,6 +165,10 @@ Build Categories:
   <tr><td>
 <table>
   <tr><td>
+
+| <img src="images/UABAOC100_icon.png" width="100"> | Light <br></br> Anti Spaceship Cannon <br></br> (L.A.S.C) | 
+|---|---|
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Light Anti Spaceship Cannon. <br></br> The build description for this unit is:
     
 > Comming Soon
@@ -191,7 +195,7 @@ Coming Soon
 </td>
 <td> 
 
-| <img src="images/UABAOC100_icon.png" width="100"> | Light <br></br> Anti Spaceship Cannon <br></br> (L.A.S.C) | 
+|  |  | 
 | --------------- | --------------- | 
 | Unit ID: | UABAOC100 | 
 | Faction: | Aeon | 
