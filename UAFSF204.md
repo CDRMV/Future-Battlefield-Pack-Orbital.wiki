@@ -3,12 +3,12 @@
 <table>
   <tr><td>
 
-| <img src="images/UAFSF204_icon.png" width="100">  | Tech 2 Ring Platform Dropshuttle | 
+| <img src="images/UAFSF204_icon.png" width="100">  | Tech 2 <br></br> Ring Platform Dropshuttle | 
 |---|---|
 
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle. <br></br> The build description for this unit is:
     
-> An modified Mysteria Dropshuttle. <br></br> This Unit is able to Drop an Ring Platform to the Planets Surface.
+> An modified Mysteria Dropshuttle. <br></br> This Unit is able to Drop an Ring Platform <br></br> to the Planets Surface.
 
 **Abilities**  
 * Radar
@@ -40,7 +40,7 @@ Coming Soon
 | Unit ID: | UAFSF204 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
-| Buildable by | * Dropshuttle Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar)| 
+| Buildable by | Dropshuttle Carrier (Tech 2 & 3) <br></br> Experimental Dropshuttle Carrier| 
 | Health: ||
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
