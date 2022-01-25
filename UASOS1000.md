@@ -45,7 +45,7 @@ Coming Soon
 
 | | | 
 | --------------- | --------------- | 
-| Unit ID's: | UASOS1000, UASOS2000, UASOS3000 | 
+| Unit ID's: | UASOS1000 <br></br> UASOS2000 <br></br> UASOS3000 | 
 | Faction: | Aeon | 
 | Techlevel: | 1 - 3 |
 | Buildable by | Orbital Engineer (Tech 1)|
