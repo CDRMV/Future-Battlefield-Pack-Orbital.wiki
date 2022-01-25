@@ -3,7 +3,7 @@
 <table>
   <tr><td>
 
-| <img src="images/UABAOSC100_icon.png" width="100"> | Light Anti Spaceship Support Cannon (L.A.S.S.C)| 
+| <img src="images/UABAOSC100_icon.png" width="100"> | Light Anti Spaceship Support Cannon <br></br> (L.A.S.S.C)| 
 |---|---|
 
 This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Light Anti Spaceship Support Cannon. <br></br> The build description for this unit is:
