@@ -419,12 +419,14 @@ Coming Soon
 
 <table>
   <tr><td>
-This Structure is included in FBP Orbital. It is classified as a Planetary Heavy Anti Spaceship Support Cannon. The build description for this unit is:
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Heavy Anti Spaceship Support Cannon. <br></br> The build description for this unit is:
     
 > Coming Soon
 
 **Adjacency**  
-This Unit uses the Category SIZE16 for adjacency effects from other Units. If necessary, it can be surrounded by 16 other structures. However these Structures should have the Size of an Tech 1 Power Generator to generate the correct Buff effects.
+This Unit uses the Category SIZE16 for adjacency effects from other Units. <br></br> If necessary, it can be surrounded by 16 other structures. <br></br> However these Structures should have the Size of an <br></br> Tech 1 Power Generator to generate the correct Buff effects.
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -441,7 +443,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
-
+</td></tr></table>
 </td>
 <td> 
 
@@ -477,7 +479,9 @@ Coming Soon
 
 <table>
   <tr><td>
-This Structure is included in FBP Orbital. It is classified as a Ring Platform. The build description for this unit is:
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. <br></br> It is classified as a Ring Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
 
@@ -503,7 +507,7 @@ Build Categories:
 * BUILDBYTIER1LANDFACTORY
 * BUILDBYTIER2LANDFACTORY
 * BUILDBYTIER3LANDFACTORY 
-
+</td></tr></table>
 </td>
 <td> 
 
@@ -541,12 +545,14 @@ Build Categories:
 
 <table>
   <tr><td>
-This Structure is included in FBP Orbital. It is classified as a Orbital Spaceship Yard. The build description for this unit is:
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Spaceship Yard. <br></br> The build description for this unit is:
     
 > Coming Soon
 
 **Adjacency**  
-This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space.
+This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space.
 
 **Abilities**  
 * Upgradable 
@@ -574,7 +580,7 @@ Build Categories:
 
 **Veteran levels**
 Coming Soon
-
+</td></tr></table>
 </td>
 <td> 
 
@@ -608,12 +614,14 @@ Coming Soon
 
 <table>
   <tr><td>
-This Structure is included in FBP Orbital. It is classified as a Orbital Capital Spaceship Yard. The build description for this unit is:
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Capital Spaceship Yard. <br></br> The build description for this unit is:
     
 > Coming Soon
 
 **Adjacency**  
-This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space. 
 
 **Abilities**  
 * Upgradable 
@@ -641,7 +649,7 @@ Build Categories:
 
 **Veteran levels**
 Coming Soon
-
+</td></tr></table>
 </td>
 <td> 
 
@@ -678,12 +686,14 @@ Coming Soon
 
 <table>
   <tr><td>
-This Structure is included in FBP Orbital. It is classified as a Spacestation. The build description for this unit is:
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. <br></br> It is classified as a Spacestation. <br></br> The build description for this unit is:
     
 > Coming Soon
 
 **Adjacency**  
-This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space. 
 
 **Abilities**  
 * Customize
@@ -714,7 +724,7 @@ Weapons are available after each Enhancement Upgrade
 
 **Veteran levels**
 Coming Soon
-
+</td></tr></table>
 </td>
 <td> 
 
@@ -752,12 +762,14 @@ Coming Soon
 
 <table>
   <tr><td>
-This Structure is included in FBP Orbital. It is classified as a Orbital Defense Platform. The build description for this unit is:
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
 
 **Adjacency**  
-This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space. 
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -774,7 +786,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
-
+</td></tr></table>
 </td>
 <td> 
 
@@ -801,12 +813,14 @@ Coming Soon
 
 <table>
   <tr><td>
-This Structure is included in FBP Orbital. It is classified as a Orbital Anti Starfighter Defense Platform. The build description for this unit is:
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Anti Starfighter Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
 
 **Adjacency**  
-This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space. 
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -823,6 +837,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -854,6 +869,8 @@ Coming Soon
 
 <table>
   <tr><td>
+<table>
+  <tr><td>
 This Structure is included in FBP Orbital. It is classified as a Orbital Long Range Defense Platform. The build description for this unit is:
     
 > Coming Soon
@@ -876,6 +893,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -902,12 +920,14 @@ Coming Soon
 
 <table>
   <tr><td>
-This Structure is included in FBP Orbital. It is classified as a Orbital Anti Starfighter Defense Platform. The build description for this unit is:
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Anti Starfighter Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
 
 **Adjacency**  
-This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space. 
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -924,6 +944,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -950,12 +971,14 @@ Coming Soon
 
 <table>
   <tr><td>
-This Structure is included in FBP Orbital. It is classified as a Orbital Defense Platform. The build description for this unit is:
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
 
 **Adjacency**  
-This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space. 
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -972,6 +995,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
@@ -1002,12 +1026,14 @@ Coming Soon
 
 <table>
   <tr><td>
-This Structure is included in FBP Orbital. It is classified as a Orbital Multi Defense Platform. The build description for this unit is:
+<table>
+  <tr><td>
+This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Multi Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
 
 **Adjacency**  
-This Structure doesn't has access to Adjacency Buff. Because it is an Orbital Structure located in Space. 
+This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space. 
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -1024,6 +1050,7 @@ Coming Soon
 
 **Veteran levels**
 Coming Soon
+</td></tr></table>
 </td>
 <td> 
 
