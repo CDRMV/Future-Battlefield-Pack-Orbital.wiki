@@ -1901,7 +1901,7 @@ Coming Soon
   <tr><td>
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Cruiser. <br></br> The build description for this unit is:
     
-> An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship, <br></br> Anti Starfighter and Long Distance Weapons.
+> An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship, Anti Starfighter <br></br> and Long Distance Weapons.
 
 **Abilities**  
 * Deflector Shield
