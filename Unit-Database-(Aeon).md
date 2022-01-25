@@ -1844,7 +1844,7 @@ This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Fr
 > An basic Spaceship, <br></br> which comes with an integrated Hangar and a huge amount of <br></br> Light Anti Spaceship Turrets.
 
 **Background Story** 
-> Originally planned as a light civilian passenger spaceship, <br></br> this Spaceship was militarized by the Royal Administration of Military Technology <br></br> of the Aeon and commissioned as a frigate. Therefore, the frigates belong to the first spaceships <br></br> of the Royal Orbital Armada of the Aeon. <br></br> Although these ships were slower than Corvettes, <br></br> they were able to win many missions due to their <br></br> higher firepower of their primary weapon systems <br></br> as well as the squadrons of starfighters and bombers.
+> Originally planned as a light civilian passenger spaceship, <br></br> this Spaceship was militarized by the Royal Administration of Military Technology <br></br> of the Aeon and commissioned as a frigate. <br></br> Therefore, the frigates belong to the first spaceships <br></br> of the Royal Orbital Armada of the Aeon. <br></br> Although these ships were slower than Corvettes, <br></br> they were able to win many missions due to their <br></br> higher firepower of their primary weapon systems <br></br> as well as the squadrons of starfighters and bombers.
 
 **Abilities** 
 * Deflector Shield 
@@ -1926,6 +1926,9 @@ Coming Soon
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Destroyer. <br></br> The build description for this unit is:
     
 > An medium Spaceship. <br></br> It has an Hangar, powerful Anti Spaceship and Starfighter Weapons.
+
+**Background Story** 
+> During the Infinite War, it turned out that the Corvettes and Frigates <br></br> of the Royal Orbital Armada of the Aeon <br></br> were becoming more and more obsolete <br></br> due to the increasing demands in space combat <br></br>against the other factions. <br></br> Therefore, many experiences flowed into <br></br> the construction of a new generation of destroyers. <br></br> The destroyers of the ... Class <br></br> is one of them that emerged from this project. <br></br> Compared to older spaceships, <br></br> the destroyer has a variety of improved weapon systems <br></br> and a stronger deflector shield
 
 **Abilities**  
 * Deflector Shield
