@@ -37,7 +37,7 @@ Coming Soon
 | Unit ID: | UAFSF100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
-| Buildable by | * Frigate (Hangar) <br></br>  * Destroyer (Hangar) <br></br> * Battleship (Hangar) <br></br> * Carrier (Hangar) <br></br> * Experimental Dropshuttle Carrier (Hangar) <br></br> * Spacestation (Hangar) <br></br> * Hangar Defense | 
+| Buildable by | Frigate (Tech 1) <br></br>  Destroyer (Tech 2) <br></br> Battleship (Tech 3) <br></br> Carrier (Tech 3) <br></br> Experimental Dropshuttle Carrier <br></br> * Spacestation (Tech 2) <br></br> * Hangar Defense | 
 | Health: ||
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
