@@ -1762,7 +1762,7 @@ This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Co
 > An small Spaceship, <br></br> which is designed for fast Attack and Scout Tasks.
 
 **Background Story** 
-> The Corvette is one of the first commissioned spacecraft <br></br> of the Royal Orbital Armada of the Aeon. <br></br> The first missions took place <br></br> already in the time of the infinite war. <br></br> However, the nature of the missions are mostly limited to reconnaissance and rapid raids.
+> The Corvette is one of the first commissioned spacecraft <br></br> of the Royal Orbital Armada of the Aeon. <br></br> The first missions took place <br></br> already in the time of the infinite war. <br></br> However, the nature of the missions are <br></br> mostly limited to reconnaissance and rapid raids.
 
 **Abilities**  
 * Deflector Shield
