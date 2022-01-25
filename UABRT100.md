@@ -1,0 +1,59 @@
+<table>
+  <tr><td>
+<table>
+  <tr><td>
+
+| <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
+|---|---|
+
+This Structure is included in FBP Orbital. <br></br> It is classified as a Ring Platform. <br></br> The build description for this unit is:
+    
+> Coming Soon
+
+**Adjacency**  
+This Structure doesn't has access to Adjacency Buffs
+
+**Abilities**  
+* Upgradable 
+
+**Order capabilities**  
+Avaiable Orders for this Unit are:
+
+||
+|---|
+
+**Construction**  
+Coming Soon
+
+**Engineering**  
+Some build categories are only available after upgrade.
+Build Categories:
+
+* BUILDBYTIER1LANDFACTORY
+* BUILDBYTIER2LANDFACTORY
+* BUILDBYTIER3LANDFACTORY 
+</td></tr></table>
+</td>
+<td> 
+
+| | | 
+| --------------- | --------------- | 
+| Unit ID's: | UABRT100, UABRT200, UABRT300 | 
+| Faction: | Aeon | 
+| Techlevel: | 1 - 3 |
+| Buildable by |* Experimental Dropshuttle Carrier (Drop Capsule) <br></br> * Tech 3 Land Engineer (Only Tech 1)|
+| Health: ||
+| Armour: ||
+| Energy cost: |<img src="images/energy_icon.png" width="25">|
+| Mass cost: |<img src="images/mass_icon.png" width="25">|
+| Build time: |<img src="images/clock.png" width="25">|
+| Build rate: ||
+| Vision radius: ||
+| Water vision radius: ||
+| Motion type: ||
+| Buildable layers: ||
+| Weapons: | None |
+| Upgradeable: | 1 - 3 |
+| Special Feature: | Dropable and Buildable |
+
+</td></tr></table>
