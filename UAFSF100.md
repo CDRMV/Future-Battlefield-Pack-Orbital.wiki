@@ -37,13 +37,15 @@ Coming Soon
 | Unit ID: | UAFSF100 | 
 | Faction | Aeon | 
 | Techlevel | 1 |
+| Name: | | 
+| Class: | Starbomber | 
+| Role: | Assault <br></br> Support | 
 | Buildable by | Frigate (Tech 1) <br></br>  Destroyer (Tech 2) <br></br> Battleship (Tech 3) <br></br> Carrier (Tech 3) <br></br> Experimental Dropshuttle Carrier <br></br> * Spacestation (Tech 2) <br></br> * Hangar Defense | 
-| Health: ||
+| Health: |<img src="images/health.png" width="25">|
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25">|
 | Build time: |<img src="images/clock.png" width="25">|
-| Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
 | Motion type: ||
