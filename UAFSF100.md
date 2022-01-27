@@ -16,7 +16,7 @@ This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Ba
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
-||
+|<img src="images/move.png" width="40" title="Move">|<img src="images/attack.png" width="40" title="Attack">|<img src="images/patrol.png" width="40" title="Patrol">|<img src="images/stop.png" width="40" title="Stop">|<img src="images/guard.png" width="40" title="Assist">|<img src="images/standground.png" width="40" title="Fire State">|
 |---|
 
 **Construction**  
