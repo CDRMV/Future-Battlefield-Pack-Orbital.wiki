@@ -6,9 +6,13 @@
 | <img src="images/UAFSF204_icon.png" width="100">  | Tech 2 <br></br> Ring Platform Dropshuttle | 
 |---|---|
 
+***
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle. <br></br> The build description for this unit is:
     
 > An modified Mysteria Dropshuttle. <br></br> This Unit is able to Drop an Ring Platform <br></br> to the Planets Surface.
+
+***
 
 **Abilities**  
 * Radar
@@ -16,20 +20,28 @@ This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dr
 * Can Drop a Ring Platform 
 * Ground Attack
 
+***
+
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
 ||
 |---|
 
+***
+
 **Construction**  
 Coming Soon
+
+***
 
 **Weapons**
 |||
 |---|---|
 
-**Veteran levels**
+***
+
+**Veteran levels**  
 Coming Soon
 </td></tr></table>
 </td>
