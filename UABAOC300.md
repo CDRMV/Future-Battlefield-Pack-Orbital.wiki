@@ -36,6 +36,8 @@ Coming Soon
 |||
 |---|---|
 
+***
+
 **Veteran levels**  
 Coming Soon
 </td></tr></table>
