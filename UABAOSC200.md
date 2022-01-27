@@ -6,12 +6,18 @@
 | <img src="images/UABAOSC200_icon.png" width="100"> | Tech 2 <br></br> Anti Spaceship Support Cannon <br></br> (A.S.S.C)| 
 |---|---|
 
+***
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Anti Spaceship <br></br> Support Cannon. The build description for this unit is:
     
 > Coming Soon
 
+***
+
 **Adjacency**  
 This Unit uses the Category SIZE12 for adjacency <br></br> effects from other Units. If necessary, <br></br> it can be surrounded by 12 other structures. <br></br> However these Structures should have the Size of an <br></br> Tech 1 Power Generator to generate the correct <br></br> Buff effects.
+
+***
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -19,14 +25,20 @@ Avaiable Orders for this Unit are:
 ||
 |---|
 
+***
+
 **Construction**  
 Coming Soon
+
+***
 
 **Weapons**
 |||
 |---|---|
 
-**Veteran levels**
+***
+
+**Veteran levels**  
 Coming Soon
 </td></tr></table>
 </td>
