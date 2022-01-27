@@ -6,12 +6,18 @@
 | <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 <br></br> Basic Starfighter |  
 |---|---|
 
+***
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Basic Starfighter. <br></br> The build description for this unit is:
     
 > The first Generation of an Aeon Starfighter. <br></br> Armed with two light Laser Cannons to <br></br> destroy enemy Starfighters.
 
+***
+
 **Abilities**  
 * Radar
+
+***
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -19,14 +25,20 @@ Avaiable Orders for this Unit are:
 |<img src="images/move.png" width="40" title="Move">|<img src="images/attack.png" width="40" title="Attack">|<img src="images/patrol.png" width="40" title="Patrol">|<img src="images/stop.png" width="40" title="Stop">|<img src="images/guard.png" width="40" title="Assist">|<img src="images/standground.png" width="40" title="Fire State">|
 |---|---|---|---|---|---|
 
+***
+
 **Construction**  
 Coming Soon
+
+***
 
 **Weapons**
 |||
 |---|---|
 
-**Veteran levels**
+***
+
+**Veteran levels**  
 Coming Soon
 </td></tr></table>
 </td>
