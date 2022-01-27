@@ -1,7 +1,7 @@
 <table>
   <tr><td>
 <table>
-  <tr><td>
+  <tr><td align="left" valign="top"> 
 
 | <img src="images/UAFSF100_icon.png" width="100">  | Tech 1 <br></br> Basic Starfighter |  
 |---|---|
@@ -30,7 +30,7 @@ Coming Soon
 Coming Soon
 </td></tr></table>
 </td>
-<td> 
+<td align="right" valign="top"> 
 
 | | | 
 | --------------- | --------------- | 
