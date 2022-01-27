@@ -6,15 +6,23 @@
 | <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
 |---|---|
 
+***
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Ring Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
 
+***
+
 **Adjacency**  
 This Structure doesn't has access to Adjacency Buffs
 
+***
+
 **Abilities**  
 * Upgradable 
+
+***
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -22,8 +30,12 @@ Avaiable Orders for this Unit are:
 ||
 |---|
 
+***
+
 **Construction**  
 Coming Soon
+
+***
 
 **Engineering**  
 Some build categories are only available after upgrade.<br></br>
