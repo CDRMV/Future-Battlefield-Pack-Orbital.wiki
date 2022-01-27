@@ -42,7 +42,7 @@ Coming Soon
 Coming Soon
 </td></tr></table>
 </td>
-<td> 
+<td align="left" valign="top"> 
 
 | | | 
 | --------------- | --------------- | 
