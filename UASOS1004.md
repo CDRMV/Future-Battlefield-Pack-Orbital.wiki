@@ -1,7 +1,7 @@
 <table>
-  <tr><td>
-<table>
   <tr><td align="left" valign="top"> 
+<table>
+  <tr><td> 
 
 | <img src="images/UASOS1004_icon.dds" width="100"> | Anti Starfighter Defense Platform | 
 |---|---|
