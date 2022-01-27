@@ -41,7 +41,7 @@ Build Categories:
 Coming Soon
 </td></tr></table>
 </td>
-<td align="right" valign="top"> 
+<td align="left" valign="top"> 
 
 | | | 
 | --------------- | --------------- | 
