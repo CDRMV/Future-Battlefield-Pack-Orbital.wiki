@@ -6,16 +6,24 @@
 | <img src="images/UASOS2002_icon.png" width="100">  | Tech 2 Spacestation | 
 |---|---|
 
+***
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Spacestation. <br></br> The build description for this unit is:
     
 > Coming Soon
 
+***
+
 **Adjacency**  
 This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space. 
+
+***
 
 **Abilities**  
 * Customize
 * Upgradable
+
+***
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -23,8 +31,12 @@ Avaiable Orders for this Unit are:
 ||
 |---|
 
+***
+
 **Construction**  
 Coming Soon
+
+***
 
 **Engineering**  
 Some build categories are only available after upgrade. <br></br>
@@ -35,12 +47,16 @@ Build Categories:
 * BUILTBYTIER2ORBITALHANGARBAY 
 * BUILTBYTIER2ORBITALTRADEPORT 
 
+***
+
 **Weapons** <br></br>
 Weapons are available after each Enhancement Upgrade 
 |||
 |---|---|
 
-**Veteran levels**
+***
+
+**Veteran levels**  
 Coming Soon
 </td></tr></table>
 </td>
