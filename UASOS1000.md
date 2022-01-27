@@ -6,15 +6,23 @@
 | <img src="images/UASOS1000_icon.png" width="100"> | Orbital Spaceship Yard | 
 |---|---|
 
+***
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Spaceship Yard. <br></br> The build description for this unit is:
     
 > Coming Soon
 
+***
+
 **Adjacency**  
 This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space.
 
+***
+
 **Abilities**  
 * Upgradable 
+
+***
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -22,8 +30,12 @@ Avaiable Orders for this Unit are:
 ||
 |---|
 
+***
+
 **Construction**  
 Coming Soon
+
+***
 
 **Engineering**  
 Some build categories are only available after upgrade.<br></br>
@@ -33,11 +45,15 @@ Build Categories:
 * BUILDBYTIER2ORBITALSPACESHIPYARD 
 * BUILDBYTIER3ORBITALSPACESHIPYARD 
 
+***
+
 **Weapons**
 |||
 |---|---|
 
-**Veteran levels**
+***
+
+**Veteran levels**  
 Coming Soon
 </td></tr></table>
 </td>
