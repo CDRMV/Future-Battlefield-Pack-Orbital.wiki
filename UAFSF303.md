@@ -6,9 +6,13 @@
 | <img src="images/UAFSF303_icon.png" width="100">  | Tech 3 <br></br> Dropshuttle | 
 |---|---|
 
+***
+
 This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dropshuttle. <br></br> The build description for this unit is:
     
 > An heavy Dropshuttle, which is able to Drop <br></br> or Transport Land Units to an Planet <br></br> or to an other Location. <br></br> After build this Unit has access to an attached <br></br> random Prebuild Land Unit. <br></br> It is armed with some Anti Starfighter <br></br> and Ground Attack Weapons.
+
+***
 
 **Abilities**  
 * Radar
@@ -16,20 +20,28 @@ This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dr
 * Prebuild Land Unit 
 * Ground Attack
 
+***
+
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
 ||
 |---|
 
+***
+
 **Construction**  
 Coming Soon
+
+***
 
 **Weapons**
 |||
 |---|---|
 
-**Veteran levels**
+***
+
+**Veteran levels**  
 Coming Soon
 </td></tr></table>
 </td>
