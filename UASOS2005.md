@@ -1,5 +1,5 @@
 <table>
-  <tr><td>
+  <tr><td align="left" valign="top"> 
 <table>
   <tr><td>
 
@@ -30,7 +30,7 @@ Coming Soon
 Coming Soon
 </td></tr></table>
 </td>
-<td> 
+<td align="left" valign="top"> 
 
 | | | 
 | --------------- | --------------- | 
