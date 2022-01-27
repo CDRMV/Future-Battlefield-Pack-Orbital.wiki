@@ -1,7 +1,7 @@
 <table>
   <tr><td>
 <table>
-  <tr><td>
+  <tr><td align="left" valign="top"> 
 
 | <img src="images/UABAOC200_icon.png" width="100"> | Tech 2 <br></br> Anti Spaceship Cannon <br></br> (A.S.C)| 
 |---|---|
@@ -30,7 +30,7 @@ Comming Soon
 Coming Soon
 </td></tr></table>
 </td>
-<td> 
+<td align="left" valign="top"> 
 
 |||
 | --------------- | --------------- | 
