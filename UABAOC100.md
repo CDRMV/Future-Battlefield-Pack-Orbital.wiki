@@ -10,7 +10,7 @@
 
 This Structure is included in FBP Orbital. <br></br> It is classified as a Planetary Light Anti Spaceship Cannon. <br></br> The build description for this unit is:
     
-> Comming Soon
+> Coming Soon
 
 ***
 
@@ -38,7 +38,7 @@ Coming Soon
 
 ***
 
-**Veteran levels**
+**Veteran levels**  
 Coming Soon
 </td></tr></table>
 </td>
