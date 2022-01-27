@@ -1,7 +1,7 @@
 <table>
-  <tr><td>
-<table>
   <tr><td align="left" valign="top"> 
+<table>
+  <tr><td> 
 
 | <img src="images/UABAOC100_icon.png" width="100"> |  Tech 1 <br></br> Light Anti Spaceship Cannon <br></br> (L.A.S.C) | 
 |---|---|
