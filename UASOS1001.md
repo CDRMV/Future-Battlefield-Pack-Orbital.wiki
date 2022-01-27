@@ -1,7 +1,7 @@
 <table>
-  <tr><td>
-<table>
   <tr><td align="left" valign="top"> 
+<table>
+  <tr><td> 
 
 | <img src="images/UASOS1001_icon.png" width="100">  | Orbital Capital Spaceship Yard | 
 |---|---|
