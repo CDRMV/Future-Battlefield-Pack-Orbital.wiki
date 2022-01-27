@@ -34,7 +34,7 @@ Build Categories:
 * BUILDBYTIER3LANDFACTORY 
 </td></tr></table>
 </td>
-<td align="right" valign="top"> 
+<td align="left" valign="top"> 
 
 | | | 
 | --------------- | --------------- | 
