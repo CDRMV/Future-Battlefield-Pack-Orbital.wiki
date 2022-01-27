@@ -6,12 +6,18 @@
 | <img src="images/UASOS2003_icon.png" width="100"> | Long Range Defense Platform | 
 |---|---|
 
+***
+
 This Structure is included in FBP Orbital. <br></br> It is classified as a Orbital Long Range Defense Platform. <br></br> The build description for this unit is:
     
 > Coming Soon
 
+***
+
 **Adjacency**  
 This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an Orbital Structure located in Space. 
+
+***
 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
@@ -19,14 +25,20 @@ Avaiable Orders for this Unit are:
 ||
 |---|
 
+***
+
 **Construction**  
 Coming Soon
+
+***
 
 **Weapons**
 |||
 |---|---|
 
-**Veteran levels**
+***
+
+**Veteran levels**  
 Coming Soon
 </td></tr></table>
 </td>
