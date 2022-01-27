@@ -1,7 +1,7 @@
 <table>
   <tr><td>
 <table>
-  <tr><td>
+  <tr><td align="left" valign="top"> 
 
 | <img src="images/UASOS1000_icon.png" width="100"> | Orbital Spaceship Yard | 
 |---|---|
@@ -41,7 +41,7 @@ Build Categories:
 Coming Soon
 </td></tr></table>
 </td>
-<td> 
+<td align="right" valign="top"> 
 
 | | | 
 | --------------- | --------------- | 
