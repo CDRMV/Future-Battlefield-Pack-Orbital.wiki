@@ -1,7 +1,7 @@
 <table>
   <tr><td>
 <table>
-  <tr><td>
+  <tr><td align="left" valign="top"> 
 
 | <img src="images/UABRT100_icon.png" width="100"> | Ring Platform | 
 |---|---|
@@ -34,7 +34,7 @@ Build Categories:
 * BUILDBYTIER3LANDFACTORY 
 </td></tr></table>
 </td>
-<td> 
+<td align="right" valign="top"> 
 
 | | | 
 | --------------- | --------------- | 
