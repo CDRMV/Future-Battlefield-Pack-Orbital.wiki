@@ -1,7 +1,7 @@
 <table>
-  <tr><td>
-<table>
   <tr><td align="left" valign="top"> 
+<table>
+  <tr><td> 
 
 | <img src="images/UASOS1003_icon.dds" width="100"> | Defense Platform | 
 |---|---|
