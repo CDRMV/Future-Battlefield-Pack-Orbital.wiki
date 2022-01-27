@@ -1,5 +1,5 @@
 <table>
-  <tr><td>
+  <tr><td align="left" valign="top"> 
 <table>
   <tr><td>
 
@@ -44,7 +44,7 @@ Weapons are available after each Enhancement Upgrade
 Coming Soon
 </td></tr></table>
 </td>
-<td> 
+<td align="left" valign="top"> 
 
 | | | 
 | --------------- | --------------- | 
