@@ -55,7 +55,7 @@ Build Categories:
 | Techlevel: | 1 - 3 |
 | Name: | | 
 | Class: | Transport Platform | 
-| Buildable by |Experimental Dropshuttle Carrier <br></br> (As Drop Capsule) <br></br> Land Engineer (Tech 1)|
+| Buildable by |Experimental Dropshuttle Carrier <br></br> (As Drop Capsule)|
 | Health: |<img src="images/health.png" width="25"> 4000 (Tech 1) <br></br> <img src="images/health.png" width="25"> 6000 (Tech 2) <br></br> <img src="images/health.png" width="25"> 10000 (Tech 3)|
 | Armour: |Structure|
 | Energy cost: |<img src="images/energy_icon.png" width="25"> <br></br><img src="images/energy_icon.png" width="25">8200 (Tech 2)<br></br><img src="images/energy_icon.png" width="25">|
