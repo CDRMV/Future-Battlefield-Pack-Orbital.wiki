@@ -22,8 +22,8 @@ This Unit uses the Category SIZE12 for adjacency <br></br> effects from other Un
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
-||
-|---|
+|<img src="images/attack.png" width="40" title="Attack">|<img src="images/stop.png" width="40" title="Stop">|<img src="images/standground.png" width="40" title="Fire State">|
+|---|---|---|
 
 ***
 
