@@ -65,7 +65,7 @@
 
 ---------------------------------------------------------------  
 ### Planetary Vehicles 
-|![](images/UAL0300X_icon.png "Elite Extermination Bot")|
+|<a href="https://github.com/CDRMV/Future-Battlefield-Pack-Orbital/wiki/UAL0300X" target="_blank">![](images/UAL0300X_icon.png "Extermination Bot")</a>|
 | --------------- |
 
 ### Orbital Vehicles
