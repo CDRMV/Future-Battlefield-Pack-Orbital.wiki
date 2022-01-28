@@ -53,14 +53,16 @@ Coming Soon
 | Unit ID: | UAFSF204 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
+| Name: | | 
+| Class: | Transport <br></br> Gunship | 
 | Buildable by | Dropshuttle Carrier (Tech 2 & 3) <br></br> Experimental Dropshuttle Carrier| 
-| Health: ||
+| Health: |<img src="images/health.png" width="25">|
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25">|
 | Build time: |<img src="images/clock.png" width="25">|
 | Maintenance cost: |<img src="images/energy_icon.png" width="25">|
-| Build rate: ||
+| Build rate: |<img src="images/buildrate.png" width="25">|
 | Vision radius: ||
 | Radar radius: | |
 | Motion type: ||
