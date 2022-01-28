@@ -55,9 +55,9 @@ Build Categories:
 | Techlevel: | 1 - 3 |
 | Name: | | 
 | Class: | Transport Platform | 
+| Armour: |Structure|
 | Buildable by |Experimental Dropshuttle Carrier <br></br> (As Drop Capsule)|
 | Health: |<img src="images/health.png" width="25"> 4000 (Tech 1) <br></br> <img src="images/health.png" width="25"> 6000 (Tech 2) <br></br> <img src="images/health.png" width="25"> 10000 (Tech 3)|
-| Armour: |Structure|
 | Energy cost: |<img src="images/energy_icon.png" width="25"> <br></br><img src="images/energy_icon.png" width="25">8200 (Tech 2)<br></br><img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25"> <br></br><img src="images/mass_icon.png" width="25">1000 (Tech 2)<br></br><img src="images/mass_icon.png" width="25">|
 | Build time: |<img src="images/clock.png" width="25"> <br></br><img src="images/clock.png" width="25">1800 (Tech 2)<br></br><img src="images/clock.png" width="25">|
