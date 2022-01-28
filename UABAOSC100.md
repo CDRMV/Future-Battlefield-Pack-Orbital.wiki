@@ -22,8 +22,8 @@ This Unit uses the Category SIZE4 for adjacency <br></br> effects from other Uni
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
-||
-|---|
+|<img src="images/attack.png" width="40" title="Attack">|<img src="images/stop.png" width="40" title="Stop">|<img src="images/standground.png" width="40" title="Fire State">|
+|---|---|---|
 
 ***
 
@@ -49,8 +49,10 @@ Coming Soon
 | Unit ID: | UABAOSC100 | 
 | Faction: | Aeon | 
 | Techlevel: | 1 |
+| Name: | | 
+| Class: | Stationary Defense | 
 | Buildable by |Land Engineer (Tech 1 - 3)|
-| Health: ||
+| Health: |<img src="images/health.png" width="25">|
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25">|
