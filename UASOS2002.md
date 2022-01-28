@@ -28,8 +28,9 @@ This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
-||
-|---|
+|<img src="images/attack.png" width="40" title="Attack">|<img src="images/stop.png" width="40" title="Stop">|<img src="images/standground.png" width="40" title="Fire State">|
+|---|---|---|
+||||
 
 ***
 
@@ -67,13 +68,17 @@ Coming Soon
 | Unit ID: | UASOS2002 | 
 | Faction: | Aeon | 
 | Techlevel: | 2 |
-| Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
-| Health: ||
+| Name: | | 
+| Class: | Orbital Structure | 
+| Role: | Fortress | 
+| Buildable by |Orbital Engineer (Tech 2 - 3)|
+| Health: |<img src="images/health.png" width="25">|
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25">|
 | Build time: |<img src="images/clock.png" width="25">|
-| Build rate: ||
+| Maintenance cost: |<img src="images/energy_icon.png" width="25">|
+| Build rate: |<img src="images/buildrate.png" width="25">|
 | Vision radius: ||
 | Water vision radius: | None |
 | Motion type: ||
