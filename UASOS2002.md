@@ -70,7 +70,7 @@ Coming Soon
 | Techlevel: | 2 |
 | Name: | | 
 | Class: | Orbital Structure | 
-| Role: | Fortress | 
+| Role: | Military Fortress <br></br> Civilian Station| 
 | Buildable by |Orbital Engineer (Tech 2 - 3)|
 | Health: |<img src="images/health.png" width="25">|
 | Armour: ||
