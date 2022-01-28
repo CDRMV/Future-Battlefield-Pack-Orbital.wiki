@@ -25,8 +25,9 @@ This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dr
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
-||
-|---|
+|<img src="images/move.png" width="40" title="Move">|<img src="images/attack.png" width="40" title="Attack">|<img src="images/patrol.png" width="40" title="Patrol">|<img src="images/stop.png" width="40" title="Stop">|<img src="images/guard.png" width="40" title="Assist">|<img src="images/standground.png" width="40" title="Fire State">|
+|---|---|---|---|---|---|
+||<img src="images/production.png" width="40" title="Produce a Ring Platform">|<img src="images/load.png" width="40" title="Drop a Ring Platform">||<img src="images/load.png" width="40" title="Call Transport">|<img src="images/ferry.png" width="40" title="Ferry">|<img src="images/dock.png" width="40" title="Dock">||
 
 ***
 
