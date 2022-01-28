@@ -22,7 +22,7 @@ This Structure doesn't has access to Adjacency Buff. <br></br> Because it is an 
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
-|<img src="images/attack.png" width="40" title="Attack">||<img src="images/stop.png" width="40" title="Stop">|<img src="images/standground.png" width="40" title="Fire State">|
+|<img src="images/attack.png" width="40" title="Attack">|<img src="images/stop.png" width="40" title="Stop">|<img src="images/standground.png" width="40" title="Fire State">|
 |---|---|---|
 
 ***
