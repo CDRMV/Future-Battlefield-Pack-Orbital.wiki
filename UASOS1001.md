@@ -65,12 +65,12 @@ Coming Soon
 | Faction: | Aeon | 
 | Techlevel: | 1 - 3 |
 | Buildable by |Orbital Engineer (Tech 1)|
-| Health: ||
+| Health: |<img src="images/health.png" width="25">|
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25">|
 | Build time: |<img src="images/clock.png" width="25">|
-| Build rate: ||
+| Build rate: |<img src="images/buildrate.png" width="25">|
 | Vision radius: ||
 | Water vision radius: | None |
 | Motion type: ||
