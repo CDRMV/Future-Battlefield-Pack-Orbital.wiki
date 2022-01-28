@@ -49,8 +49,10 @@ Coming Soon
 | Unit ID: | UABAOC100 | 
 | Faction: | Aeon | 
 | Techlevel: | 1 |
+| Name: | | 
+| Class: | Stationary Defense | 
 | Buildable by |Land Engineer (Tech 1 - 3)|
-| Health: ||
+| Health: |<img src="images/health.png" width="25">|
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25">|
