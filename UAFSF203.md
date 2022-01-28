@@ -25,8 +25,9 @@ This Orbital Unit is included in FBP Orbital. <br></br> It is classified as a Dr
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
-||
-|---|
+|<img src="images/move.png" width="40" title="Move">|<img src="images/attack.png" width="40" title="Attack">|<img src="images/patrol.png" width="40" title="Patrol">|<img src="images/stop.png" width="40" title="Stop">|<img src="images/guard.png" width="40" title="Assist">|<img src="images/standground.png" width="40" title="Fire State">|
+|---|---|---|---|---|---|
+|<img src="images/transport.png" width="40" title="Transport">|<img src="images/load.png" width="40" title="Call Transport">|<img src="images/ferry.png" width="40" title="Ferry">|<img src="images/dock.png" width="40" title="Dock">|||
 
 ***
 
@@ -52,13 +53,14 @@ Coming Soon
 | Unit ID: | UAFSF203 | 
 | Faction | Aeon | 
 | Techlevel | 2 |
+| Name: | | 
+| Class: | Transport <br></br> Gunship | 
 | Buildable by | Dropshuttle Carrier (Tech 2 & 3) <br></br> Experimental Dropshuttle Carrier | 
-| Health: ||
+| Health: |<img src="images/health.png" width="25">|
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25">|
 | Build time: |<img src="images/clock.png" width="25">|
-| Build rate: ||
 | Vision radius: ||
 | Radar radius: | |
 | Motion type: ||
