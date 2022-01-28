@@ -58,10 +58,10 @@ Build Categories:
 | Armour: |Structure|
 | Buildable by |Experimental Dropshuttle Carrier <br></br> (As Drop Capsule)|
 | Health: |<img src="images/health.png" width="25"> 4000 (Tech 1) <br></br> <img src="images/health.png" width="25"> 6000 (Tech 2) <br></br> <img src="images/health.png" width="25"> 10000 (Tech 3)|
-| Energy cost: |<img src="images/energy_icon.png" width="25"> <br></br><img src="images/energy_icon.png" width="25">8200 (Tech 2)<br></br><img src="images/energy_icon.png" width="25">|
-| Mass cost: |<img src="images/mass_icon.png" width="25"> <br></br><img src="images/mass_icon.png" width="25">1000 (Tech 2)<br></br><img src="images/mass_icon.png" width="25">|
-| Build time: |<img src="images/clock.png" width="25"> <br></br><img src="images/clock.png" width="25">1800 (Tech 2)<br></br><img src="images/clock.png" width="25">|
-| Build rate: |<img src="images/buildrate.png" width="25"> <br></br><img src="images/buildrate.png" width="25">60 (Tech 2)<br></br><img src="images/buildrate.png" width="25">|
+| Energy cost: |<img src="images/energy_icon.png" width="25">3100 (Tech 1)<br></br><img src="images/energy_icon.png" width="25">8200 (Tech 2)<br></br><img src="images/energy_icon.png" width="25">155000 (Tech 3)|
+| Mass cost: |<img src="images/mass_icon.png" width="25">340 (Tech 1)<br></br><img src="images/mass_icon.png" width="25">1000 (Tech 2)<br></br><img src="images/mass_icon.png" width="25">4150 (Tech 3)|
+| Build time: |<img src="images/clock.png" width="25">400 (Tech 1)<br></br><img src="images/clock.png" width="25">1800 (Tech 2)<br></br><img src="images/clock.png" width="25">9400 (Tech 3)|
+| Build rate: |<img src="images/buildrate.png" width="25">40 (Tech 1)<br></br><img src="images/buildrate.png" width="25">60 (Tech 2)<br></br><img src="images/buildrate.png" width="25">80 (Tech 3)|
 | Vision radius: |20|
 | Water vision radius: |None|
 | Motion type: |RULEUMT_None|
