@@ -50,7 +50,7 @@ Coming Soon
 | Faction: | Aeon | 
 | Techlevel: | 2 |
 | Name: | | 
-| Class: | Stationary Defense | 
+| Class: | Planetary Defense | 
 | Buildable by |Land Engineer (Tech 2 - 3)|
 (Tech 1 - 3) |
 | Health: |<img src="images/health.png" width="25">|
