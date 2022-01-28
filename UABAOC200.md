@@ -50,7 +50,7 @@ Coming Soon
 | Faction: | Aeon | 
 | Techlevel: | 2 |
 | Name: | | 
-| Class: | Orbital Defense | 
+| Class: | Stationary Defense | 
 | Buildable by |Land Engineer (Tech 2 - 3)|
 (Tech 1 - 3) |
 | Health: |<img src="images/health.png" width="25">|
