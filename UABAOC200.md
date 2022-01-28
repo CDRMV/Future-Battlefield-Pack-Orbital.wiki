@@ -22,8 +22,8 @@ This Unit uses the Category SIZE12 for adjacency <br></br> effects from other Un
 **Order capabilities**  
 Avaiable Orders for this Unit are:
 
-||
-|---|
+|<img src="images/attack.png" width="40" title="Attack">|<img src="images/stop.png" width="40" title="Stop">|<img src="images/standground.png" width="40" title="Fire State">|
+|---|---|---|
 
 ***
 
@@ -49,8 +49,11 @@ Coming Soon
 | Unit ID: | UABAOC200 | 
 | Faction: | Aeon | 
 | Techlevel: | 2 |
+| Name: | | 
+| Class: | Orbital Defense | 
 | Buildable by |Land Engineer (Tech 2 - 3)|
-| Health: ||
+(Tech 1 - 3) |
+| Health: |<img src="images/health.png" width="25">|
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25">|
