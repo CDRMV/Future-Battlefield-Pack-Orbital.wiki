@@ -51,7 +51,7 @@ Coming Soon
 | Techlevel: | 2 |
 | Name: | | 
 | Class: | Orbital Defense | 
-| Buildable by |* Tech 2 Orbital Engineer <br></br> * Tech 3 Orbital Engineer |
+| Buildable by |Orbital Engineer (Tech 2 - 3)|
 | Health: |<img src="images/health.png" width="25">|
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
