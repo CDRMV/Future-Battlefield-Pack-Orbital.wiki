@@ -56,7 +56,7 @@ Build Categories:
 | Name: | | 
 | Class: | Transport Platform | 
 | Armour: |Structure|
-| Buildable by |Experimental Dropshuttle Carrier <br></br> (As Drop Capsule)|
+| Buildable by |Ring Platform Dropshuttle (Tech 2) <br></br> (As Drop Capsule)|
 | Health: |<img src="images/health.png" width="25"> 4000 (Tech 1) <br></br> <img src="images/health.png" width="25"> 6000 (Tech 2) <br></br> <img src="images/health.png" width="25"> 10000 (Tech 3)|
 | Energy cost: |<img src="images/energy_icon.png" width="25">3100 (Tech 1)<br></br><img src="images/energy_icon.png" width="25">8200 (Tech 2)<br></br><img src="images/energy_icon.png" width="25">155000 (Tech 3)|
 | Mass cost: |<img src="images/mass_icon.png" width="25">340 (Tech 1)<br></br><img src="images/mass_icon.png" width="25">1000 (Tech 2)<br></br><img src="images/mass_icon.png" width="25">4150 (Tech 3)|
