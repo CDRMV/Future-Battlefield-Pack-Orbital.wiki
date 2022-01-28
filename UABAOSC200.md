@@ -49,8 +49,10 @@ Coming Soon
 | Unit ID: | UABAOSC200 | 
 | Faction: | Aeon | 
 | Techlevel: | 2 |
+| Name: | | 
+| Class: | Planetary Defense | 
 | Buildable by |Land Engineer (Tech 2 - 3)|
-| Health: ||
+| Health: |<img src="images/health.png" width="25">|
 | Armour: ||
 | Energy cost: |<img src="images/energy_icon.png" width="25">|
 | Mass cost: |<img src="images/mass_icon.png" width="25">|
